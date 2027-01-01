@@ -25,7 +25,7 @@
     <string name="collection_subtitle">%1$d / %2$d liveries</string>
     <string name="search_collection_placeholder">Series or livery</string>
     <string name="filter_all">All</string>
-    <string name="filter_open">Open</string>
+    <string name="filter_open">Missing</string>
     <string name="filter_collected">Collected</string>
     <string name="filter_long_distance">Long distance</string>
     <string name="filter_regional">Regional</string>
@@ -34,7 +34,7 @@
     <string name="empty_search">No matches</string>
 
     <!-- Status -->
-    <string name="status_undiscovered">Open</string>
+    <string name="status_undiscovered">Missing</string>
     <string name="status_seen">Seen</string>
     <string name="status_photographed">Photographed</string>
     <string name="status_ridden">Ridden</string>
@@ -46,20 +46,20 @@
         <item quantity="other">%d sightings</item>
     </plurals>
     <string name="logbook_empty_title">No sightings yet</string>
-    <string name="logbook_empty_subtitle">Tap + to log your first train</string>
+    <string name="logbook_empty_subtitle">Tap + to log a sighting.</string>
 
     <!-- Profile -->
-    <string name="profile_overall_progress">Overall progress</string>
+    <string name="profile_overall_progress">Progress</string>
     <string name="profile_progress_ratio">%1$d / %2$d</string>
     <string name="profile_percentage">%1$d %%</string>
     <string name="profile_sets_header">Sets</string>
-    <string name="profile_settings_header">Settings &amp; Info</string>
+    <string name="profile_settings_header">Settings</string>
     <string name="profile_language">Language</string>
     <string name="profile_language_default">English</string>
-    <string name="profile_self_driven_title">Show “Driven myself”</string>
-    <string name="profile_self_driven_subtitle">Optional extra stamp</string>
+    <string name="profile_self_driven_title">Driven myself</string>
+    <string name="profile_self_driven_subtitle">Show as extra status</string>
     <string name="profile_about_title">About Zuegedex</string>
-    <string name="profile_about_subtitle">Version %1$s, licenses &amp; sources</string>
+    <string name="profile_about_subtitle">Version %1$s</string>
 
     <!-- Livery Detail -->
     <string name="detail_no_photo">No photo yet</string>
@@ -71,17 +71,15 @@
     <string name="detail_built_since">since %1$d</string>
     <string name="detail_built_unknown">–</string>
     <string name="detail_special_livery">Special livery</string>
-    <string name="detail_my_sightings">My sightings (%1$d)</string>
+    <string name="detail_my_sightings">Sightings (%1$d)</string>
     <string name="detail_wikipedia">Wikipedia</string>
 
     <!-- About -->
     <string name="about_description">Local catalog for train classes, liveries, and sightings.</string>
-    <string name="about_version_label">Version</string>
     <string name="about_code_label">Code</string>
     <string name="about_code_value">GPL-3.0-or-later</string>
     <string name="about_catalog_label">Catalog</string>
     <string name="about_catalog_value">CC BY-SA 4.0</string>
-    <string name="about_content_label">Content</string>
     <string name="about_content_value">%1$d series, %2$d liveries</string>
     <string name="about_sources_label">Sources</string>
     <string name="about_sources_value">Wikipedia, Wikidata</string>
@@ -93,10 +91,10 @@
     <string name="editor_edit_title">Edit sighting</string>
     <string name="editor_section_train">Train</string>
     <string name="editor_pick_series">Choose series</string>
-    <string name="editor_pick_series_subtitle">Search or filter</string>
+    <string name="editor_pick_series_subtitle">Series and livery</string>
     <string name="editor_section_photo">Photo</string>
-    <string name="editor_take_photo">Take photo</string>
-    <string name="editor_pick_gallery">From gallery</string>
+    <string name="editor_take_photo">Camera</string>
+    <string name="editor_pick_gallery">Gallery</string>
     <string name="editor_remove_photo">Remove photo</string>
     <string name="editor_section_status">Status</string>
     <string name="editor_section_details">Details</string>

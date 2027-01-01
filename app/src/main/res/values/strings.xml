@@ -46,20 +46,20 @@
         <item quantity="other">%d Sichtungen</item>
     </plurals>
     <string name="logbook_empty_title">Noch keine Sichtungen</string>
-    <string name="logbook_empty_subtitle">Tippe auf +, um deinen ersten Zug einzutragen</string>
+    <string name="logbook_empty_subtitle">Tippe auf +, um eine Sichtung einzutragen.</string>
 
     <!-- Profile -->
-    <string name="profile_overall_progress">Gesamt-Fortschritt</string>
+    <string name="profile_overall_progress">Fortschritt</string>
     <string name="profile_progress_ratio">%1$d / %2$d</string>
     <string name="profile_percentage">%1$d %%</string>
     <string name="profile_sets_header">Sammel-Sets</string>
-    <string name="profile_settings_header">Einstellungen &amp; Info</string>
+    <string name="profile_settings_header">Einstellungen</string>
     <string name="profile_language">Sprache</string>
     <string name="profile_language_default">Deutsch</string>
-    <string name="profile_self_driven_title">„Selbst gefahren“ anzeigen</string>
-    <string name="profile_self_driven_subtitle">Optionaler Zusatz-Stempel</string>
+    <string name="profile_self_driven_title">Selbst gefahren</string>
+    <string name="profile_self_driven_subtitle">Als Zusatz-Status anzeigen</string>
     <string name="profile_about_title">Über Zuegedex</string>
-    <string name="profile_about_subtitle">Version %1$s, Lizenzen &amp; Quellen</string>
+    <string name="profile_about_subtitle">Version %1$s</string>
 
     <!-- Livery Detail -->
     <string name="detail_no_photo">Noch kein Foto</string>
@@ -71,17 +71,15 @@
     <string name="detail_built_since">seit %1$d</string>
     <string name="detail_built_unknown">–</string>
     <string name="detail_special_livery">Sonderlackierung</string>
-    <string name="detail_my_sightings">Meine Sichtungen (%1$d)</string>
+    <string name="detail_my_sightings">Sichtungen (%1$d)</string>
     <string name="detail_wikipedia">Wikipedia</string>
 
     <!-- About -->
     <string name="about_description">Lokaler Katalog für Baureihen, Lackierungen und Sichtungen.</string>
-    <string name="about_version_label">Version</string>
     <string name="about_code_label">Code</string>
     <string name="about_code_value">GPL-3.0-or-later</string>
     <string name="about_catalog_label">Katalog</string>
     <string name="about_catalog_value">CC BY-SA 4.0</string>
-    <string name="about_content_label">Inhalt</string>
     <string name="about_content_value">%1$d Baureihen, %2$d Lackierungen</string>
     <string name="about_sources_label">Quellen</string>
     <string name="about_sources_value">Wikipedia, Wikidata</string>
@@ -93,10 +91,10 @@
     <string name="editor_edit_title">Sichtung bearbeiten</string>
     <string name="editor_section_train">Zug</string>
     <string name="editor_pick_series">Baureihe wählen</string>
-    <string name="editor_pick_series_subtitle">Suchen oder filtern</string>
+    <string name="editor_pick_series_subtitle">Baureihe und Lackierung</string>
     <string name="editor_section_photo">Foto</string>
-    <string name="editor_take_photo">Foto aufnehmen</string>
-    <string name="editor_pick_gallery">Aus Galerie</string>
+    <string name="editor_take_photo">Kamera</string>
+    <string name="editor_pick_gallery">Galerie</string>
     <string name="editor_remove_photo">Foto entfernen</string>
     <string name="editor_section_status">Status</string>
     <string name="editor_section_details">Details</string>
@@ -133,7 +131,7 @@
     <!-- Service status -->
     <string name="service_active">Aktiv</string>
     <string name="service_upcoming">Geplant</string>
-    <string name="service_retiring">Ausmusterung</string>
+    <string name="service_retiring">In Ausmusterung</string>
     <string name="service_historical">Historisch</string>
     <string name="service_retired">Ausgemustert</string>
 
