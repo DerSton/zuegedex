@@ -17,3 +17,9 @@ path = "LICENSE"
 precedence = "override"
 SPDX-FileCopyrightText = "2007 Free Software Foundation, Inc."
 SPDX-License-Identifier = "GPL-3.0-or-later"
+
+[[annotations]]
+path = "app/src/main/assets/**"
+precedence = "override"
+SPDX-FileCopyrightText = "2027 DerSton"
+SPDX-License-Identifier = "CC-BY-SA-4.0"

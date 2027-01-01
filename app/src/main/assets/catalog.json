@@ -1,0 +1,370 @@
+{
+  "$schema": "../../../../schemas/catalog.schema.json",
+  "schemaVersion": 1,
+  "series": [
+    {
+      "id": "de-br-412",
+      "code": "BR 412",
+      "name": "ICE 4",
+      "categories": ["LONG_DISTANCE"],
+      "drives": ["ELECTRIC"],
+      "maxSpeedKmh": 265,
+      "builtFrom": 2013,
+      "builtTo": 2023,
+      "regions": ["DE"],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q324870",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/ICE_4",
+        "en": "https://en.wikipedia.org/wiki/ICE_4"
+      },
+      "liveries": [
+        {
+          "id": "de-br-412-db-fernverkehr",
+          "name": { "de": "DB Fernverkehr", "en": "DB Long Distance" },
+          "operator": "DB Fernverkehr",
+          "rarity": "COMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-412-deutschland-ice",
+          "name": { "de": "Deutschland-ICE", "en": "Germany ICE" },
+          "operator": "DB Fernverkehr",
+          "rarity": "LEGENDARY",
+          "isSpecial": true
+        }
+      ]
+    },
+    {
+      "id": "de-br-403",
+      "code": "BR 403",
+      "name": "ICE 3",
+      "categories": ["LONG_DISTANCE"],
+      "drives": ["ELECTRIC"],
+      "maxSpeedKmh": 300,
+      "builtFrom": 1997,
+      "builtTo": 2006,
+      "regions": ["DE"],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q532736",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/ICE_3",
+        "en": "https://en.wikipedia.org/wiki/ICE_3"
+      },
+      "liveries": [
+        {
+          "id": "de-br-403-db-fernverkehr",
+          "name": { "de": "DB Fernverkehr", "en": "DB Long Distance" },
+          "operator": "DB Fernverkehr",
+          "rarity": "COMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-403-regenbogen-ice",
+          "name": { "de": "Regenbogen-ICE", "en": "Rainbow ICE" },
+          "operator": "DB Fernverkehr",
+          "rarity": "LEGENDARY",
+          "isSpecial": true
+        }
+      ]
+    },
+    {
+      "id": "de-br-401",
+      "code": "BR 401",
+      "name": "ICE 1",
+      "categories": ["LONG_DISTANCE"],
+      "drives": ["ELECTRIC"],
+      "maxSpeedKmh": 280,
+      "builtFrom": 1989,
+      "builtTo": 1993,
+      "regions": ["DE"],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q702311",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/ICE_1",
+        "en": "https://en.wikipedia.org/wiki/ICE_1"
+      },
+      "liveries": [
+        {
+          "id": "de-br-401-db-fernverkehr",
+          "name": { "de": "DB Fernverkehr", "en": "DB Long Distance" },
+          "operator": "DB Fernverkehr",
+          "rarity": "UNCOMMON",
+          "isSpecial": false
+        }
+      ]
+    },
+    {
+      "id": "de-br-411",
+      "code": "BR 411",
+      "name": "ICE T",
+      "categories": ["LONG_DISTANCE"],
+      "drives": ["ELECTRIC"],
+      "maxSpeedKmh": 230,
+      "builtFrom": 1996,
+      "builtTo": 2005,
+      "regions": ["DE"],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q696668",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/ICE_T",
+        "en": "https://en.wikipedia.org/wiki/ICE_T"
+      },
+      "liveries": [
+        {
+          "id": "de-br-411-db-fernverkehr",
+          "name": { "de": "DB Fernverkehr", "en": "DB Long Distance" },
+          "operator": "DB Fernverkehr",
+          "rarity": "UNCOMMON",
+          "isSpecial": false
+        }
+      ]
+    },
+    {
+      "id": "de-br-101",
+      "code": "BR 101",
+      "name": "BR 101",
+      "categories": ["LONG_DISTANCE"],
+      "drives": ["ELECTRIC"],
+      "maxSpeedKmh": 220,
+      "builtFrom": 1995,
+      "builtTo": 1999,
+      "regions": ["DE"],
+      "serviceStatus": "RETIRING",
+      "wikidataId": "Q697749",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_101",
+        "en": "https://en.wikipedia.org/wiki/DB_Class_101"
+      },
+      "liveries": [
+        {
+          "id": "de-br-101-db-verkehrsrot",
+          "name": { "de": "DB Verkehrsrot", "en": "DB Traffic Red" },
+          "operator": "DB Fernverkehr",
+          "rarity": "RARE",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-101-rheingold",
+          "name": { "de": "Rheingold (Retro)", "en": "Rheingold (Retro)" },
+          "operator": "DB Museum",
+          "rarity": "LEGENDARY",
+          "isSpecial": true,
+          "serviceStatus": "HISTORICAL"
+        }
+      ]
+    },
+    {
+      "id": "de-br-146",
+      "code": "BR 146",
+      "name": "TRAXX P160 AC",
+      "categories": ["REGIONAL", "LONG_DISTANCE"],
+      "drives": ["ELECTRIC"],
+      "maxSpeedKmh": 160,
+      "builtFrom": 2005,
+      "builtTo": null,
+      "regions": ["DE"],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q21680470",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_146",
+        "en": "https://en.wikipedia.org/wiki/DB_Class_146"
+      },
+      "liveries": [
+        {
+          "id": "de-br-146-db-verkehrsrot",
+          "name": { "de": "DB Verkehrsrot", "en": "DB Traffic Red" },
+          "operator": "DB Regio",
+          "categories": ["REGIONAL"],
+          "rarity": "COMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-146-ic2",
+          "name": { "de": "DB Fernverkehr (IC 2)", "en": "DB Long Distance (IC 2)" },
+          "operator": "DB Fernverkehr",
+          "categories": ["LONG_DISTANCE"],
+          "rarity": "UNCOMMON",
+          "isSpecial": false
+        }
+      ]
+    },
+    {
+      "id": "de-br-442",
+      "code": "BR 442",
+      "name": "Talent 2",
+      "categories": ["REGIONAL", "S_BAHN"],
+      "drives": ["ELECTRIC"],
+      "maxSpeedKmh": 160,
+      "builtFrom": 2008,
+      "builtTo": 2021,
+      "regions": ["DE"],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q729191",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Bombardier_Talent_2",
+        "en": "https://en.wikipedia.org/wiki/Bombardier_Talent_2"
+      },
+      "liveries": [
+        {
+          "id": "de-br-442-db-verkehrsrot",
+          "name": { "de": "DB Verkehrsrot", "en": "DB Traffic Red" },
+          "operator": "DB Regio",
+          "rarity": "COMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-442-bwegt",
+          "name": { "de": "bwegt", "en": "bwegt" },
+          "operator": "DB Regio BW",
+          "categories": ["REGIONAL"],
+          "rarity": "COMMON",
+          "isSpecial": false,
+          "regions": ["DE-BW"]
+        }
+      ]
+    },
+    {
+      "id": "stadler-flirt-3",
+      "code": "FLIRT 3",
+      "name": "Stadler FLIRT 3",
+      "categories": ["REGIONAL", "S_BAHN"],
+      "drives": ["ELECTRIC"],
+      "maxSpeedKmh": 160,
+      "builtFrom": 2013,
+      "builtTo": null,
+      "regions": ["DE"],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q668935",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Stadler_FLIRT",
+        "en": "https://en.wikipedia.org/wiki/Stadler_FLIRT"
+      },
+      "liveries": [
+        {
+          "id": "stadler-flirt-3-suwex",
+          "name": { "de": "SÜWEX", "en": "SÜWEX" },
+          "operator": "DB Regio Mitte",
+          "categories": ["REGIONAL"],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": ["DE-RP", "DE-SL"]
+        },
+        {
+          "id": "stadler-flirt-3-westfalenbahn",
+          "name": { "de": "WestfalenBahn", "en": "WestfalenBahn" },
+          "operator": "WestfalenBahn",
+          "categories": ["REGIONAL"],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": ["DE-NI", "DE-NW"]
+        }
+      ]
+    },
+    {
+      "id": "de-br-648",
+      "code": "BR 648",
+      "name": "Coradia Lint 41",
+      "categories": ["REGIONAL"],
+      "drives": ["DIESEL"],
+      "maxSpeedKmh": 140,
+      "builtFrom": 1999,
+      "builtTo": null,
+      "regions": ["DE"],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q5204384",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Alstom_Coradia_LINT",
+        "en": "https://en.wikipedia.org/wiki/Alstom_Coradia_LINT"
+      },
+      "liveries": [
+        {
+          "id": "de-br-648-db-verkehrsrot",
+          "name": { "de": "DB Verkehrsrot", "en": "DB Traffic Red" },
+          "operator": "DB Regio",
+          "rarity": "COMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-648-nah-sh",
+          "name": { "de": "NAH.SH", "en": "NAH.SH" },
+          "operator": "DB Regio SH / erixx Holstein",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": ["DE-SH"]
+        },
+        {
+          "id": "de-br-648-erixx",
+          "name": { "de": "erixx", "en": "erixx" },
+          "operator": "erixx",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": ["DE-NI"]
+        },
+        {
+          "id": "de-br-648-nordwestbahn",
+          "name": { "de": "NordWestBahn", "en": "NordWestBahn" },
+          "operator": "NordWestBahn",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": ["DE-NI", "DE-HB"]
+        }
+      ]
+    },
+    {
+      "id": "de-br-423",
+      "code": "BR 423",
+      "name": "BR 423",
+      "categories": ["S_BAHN"],
+      "drives": ["ELECTRIC"],
+      "maxSpeedKmh": 140,
+      "builtFrom": 1998,
+      "builtTo": 2007,
+      "regions": ["DE"],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q256736",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_423",
+        "en": "https://en.wikipedia.org/wiki/DBAG_Class_423"
+      },
+      "liveries": [
+        {
+          "id": "de-br-423-db-verkehrsrot",
+          "name": { "de": "DB Verkehrsrot", "en": "DB Traffic Red" },
+          "operator": "DB Regio",
+          "rarity": "COMMON",
+          "isSpecial": false
+        }
+      ]
+    }
+  ],
+  "sets": [
+    {
+      "id": "set-ice-classics",
+      "title": { "de": "ICE-Klassiker", "en": "ICE Classics" },
+      "description": {
+        "de": "Die vier großen ICE-Familien im deutschen Fernverkehr.",
+        "en": "The four iconic ICE families in German long-distance service."
+      },
+      "liveryIds": [
+        "de-br-401-db-fernverkehr",
+        "de-br-403-db-fernverkehr",
+        "de-br-411-db-fernverkehr",
+        "de-br-412-db-fernverkehr"
+      ]
+    },
+    {
+      "id": "set-special-liveries",
+      "title": { "de": "Sonderlackierungen", "en": "Special Liveries" },
+      "description": {
+        "de": "Besondere Einzelstücke und Retro-Designs.",
+        "en": "One-off wraps and retro designs."
+      },
+      "liveryIds": [
+        "de-br-412-deutschland-ice",
+        "de-br-403-regenbogen-ice",
+        "de-br-101-rheingold"
+      ]
+    }
+  ]
+}
