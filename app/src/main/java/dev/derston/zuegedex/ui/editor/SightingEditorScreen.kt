@@ -37,11 +37,13 @@ import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.FilledTonalIconButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
+import androidx.compose.material3.ListItemDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedCard
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.SegmentedListItem
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.ToggleButton
@@ -50,6 +52,7 @@ import androidx.compose.material3.rememberDatePickerState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -65,6 +68,8 @@ import dev.derston.zuegedex.data.catalog.localized
 import dev.derston.zuegedex.data.photo.PendingCapture
 import dev.derston.zuegedex.data.photo.PhotoStorage
 import dev.derston.zuegedex.data.sighting.SightingStatus
+import dev.derston.zuegedex.data.station.Station
+import dev.derston.zuegedex.data.station.StationRepository
 import dev.derston.zuegedex.ui.EditorDraft
 import dev.derston.zuegedex.ui.components.LocalPhotoImage
 import dev.derston.zuegedex.ui.components.PhotoViewerDialog
@@ -85,6 +90,7 @@ fun SightingEditorScreen(
     isSaving: Boolean,
     showSelfDriven: Boolean,
     photoStorage: PhotoStorage,
+    stationRepository: StationRepository,
     onClose: () -> Unit,
     onPickTrain: () -> Unit,
     onImportPhoto: (Uri, File?) -> Unit,
@@ -110,7 +116,24 @@ fun SightingEditorScreen(
     var showDatePicker by remember { mutableStateOf(false) }
     var showDeleteDialog by remember { mutableStateOf(false) }
     var showPhotoViewer by remember { mutableStateOf(false) }
+    var suppressSuggestions by remember { mutableStateOf(false) }
     var pendingCapture by remember { mutableStateOf<PendingCapture?>(null) }
+
+    val suggestions by produceState<List<Station>>(
+        initialValue = emptyList(),
+        draft.location,
+        suppressSuggestions,
+        stationRepository
+    ) {
+        val trimmed = draft.location.trim()
+        value = if (suppressSuggestions || trimmed.length < 2) {
+            emptyList()
+        } else {
+            stationRepository.search(trimmed).takeUnless { results ->
+                results.size == 1 && results[0].name.equals(trimmed, ignoreCase = true)
+            }.orEmpty()
+        }
+    }
 
     val photoPickerLauncher = rememberLauncherForActivityResult(
         contract = ActivityResultContracts.PickVisualMedia()
@@ -382,11 +405,46 @@ fun SightingEditorScreen(
                     }
                     OutlinedTextField(
                         value = draft.location,
-                        onValueChange = { value -> onDraftChange { it.copy(location = value) } },
+                        onValueChange = { value ->
+                            suppressSuggestions = false
+                            onDraftChange { it.copy(location = value) }
+                        },
                         label = { Text(stringResource(R.string.editor_field_location)) },
                         singleLine = true,
                         modifier = Modifier.fillMaxWidth()
                     )
+                    if (suggestions.isNotEmpty()) {
+                        Column(
+                            verticalArrangement = Arrangement.spacedBy(ListItemDefaults.SegmentedGap),
+                            modifier = Modifier.fillMaxWidth()
+                        ) {
+                            suggestions.forEachIndexed { index, station ->
+                                SegmentedListItem(
+                                    onClick = {
+                                        suppressSuggestions = true
+                                        onDraftChange { it.copy(location = station.name) }
+                                    },
+                                    shapes = ListItemDefaults.segmentedShapes(
+                                        index = index,
+                                        count = suggestions.size
+                                    ),
+                                    colors = ListItemDefaults.colors(
+                                        containerColor = MaterialTheme.colorScheme.surfaceContainerLow
+                                    ),
+                                    trailingContent = {
+                                        Text(
+                                            text = station.ds100,
+                                            style = MaterialTheme.typography.labelMedium,
+                                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                                        )
+                                    },
+                                    content = {
+                                        Text(station.name)
+                                    }
+                                )
+                            }
+                        }
+                    }
                     OutlinedTextField(
                         value = draft.line,
                         onValueChange = { value -> onDraftChange { it.copy(line = value) } },

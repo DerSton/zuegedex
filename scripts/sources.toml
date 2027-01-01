@@ -1,0 +1,3 @@
+[stations]
+url = "https://mobilithek.info/mdp-api/files/aux/922109165921083392/Infrastrukturdaten.csv.zip"
+csv = "M1 Betriebsstellen.csv"

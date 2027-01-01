@@ -81,6 +81,9 @@
     <string name="about_catalog_label">Catalog</string>
     <string name="about_catalog_value">CC BY-SA 4.0</string>
     <string name="about_content_value">%1$d series, %2$d liveries</string>
+    <string name="about_stations_label">Stations</string>
+    <string name="about_stations_supporting">DB InfraGO AG</string>
+    <string name="about_stations_value">CC BY 4.0</string>
     <string name="about_sources_label">Sources</string>
     <string name="about_sources_value">Wikipedia, Wikidata</string>
     <string name="about_author_label">Author</string>

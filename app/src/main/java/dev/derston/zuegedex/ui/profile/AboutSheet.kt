@@ -10,6 +10,7 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.MenuBook
 import androidx.compose.material.icons.rounded.Code
+import androidx.compose.material.icons.rounded.LocationOn
 import androidx.compose.material.icons.rounded.Person
 import androidx.compose.material.icons.rounded.Public
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -90,7 +91,7 @@ fun AboutSheet(
             Column(verticalArrangement = Arrangement.spacedBy(ListItemDefaults.SegmentedGap)) {
                 AboutSegmentedRow(
                     index = 0,
-                    count = 4,
+                    count = 5,
                     colors = itemColors,
                     icon = Icons.Rounded.Code,
                     label = stringResource(R.string.about_code_label),
@@ -98,7 +99,7 @@ fun AboutSheet(
                 )
                 AboutSegmentedRow(
                     index = 1,
-                    count = 4,
+                    count = 5,
                     colors = itemColors,
                     icon = Icons.AutoMirrored.Rounded.MenuBook,
                     label = stringResource(R.string.about_catalog_label),
@@ -107,15 +108,24 @@ fun AboutSheet(
                 )
                 AboutSegmentedRow(
                     index = 2,
-                    count = 4,
+                    count = 5,
+                    colors = itemColors,
+                    icon = Icons.Rounded.LocationOn,
+                    label = stringResource(R.string.about_stations_label),
+                    supporting = stringResource(R.string.about_stations_supporting),
+                    value = stringResource(R.string.about_stations_value)
+                )
+                AboutSegmentedRow(
+                    index = 3,
+                    count = 5,
                     colors = itemColors,
                     icon = Icons.Rounded.Public,
                     label = stringResource(R.string.about_sources_label),
                     value = stringResource(R.string.about_sources_value)
                 )
                 AboutSegmentedRow(
-                    index = 3,
-                    count = 4,
+                    index = 4,
+                    count = 5,
                     colors = itemColors,
                     icon = Icons.Rounded.Person,
                     label = stringResource(R.string.about_author_label),

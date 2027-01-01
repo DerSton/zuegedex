@@ -14,6 +14,7 @@ import dev.derston.zuegedex.data.sighting.Sighting
 import dev.derston.zuegedex.data.sighting.SightingRepository
 import dev.derston.zuegedex.data.sighting.SightingStatus
 import dev.derston.zuegedex.data.sighting.deriveProgressByLivery
+import dev.derston.zuegedex.data.station.StationRepository
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
@@ -94,7 +95,8 @@ class ZuegedexViewModel(
     private val catalogRepository: CatalogRepository,
     private val sightingRepository: SightingRepository,
     private val settingsRepository: SettingsRepository,
-    val photoStorage: PhotoStorage
+    val photoStorage: PhotoStorage,
+    val stationRepository: StationRepository
 ) : ViewModel() {
 
     private val catalogState = MutableStateFlow<Catalog?>(null)
@@ -324,7 +326,8 @@ class ZuegedexViewModel(
                         catalogRepository = container.catalogRepository,
                         sightingRepository = container.sightingRepository,
                         settingsRepository = container.settingsRepository,
-                        photoStorage = container.photoStorage
+                        photoStorage = container.photoStorage,
+                        stationRepository = container.stationRepository
                     ) as T
                 }
             }

@@ -182,6 +182,7 @@ fun ZuegedexApp(container: AppContainer) {
                     isSaving = state.isSaving,
                     showSelfDriven = state.showSelfDriven,
                     photoStorage = viewModel.photoStorage,
+                    stationRepository = viewModel.stationRepository,
                     onClose = viewModel::navigateBack,
                     onPickTrain = viewModel::openPickSeries,
                     onImportPhoto = { uri, tempFile ->

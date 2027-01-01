@@ -23,3 +23,9 @@ path = "app/src/main/assets/**"
 precedence = "override"
 SPDX-FileCopyrightText = "2027 DerSton"
 SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = "app/src/main/assets/stations.tsv"
+precedence = "override"
+SPDX-FileCopyrightText = "DB InfraGO AG"
+SPDX-License-Identifier = "CC-BY-4.0"
