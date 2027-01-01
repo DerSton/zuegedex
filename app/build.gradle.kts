@@ -24,11 +24,27 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
+    val keystoreFileProvider = providers.environmentVariable("KEYSTORE_FILE").map { file(it) }
+    signingConfigs {
+        create("release") {
+            storeFile = keystoreFileProvider.orNull
+            storePassword = providers.environmentVariable("KEYSTORE_PASSWORD").orNull
+            keyAlias = providers.environmentVariable("KEY_ALIAS").orNull
+            keyPassword = providers.environmentVariable("KEY_PASSWORD").orNull
+        }
+    }
+
     buildTypes {
         release {
+            if (keystoreFileProvider.isPresent) {
+                signingConfig = signingConfigs.getByName("release")
+            }
             optimization {
                 enable = true
                 packageScope = setOf("androidx.**", "kotlin.**", "kotlinx.**")
+            }
+            vcsInfo {
+                include = false
             }
         }
     }

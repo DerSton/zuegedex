@@ -1,0 +1,74 @@
+name: Release
+
+on:
+  push:
+    tags: ['v*']
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Verify version
+        env:
+          TAG: ${{ github.ref_name }}
+        run: grep -Eq "versionName[[:space:]]*=[[:space:]]*\"${TAG#v}\"" app/build.gradle.kts
+
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6
+        with:
+          distribution: temurin
+          java-version: 25
+
+      - uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6
+        with:
+          cache-read-only: true
+          cache-provider: basic
+
+      - name: Build signed APK
+        env:
+          SIGNING_KEYSTORE_BASE64: ${{ secrets.SIGNING_KEYSTORE_BASE64 }}
+          KEYSTORE_FILE: ${{ runner.temp }}/release.jks
+          KEYSTORE_PASSWORD: ${{ secrets.SIGNING_KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.SIGNING_KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.SIGNING_KEY_PASSWORD }}
+        run: |
+          trap 'rm -f "$KEYSTORE_FILE"' EXIT
+          printf '%s' "$SIGNING_KEYSTORE_BASE64" | base64 -di > "$KEYSTORE_FILE"
+          chmod 600 "$KEYSTORE_FILE"
+          ./gradlew testDebugUnitTest assembleRelease
+
+      - name: Verify & package APK
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          APK="app/build/outputs/apk/release/app-release.apk"
+          APKSIGNER=$(find "$ANDROID_HOME/build-tools" -name apksigner | sort -V | tail -n 1)
+          "$APKSIGNER" verify --verbose "$APK"
+          OUT="zuegedex-${TAG}.apk"
+          cp "$APK" "$OUT"
+          sha256sum "$OUT" > "${OUT}.sha256"
+
+      - uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8 # v4
+        with:
+          subject-path: zuegedex-${{ github.ref_name }}.apk
+
+      - name: Create draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          ARGS=(--draft --generate-notes)
+          [[ "$TAG" == *-* ]] && ARGS+=(--prerelease)
+          gh release create "$TAG" "zuegedex-${TAG}.apk" "zuegedex-${TAG}.apk.sha256" "${ARGS[@]}"

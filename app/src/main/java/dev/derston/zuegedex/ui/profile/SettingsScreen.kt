@@ -34,13 +34,13 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalLocale
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import dev.derston.zuegedex.R
 import dev.derston.zuegedex.ui.components.appVersionName
 import dev.derston.zuegedex.ui.components.openAppLanguageSettings
 import dev.derston.zuegedex.ui.components.openUrlInBrowser
-import java.util.Locale
 
 private const val AUTHOR_GITHUB_URL = "https://github.com/DerSton"
 
@@ -55,8 +55,8 @@ fun SettingsScreen(
 ) {
     val context = LocalContext.current
     val versionName = remember(context) { appVersionName(context) }
-    val currentLanguage = remember {
-        val locale = Locale.getDefault()
+    val locale = LocalLocale.current.platformLocale
+    val currentLanguage = remember(locale) {
         locale.getDisplayLanguage(locale).replaceFirstChar { it.titlecase(locale) }
     }
     val scrollBehavior = TopAppBarDefaults.pinnedScrollBehavior()
