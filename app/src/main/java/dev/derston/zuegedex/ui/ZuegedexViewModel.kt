@@ -52,6 +52,8 @@ sealed interface AppScreen {
     ) : AppScreen
     data object PickSeries : AppScreen
     data class PickLivery(val seriesId: String) : AppScreen
+    data object Settings : AppScreen
+    data object Licenses : AppScreen
 }
 
 data class EditorDraft(
@@ -74,7 +76,6 @@ data class ZuegedexUiState(
     val selectedTab: MainTab = MainTab.COLLECTION,
     val backStack: List<AppScreen> = listOf(AppScreen.Tabs),
     val activeLiveryDetailId: String? = null,
-    val showAboutSheet: Boolean = false,
     val editorDraft: EditorDraft = EditorDraft(),
     val isSaving: Boolean = false
 ) {
@@ -86,7 +87,6 @@ private data class NavState(
     val selectedTab: MainTab = MainTab.COLLECTION,
     val backStack: List<AppScreen> = listOf(AppScreen.Tabs),
     val activeLiveryDetailId: String? = null,
-    val showAboutSheet: Boolean = false,
     val editorDraft: EditorDraft = EditorDraft(),
     val isSaving: Boolean = false
 )
@@ -116,7 +116,6 @@ class ZuegedexViewModel(
             selectedTab = nav.selectedTab,
             backStack = nav.backStack,
             activeLiveryDetailId = nav.activeLiveryDetailId,
-            showAboutSheet = nav.showAboutSheet,
             editorDraft = nav.editorDraft,
             isSaving = nav.isSaving
         )
@@ -155,12 +154,16 @@ class ZuegedexViewModel(
         navState.update { it.copy(activeLiveryDetailId = null) }
     }
 
-    fun openAboutSheet() {
-        navState.update { it.copy(showAboutSheet = true) }
+    fun openSettings() {
+        navState.update { state ->
+            state.copy(backStack = state.backStack + AppScreen.Settings)
+        }
     }
 
-    fun closeAboutSheet() {
-        navState.update { it.copy(showAboutSheet = false) }
+    fun openLicenses() {
+        navState.update { state ->
+            state.copy(backStack = state.backStack + AppScreen.Licenses)
+        }
     }
 
     fun openSetDetail(setId: String) {

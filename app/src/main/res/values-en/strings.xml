@@ -52,14 +52,17 @@
     <string name="profile_progress_ratio">%1$d / %2$d</string>
     <string name="profile_percentage">%1$d %%</string>
     <string name="profile_sets_header">Sets</string>
-    <string name="profile_settings_header">Settings</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_general">General</string>
     <string name="profile_language">Language</string>
     <string name="profile_language_default">English</string>
     <string name="profile_self_driven_title">Driven myself</string>
     <string name="profile_self_driven_subtitle">Show as status in editor</string>
     <string name="profile_with_photo">With photo</string>
-    <string name="profile_about_title">About Zuegedex</string>
-    <string name="profile_about_subtitle">Version %1$s</string>
+    <string name="profile_about_header">About</string>
+    <string name="profile_version_label">Version</string>
+    <string name="profile_author_label">Author</string>
+    <string name="profile_author_value">DerSton</string>
 
     <!-- Livery Detail -->
     <string name="detail_no_photo">No photo yet</string>
@@ -74,20 +77,18 @@
     <string name="detail_my_sightings">Sightings (%1$d)</string>
     <string name="detail_wikipedia">Wikipedia</string>
 
-    <!-- About -->
-    <string name="about_description">Local catalog for train classes, liveries, and sightings.</string>
-    <string name="about_code_label">Code</string>
-    <string name="about_code_value">GPL-3.0-or-later</string>
-    <string name="about_catalog_label">Catalog</string>
-    <string name="about_catalog_value">CC BY-SA 4.0</string>
-    <string name="about_content_value">%1$d series, %2$d liveries</string>
-    <string name="about_stations_label">Stations</string>
-    <string name="about_stations_supporting">DB InfraGO AG</string>
-    <string name="about_stations_value">CC BY 4.0</string>
-    <string name="about_sources_label">Sources</string>
-    <string name="about_sources_value">Wikipedia, Wikidata</string>
-    <string name="about_author_label">Author</string>
-    <string name="about_author_value">DerSton</string>
+    <!-- Licenses -->
+    <string name="licenses_title">Licenses</string>
+    <string name="licenses_section_app_data">App &amp; data</string>
+    <string name="licenses_code_label">Source code</string>
+    <string name="licenses_code_value">GPL-3.0-or-later</string>
+    <string name="licenses_catalog_label">Catalog</string>
+    <string name="licenses_catalog_value">CC BY-SA 4.0</string>
+    <string name="licenses_stations_label">Stations</string>
+    <string name="licenses_stations_supporting">DB InfraGO AG</string>
+    <string name="licenses_stations_value">CC BY 4.0</string>
+    <string name="licenses_section_libraries">Libraries</string>
+    <string name="license_apache_2">Apache-2.0</string>
 
     <!-- Sighting Editor -->
     <string name="editor_new_title">New sighting</string>

@@ -39,9 +39,10 @@ import dev.derston.zuegedex.ui.editor.PickLiveryScreen
 import dev.derston.zuegedex.ui.editor.PickSeriesScreen
 import dev.derston.zuegedex.ui.editor.SightingEditorScreen
 import dev.derston.zuegedex.ui.logbook.LogbookScreen
-import dev.derston.zuegedex.ui.profile.AboutSheet
+import dev.derston.zuegedex.ui.profile.LicensesScreen
 import dev.derston.zuegedex.ui.profile.ProfileScreen
 import dev.derston.zuegedex.ui.profile.SetDetailScreen
+import dev.derston.zuegedex.ui.profile.SettingsScreen
 import kotlinx.coroutines.launch
 
 @Composable
@@ -152,9 +153,8 @@ fun ZuegedexApp(container: AppContainer) {
                         catalog = state.catalog,
                         progressByLivery = state.progressByLivery,
                         showSelfDriven = state.showSelfDriven,
-                        onShowSelfDrivenChange = viewModel::setShowSelfDriven,
                         onSetClick = viewModel::openSetDetail,
-                        onAboutClick = viewModel::openAboutSheet,
+                        onSettingsClick = viewModel::openSettings,
                         bottomOverlayPadding = tabBottomPadding
                     )
                 }
@@ -240,6 +240,19 @@ fun ZuegedexApp(container: AppContainer) {
                     )
                 }
             }
+
+            AppScreen.Settings -> {
+                SettingsScreen(
+                    showSelfDriven = state.showSelfDriven,
+                    onShowSelfDrivenChange = viewModel::setShowSelfDriven,
+                    onLicensesClick = viewModel::openLicenses,
+                    onBack = viewModel::navigateBack
+                )
+            }
+
+            AppScreen.Licenses -> {
+                LicensesScreen(onBack = viewModel::navigateBack)
+            }
         }
     }
 
@@ -257,14 +270,6 @@ fun ZuegedexApp(container: AppContainer) {
             onDismiss = viewModel::closeLiveryDetail,
             onAddSighting = { viewModel.openNewSighting(preselectedLiveryId = activeLivery.id) },
             onEditSighting = viewModel::openEditSighting
-        )
-    }
-
-    if (state.showAboutSheet) {
-        AboutSheet(
-            seriesCount = state.catalog?.series?.size ?: 0,
-            liveryCount = state.catalog?.liveryById?.size ?: 0,
-            onDismiss = viewModel::closeAboutSheet
         )
     }
 }

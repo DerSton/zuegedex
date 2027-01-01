@@ -9,21 +9,19 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.rounded.Badge
 import androidx.compose.material.icons.rounded.ChevronRight
-import androidx.compose.material.icons.rounded.Info
-import androidx.compose.material.icons.rounded.Language
+import androidx.compose.material.icons.rounded.Settings
 import androidx.compose.material3.Card
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.LinearWavyProgressIndicator
 import androidx.compose.material3.ListItemDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SegmentedListItem
-import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
@@ -32,7 +30,6 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.input.nestedscroll.nestedScroll
-import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -41,9 +38,6 @@ import dev.derston.zuegedex.data.catalog.Catalog
 import dev.derston.zuegedex.data.catalog.localized
 import dev.derston.zuegedex.data.sighting.CollectionStatus
 import dev.derston.zuegedex.data.sighting.LiveryProgress
-import dev.derston.zuegedex.ui.components.appVersionName
-import dev.derston.zuegedex.ui.components.openAppLanguageSettings
-import java.util.Locale
 
 @OptIn(ExperimentalMaterial3Api::class, ExperimentalMaterial3ExpressiveApi::class)
 @Composable
@@ -51,14 +45,11 @@ fun ProfileScreen(
     catalog: Catalog?,
     progressByLivery: Map<String, LiveryProgress>,
     showSelfDriven: Boolean,
-    onShowSelfDrivenChange: (Boolean) -> Unit,
     onSetClick: (String) -> Unit,
-    onAboutClick: () -> Unit,
+    onSettingsClick: () -> Unit,
     bottomOverlayPadding: PaddingValues,
     modifier: Modifier = Modifier
 ) {
-    val context = LocalContext.current
-    val versionName = remember(context) { appVersionName(context) }
     val scrollBehavior = TopAppBarDefaults.pinnedScrollBehavior()
 
     val totalCount = catalog?.liveryById?.size ?: 0
@@ -82,10 +73,6 @@ fun ProfileScreen(
     val doneCount = statuses.count { it != CollectionStatus.UNDISCOVERED }
     val ratio = if (totalCount > 0) doneCount.toFloat() / totalCount else 0f
     val percent = (ratio * 100).toInt()
-    val currentLanguage = remember {
-        val locale = Locale.getDefault()
-        locale.getDisplayLanguage(locale).replaceFirstChar { it.titlecase(locale) }
-    }
     val itemColors = ListItemDefaults.segmentedColors(
         containerColor = MaterialTheme.colorScheme.surfaceContainerLow
     )
@@ -97,6 +84,14 @@ fun ProfileScreen(
         topBar = {
             TopAppBar(
                 title = { Text(stringResource(R.string.tab_profile)) },
+                actions = {
+                    IconButton(onClick = onSettingsClick) {
+                        Icon(
+                            imageVector = Icons.Rounded.Settings,
+                            contentDescription = stringResource(R.string.settings_title)
+                        )
+                    }
+                },
                 scrollBehavior = scrollBehavior
             )
         }
@@ -222,67 +217,6 @@ fun ProfileScreen(
                             )
                         }
                     }
-                }
-            }
-
-            item {
-                SectionHeader(stringResource(R.string.profile_settings_header))
-            }
-            item {
-                Column(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(horizontal = 16.dp),
-                    verticalArrangement = Arrangement.spacedBy(ListItemDefaults.SegmentedGap)
-                ) {
-                    SegmentedListItem(
-                        onClick = { openAppLanguageSettings(context) },
-                        shapes = ListItemDefaults.segmentedShapes(index = 0, count = 3),
-                        colors = itemColors,
-                        leadingContent = {
-                            Icon(imageVector = Icons.Rounded.Language, contentDescription = null)
-                        },
-                        supportingContent = {
-                            Text(currentLanguage.ifBlank { stringResource(R.string.profile_language_default) })
-                        },
-                        trailingContent = {
-                            Icon(imageVector = Icons.Rounded.ChevronRight, contentDescription = null)
-                        },
-                        content = { Text(stringResource(R.string.profile_language)) }
-                    )
-                    SegmentedListItem(
-                        onClick = { onShowSelfDrivenChange(!showSelfDriven) },
-                        shapes = ListItemDefaults.segmentedShapes(index = 1, count = 3),
-                        colors = itemColors,
-                        leadingContent = {
-                            Icon(imageVector = Icons.Rounded.Badge, contentDescription = null)
-                        },
-                        supportingContent = {
-                            Text(stringResource(R.string.profile_self_driven_subtitle))
-                        },
-                        trailingContent = {
-                            Switch(
-                                checked = showSelfDriven,
-                                onCheckedChange = onShowSelfDrivenChange
-                            )
-                        },
-                        content = { Text(stringResource(R.string.profile_self_driven_title)) }
-                    )
-                    SegmentedListItem(
-                        onClick = onAboutClick,
-                        shapes = ListItemDefaults.segmentedShapes(index = 2, count = 3),
-                        colors = itemColors,
-                        leadingContent = {
-                            Icon(imageVector = Icons.Rounded.Info, contentDescription = null)
-                        },
-                        supportingContent = {
-                            Text(stringResource(R.string.profile_about_subtitle, versionName))
-                        },
-                        trailingContent = {
-                            Icon(imageVector = Icons.Rounded.ChevronRight, contentDescription = null)
-                        },
-                        content = { Text(stringResource(R.string.profile_about_title)) }
-                    )
                 }
             }
         }
