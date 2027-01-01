@@ -75,7 +75,7 @@
     <string name="detail_wikipedia">Wikipedia</string>
 
     <!-- About -->
-    <string name="about_description">Local open-source app with no account and no internet permission.</string>
+    <string name="about_description">Local catalog for train classes, liveries, and sightings.</string>
     <string name="about_version_label">Version</string>
     <string name="about_version_value">1.0</string>
     <string name="about_code_label">Code</string>

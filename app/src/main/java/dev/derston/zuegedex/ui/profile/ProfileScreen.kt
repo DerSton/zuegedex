@@ -1,6 +1,5 @@
 package dev.derston.zuegedex.ui.profile
 
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
@@ -10,19 +9,20 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.Badge
 import androidx.compose.material.icons.rounded.ChevronRight
+import androidx.compose.material.icons.rounded.Info
+import androidx.compose.material.icons.rounded.Language
 import androidx.compose.material3.Card
-import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
-import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.LinearWavyProgressIndicator
-import androidx.compose.material3.ListItem
 import androidx.compose.material3.ListItemDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.SegmentedListItem
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
@@ -31,7 +31,6 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
@@ -77,6 +76,9 @@ fun ProfileScreen(
         val locale = Locale.getDefault()
         locale.getDisplayLanguage(locale).replaceFirstChar { it.titlecase(locale) }
     }
+    val itemColors = ListItemDefaults.segmentedColors(
+        containerColor = MaterialTheme.colorScheme.surfaceContainerLow
+    )
 
     Scaffold(
         modifier = modifier
@@ -146,52 +148,49 @@ fun ProfileScreen(
                     SectionHeader(stringResource(R.string.profile_sets_header))
                 }
                 item {
-                    Card(
+                    Column(
                         modifier = Modifier
                             .fillMaxWidth()
                             .padding(horizontal = 16.dp),
-                        colors = CardDefaults.cardColors(
-                            containerColor = MaterialTheme.colorScheme.surfaceContainerLow
-                        )
+                        verticalArrangement = Arrangement.spacedBy(ListItemDefaults.SegmentedGap)
                     ) {
-                        Column {
-                            catalog.sets.forEachIndexed { index, set ->
-                                val setTotal = set.liveryIds.size
-                                val setDone = set.liveryIds.count { id ->
-                                    (progressByLivery[id]?.status ?: CollectionStatus.UNDISCOVERED) !=
-                                        CollectionStatus.UNDISCOVERED
-                                }
-                                val setRatio = if (setTotal > 0) setDone.toFloat() / setTotal else 0f
-
-                                ListItem(
-                                    modifier = Modifier.clickable { onSetClick(set.id) },
-                                    colors = ListItemDefaults.colors(containerColor = Color.Transparent),
-                                    headlineContent = { Text(set.title.localized()) },
-                                    supportingContent = {
-                                        LinearProgressIndicator(
-                                            progress = { setRatio },
-                                            modifier = Modifier
-                                                .fillMaxWidth()
-                                                .padding(top = 8.dp)
-                                        )
-                                    },
-                                    trailingContent = {
-                                        Row(verticalAlignment = Alignment.CenterVertically) {
-                                            Text(
-                                                text = stringResource(R.string.profile_progress_ratio, setDone, setTotal),
-                                                style = MaterialTheme.typography.labelLarge
-                                            )
-                                            Icon(
-                                                imageVector = Icons.Rounded.ChevronRight,
-                                                contentDescription = null
-                                            )
-                                        }
-                                    }
-                                )
-                                if (index < catalog.sets.lastIndex) {
-                                    HorizontalDivider()
-                                }
+                        catalog.sets.forEachIndexed { index, set ->
+                            val setTotal = set.liveryIds.size
+                            val setDone = set.liveryIds.count { id ->
+                                (progressByLivery[id]?.status ?: CollectionStatus.UNDISCOVERED) !=
+                                    CollectionStatus.UNDISCOVERED
                             }
+                            val setRatio = if (setTotal > 0) setDone.toFloat() / setTotal else 0f
+
+                            SegmentedListItem(
+                                onClick = { onSetClick(set.id) },
+                                shapes = ListItemDefaults.segmentedShapes(
+                                    index = index,
+                                    count = catalog.sets.size
+                                ),
+                                colors = itemColors,
+                                supportingContent = {
+                                    LinearProgressIndicator(
+                                        progress = { setRatio },
+                                        modifier = Modifier
+                                            .fillMaxWidth()
+                                            .padding(top = 8.dp)
+                                    )
+                                },
+                                trailingContent = {
+                                    Row(verticalAlignment = Alignment.CenterVertically) {
+                                        Text(
+                                            text = stringResource(R.string.profile_progress_ratio, setDone, setTotal),
+                                            style = MaterialTheme.typography.labelLarge
+                                        )
+                                        Icon(
+                                            imageVector = Icons.Rounded.ChevronRight,
+                                            contentDescription = null
+                                        )
+                                    }
+                                },
+                                content = { Text(set.title.localized()) }
+                            )
                         }
                     }
                 }
@@ -201,50 +200,60 @@ fun ProfileScreen(
                 SectionHeader(stringResource(R.string.profile_settings_header))
             }
             item {
-                Card(
+                Column(
                     modifier = Modifier
                         .fillMaxWidth()
                         .padding(horizontal = 16.dp),
-                    colors = CardDefaults.cardColors(
-                        containerColor = MaterialTheme.colorScheme.surfaceContainerLow
-                    )
+                    verticalArrangement = Arrangement.spacedBy(ListItemDefaults.SegmentedGap)
                 ) {
-                    Column {
-                        ListItem(
-                            modifier = Modifier.clickable { openAppLanguageSettings(context) },
-                            colors = ListItemDefaults.colors(containerColor = Color.Transparent),
-                            headlineContent = { Text(stringResource(R.string.profile_language)) },
-                            supportingContent = {
-                                Text(currentLanguage.ifBlank { stringResource(R.string.profile_language_default) })
-                            },
-                            trailingContent = {
-                                Icon(imageVector = Icons.Rounded.ChevronRight, contentDescription = null)
-                            }
-                        )
-                        HorizontalDivider()
-                        ListItem(
-                            modifier = Modifier.clickable { onShowSelfDrivenChange(!showSelfDriven) },
-                            colors = ListItemDefaults.colors(containerColor = Color.Transparent),
-                            headlineContent = { Text(stringResource(R.string.profile_self_driven_title)) },
-                            supportingContent = { Text(stringResource(R.string.profile_self_driven_subtitle)) },
-                            trailingContent = {
-                                Switch(
-                                    checked = showSelfDriven,
-                                    onCheckedChange = onShowSelfDrivenChange
-                                )
-                            }
-                        )
-                        HorizontalDivider()
-                        ListItem(
-                            modifier = Modifier.clickable { onAboutClick() },
-                            colors = ListItemDefaults.colors(containerColor = Color.Transparent),
-                            headlineContent = { Text(stringResource(R.string.profile_about_title)) },
-                            supportingContent = { Text(stringResource(R.string.profile_about_subtitle, versionName)) },
-                            trailingContent = {
-                                Icon(imageVector = Icons.Rounded.ChevronRight, contentDescription = null)
-                            }
-                        )
-                    }
+                    SegmentedListItem(
+                        onClick = { openAppLanguageSettings(context) },
+                        shapes = ListItemDefaults.segmentedShapes(index = 0, count = 3),
+                        colors = itemColors,
+                        leadingContent = {
+                            Icon(imageVector = Icons.Rounded.Language, contentDescription = null)
+                        },
+                        supportingContent = {
+                            Text(currentLanguage.ifBlank { stringResource(R.string.profile_language_default) })
+                        },
+                        trailingContent = {
+                            Icon(imageVector = Icons.Rounded.ChevronRight, contentDescription = null)
+                        },
+                        content = { Text(stringResource(R.string.profile_language)) }
+                    )
+                    SegmentedListItem(
+                        onClick = { onShowSelfDrivenChange(!showSelfDriven) },
+                        shapes = ListItemDefaults.segmentedShapes(index = 1, count = 3),
+                        colors = itemColors,
+                        leadingContent = {
+                            Icon(imageVector = Icons.Rounded.Badge, contentDescription = null)
+                        },
+                        supportingContent = {
+                            Text(stringResource(R.string.profile_self_driven_subtitle))
+                        },
+                        trailingContent = {
+                            Switch(
+                                checked = showSelfDriven,
+                                onCheckedChange = onShowSelfDrivenChange
+                            )
+                        },
+                        content = { Text(stringResource(R.string.profile_self_driven_title)) }
+                    )
+                    SegmentedListItem(
+                        onClick = onAboutClick,
+                        shapes = ListItemDefaults.segmentedShapes(index = 2, count = 3),
+                        colors = itemColors,
+                        leadingContent = {
+                            Icon(imageVector = Icons.Rounded.Info, contentDescription = null)
+                        },
+                        supportingContent = {
+                            Text(stringResource(R.string.profile_about_subtitle, versionName))
+                        },
+                        trailingContent = {
+                            Icon(imageVector = Icons.Rounded.ChevronRight, contentDescription = null)
+                        },
+                        content = { Text(stringResource(R.string.profile_about_title)) }
+                    )
                 }
             }
         }

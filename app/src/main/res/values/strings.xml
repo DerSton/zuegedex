@@ -75,7 +75,7 @@
     <string name="detail_wikipedia">Wikipedia</string>
 
     <!-- About -->
-    <string name="about_description">Lokale Open-Source-App ohne Account und ohne Internet-Berechtigung.</string>
+    <string name="about_description">Lokaler Katalog für Baureihen, Lackierungen und Sichtungen.</string>
     <string name="about_version_label">Version</string>
     <string name="about_version_value">1.0</string>
     <string name="about_code_label">Code</string>
