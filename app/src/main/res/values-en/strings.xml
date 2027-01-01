@@ -77,7 +77,6 @@
     <!-- About -->
     <string name="about_description">Local catalog for train classes, liveries, and sightings.</string>
     <string name="about_version_label">Version</string>
-    <string name="about_version_value">1.0</string>
     <string name="about_code_label">Code</string>
     <string name="about_code_value">GPL-3.0-or-later</string>
     <string name="about_catalog_label">Catalog</string>

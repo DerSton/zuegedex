@@ -90,7 +90,7 @@ fun LocalPhotoImage(
     val cacheKey = file?.let { "${it.absolutePath}@$maxSizePx" }
     val cached = cacheKey?.let(photoMemoryCache::get)
     val bitmap by produceState<ImageBitmap?>(initialValue = cached, key1 = cacheKey) {
-        if (cacheKey == null || file == null) {
+        if (file == null || cacheKey == null) {
             value = null
             return@produceState
         }

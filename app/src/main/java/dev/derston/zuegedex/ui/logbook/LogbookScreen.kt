@@ -1,7 +1,6 @@
 package dev.derston.zuegedex.ui.logbook
 
 import androidx.compose.foundation.ExperimentalFoundationApi
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
@@ -10,15 +9,16 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.MenuBook
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.Icon
-import androidx.compose.material3.ListItem
+import androidx.compose.material3.ListItemDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.SegmentedListItem
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
@@ -64,6 +64,9 @@ fun LogbookScreen(
     val locale = Locale.getDefault()
     val monthFormatter = remember(locale) { DateTimeFormatter.ofPattern("MMMM yyyy", locale) }
     val dateFormatter = remember(locale) { DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM).withLocale(locale) }
+    val itemColors = ListItemDefaults.segmentedColors(
+        containerColor = MaterialTheme.colorScheme.surfaceContainerLow
+    )
 
     val grouped = remember(sightings) {
         sightings.groupBy { YearMonth.from(it.spottedOn) }
@@ -116,9 +119,12 @@ fun LogbookScreen(
             LazyColumn(
                 modifier = Modifier.fillMaxSize(),
                 contentPadding = PaddingValues(
+                    start = 16.dp,
+                    end = 16.dp,
                     top = innerPadding.calculateTopPadding(),
                     bottom = bottomOverlayPadding.calculateBottomPadding() + 16.dp
-                )
+                ),
+                verticalArrangement = Arrangement.spacedBy(ListItemDefaults.SegmentedGap)
             ) {
                 grouped.forEach { (month, items) ->
                     stickyHeader(key = "month-${month}") {
@@ -128,20 +134,22 @@ fun LogbookScreen(
                         ) {
                             Text(
                                 text = month.format(monthFormatter),
-                                style = MaterialTheme.typography.labelLarge,
+                                style = MaterialTheme.typography.titleSmall,
                                 color = MaterialTheme.colorScheme.primary,
-                                modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp)
+                                modifier = Modifier.padding(top = 12.dp, bottom = 6.dp)
                             )
                         }
                     }
-                    items(items = items, key = { it.id }) { sighting ->
+                    itemsIndexed(items = items, key = { _, item -> item.id }) { index, sighting ->
                         val livery = catalog?.liveryById?.get(sighting.liveryId)
                         val series = livery?.let { catalog.seriesById[it.seriesId] }
                         val hasPhoto = !sighting.photoFileName.isNullOrBlank()
                         val photoFile = if (hasPhoto) sighting.photoFileName.let(photoStorage::resolve) else null
 
-                        ListItem(
-                            modifier = Modifier.clickable { onSightingClick(sighting) },
+                        SegmentedListItem(
+                            onClick = { onSightingClick(sighting) },
+                            shapes = ListItemDefaults.segmentedShapes(index = index, count = items.size),
+                            colors = itemColors,
                             leadingContent = if (photoFile != null) {
                                 {
                                     LocalPhotoImage(
@@ -157,9 +165,6 @@ fun LogbookScreen(
                                 }
                             } else {
                                 null
-                            },
-                            headlineContent = {
-                                Text(series?.name ?: sighting.liveryId)
                             },
                             supportingContent = {
                                 Column {
@@ -196,6 +201,9 @@ fun LogbookScreen(
                                         )
                                     }
                                 }
+                            },
+                            content = {
+                                Text(series?.name ?: sighting.liveryId)
                             }
                         )
                     }

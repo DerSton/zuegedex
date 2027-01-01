@@ -1,6 +1,5 @@
 package dev.derston.zuegedex.ui.editor
 
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
@@ -11,17 +10,20 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.ChevronRight
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
-import androidx.compose.material3.ListItem
+import androidx.compose.material3.ListItemDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.SegmentedListItem
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.runtime.Composable
@@ -43,7 +45,7 @@ import dev.derston.zuegedex.data.catalog.localized
 import dev.derston.zuegedex.ui.components.PillSearchField
 import dev.derston.zuegedex.ui.components.labelRes
 
-@OptIn(ExperimentalMaterial3Api::class)
+@OptIn(ExperimentalMaterial3Api::class, ExperimentalMaterial3ExpressiveApi::class)
 @Composable
 fun PickSeriesScreen(
     catalog: Catalog?,
@@ -53,6 +55,9 @@ fun PickSeriesScreen(
 ) {
     var query by rememberSaveable { mutableStateOf("") }
     var selectedCategory by rememberSaveable { mutableStateOf<TrainCategory?>(null) }
+    val itemColors = ListItemDefaults.segmentedColors(
+        containerColor = MaterialTheme.colorScheme.surfaceContainerLow
+    )
 
     val filteredSeries = remember(catalog, query, selectedCategory) {
         val needle = query.trim().lowercase()
@@ -130,18 +135,27 @@ fun PickSeriesScreen(
 
             LazyColumn(
                 modifier = Modifier.fillMaxSize(),
-                contentPadding = PaddingValues(bottom = innerPadding.calculateBottomPadding() + 16.dp)
+                contentPadding = PaddingValues(
+                    start = 16.dp,
+                    end = 16.dp,
+                    bottom = innerPadding.calculateBottomPadding() + 16.dp
+                ),
+                verticalArrangement = Arrangement.spacedBy(ListItemDefaults.SegmentedGap)
             ) {
-                items(items = filteredSeries, key = { it.id }) { series ->
-                    ListItem(
-                        modifier = Modifier.clickable {
+                itemsIndexed(items = filteredSeries, key = { _, it -> it.id }) { index, series ->
+                    SegmentedListItem(
+                        onClick = {
                             if (series.liveries.size == 1) {
                                 onSelectSingleLivery(series.liveries.first().id)
                             } else {
                                 onOpenSeriesLiveries(series)
                             }
                         },
-                        headlineContent = { Text(series.name) },
+                        shapes = ListItemDefaults.segmentedShapes(
+                            index = index,
+                            count = filteredSeries.size
+                        ),
+                        colors = itemColors,
                         supportingContent = { Text(series.code) },
                         trailingContent = {
                             Row(verticalAlignment = Alignment.CenterVertically) {
@@ -159,7 +173,8 @@ fun PickSeriesScreen(
                                     contentDescription = null
                                 )
                             }
-                        }
+                        },
+                        content = { Text(series.name) }
                     )
                 }
             }

@@ -37,12 +37,13 @@ import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.FilledTonalIconButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
-import androidx.compose.material3.ListItem
+import androidx.compose.material3.ListItemDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedCard
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.SegmentedListItem
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -177,7 +178,7 @@ fun SightingEditorScreen(
         ) {
             item {
                 EditorSection(title = stringResource(R.string.editor_section_train)) {
-                    if (selectedSeries != null && selectedLivery != null) {
+                    if (selectedLivery != null && selectedSeries != null) {
                         Card(
                             onClick = onPickTrain,
                             modifier = Modifier.fillMaxWidth()
@@ -353,11 +354,14 @@ fun SightingEditorScreen(
                         }
                     }
                     if (showSelfDriven) {
-                        ListItem(
-                            modifier = Modifier.clickable {
+                        SegmentedListItem(
+                            onClick = {
                                 onDraftChange { it.copy(drivenMyself = !it.drivenMyself) }
                             },
-                            headlineContent = { Text(stringResource(R.string.status_driven_myself)) },
+                            shapes = ListItemDefaults.segmentedShapes(index = 0, count = 1),
+                            colors = ListItemDefaults.segmentedColors(
+                                containerColor = MaterialTheme.colorScheme.surfaceContainerLow
+                            ),
                             trailingContent = {
                                 Switch(
                                     checked = draft.drivenMyself,
@@ -365,7 +369,8 @@ fun SightingEditorScreen(
                                         onDraftChange { it.copy(drivenMyself = checked) }
                                     }
                                 )
-                            }
+                            },
+                            content = { Text(stringResource(R.string.status_driven_myself)) }
                         )
                     }
                 }

@@ -247,7 +247,7 @@ fun ZuegedexApp(container: AppContainer) {
 
     val activeLivery = state.activeLiveryDetailId?.let { state.catalog?.liveryById?.get(it) }
     val activeSeries = activeLivery?.let { state.catalog?.seriesById?.get(it.seriesId) }
-    if (activeSeries != null && activeLivery != null) {
+    if (activeLivery != null && activeSeries != null) {
         LiveryDetailSheet(
             series = activeSeries,
             livery = activeLivery,

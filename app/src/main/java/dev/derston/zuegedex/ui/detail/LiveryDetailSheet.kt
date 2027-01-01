@@ -20,13 +20,13 @@ import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.Icon
-import androidx.compose.material3.ListItem
+import androidx.compose.material3.ListItemDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.SegmentedListItem
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
-import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -68,8 +68,10 @@ fun LiveryDetailSheet(
     onEditSighting: (Sighting) -> Unit
 ) {
     val context = LocalContext.current
-    val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
     val locale = Locale.getDefault()
+    val itemColors = ListItemDefaults.segmentedColors(
+        containerColor = MaterialTheme.colorScheme.surfaceContainerHigh
+    )
     val dateFormatter = remember(locale) {
         DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM).withLocale(locale)
     }
@@ -84,8 +86,7 @@ fun LiveryDetailSheet(
     val driveLabels = series.drives.map { stringResource(it.labelRes()) }.joinToString(", ")
 
     ModalBottomSheet(
-        onDismissRequest = onDismiss,
-        sheetState = sheetState
+        onDismissRequest = onDismiss
     ) {
         Column(
             modifier = Modifier
@@ -200,45 +201,52 @@ fun LiveryDetailSheet(
             }
 
             if (sightings.isNotEmpty()) {
-                Column {
+                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     Text(
                         text = stringResource(R.string.detail_my_sightings, sightings.size),
                         style = MaterialTheme.typography.titleSmall,
                         color = MaterialTheme.colorScheme.primary
                     )
-                    sightings.forEach { sighting ->
-                        ListItem(
-                            modifier = Modifier.clickable { onEditSighting(sighting) },
-                            headlineContent = {
-                                Text(sighting.spottedOn.format(dateFormatter))
-                            },
-                            supportingContent = {
-                                val detailParts = listOfNotNull(
-                                    sighting.location?.takeIf { it.isNotBlank() },
-                                    sighting.line?.takeIf { it.isNotBlank() },
-                                    sighting.unitNumber?.takeIf { it.isNotBlank() }
-                                )
-                                if (detailParts.isNotEmpty()) {
-                                    Text(detailParts.joinToString(" "))
-                                }
-                            },
-                            trailingContent = {
-                                Column(horizontalAlignment = Alignment.End) {
-                                    Text(
-                                        text = stringResource(sighting.status.labelRes()),
-                                        style = MaterialTheme.typography.labelMedium,
-                                        color = MaterialTheme.colorScheme.primary
+                    Column(verticalArrangement = Arrangement.spacedBy(ListItemDefaults.SegmentedGap)) {
+                        sightings.forEachIndexed { index, sighting ->
+                            SegmentedListItem(
+                                onClick = { onEditSighting(sighting) },
+                                shapes = ListItemDefaults.segmentedShapes(
+                                    index = index,
+                                    count = sightings.size
+                                ),
+                                colors = itemColors,
+                                supportingContent = {
+                                    val detailParts = listOfNotNull(
+                                        sighting.location?.takeIf { it.isNotBlank() },
+                                        sighting.line?.takeIf { it.isNotBlank() },
+                                        sighting.unitNumber?.takeIf { it.isNotBlank() }
                                     )
-                                    if (showSelfDriven && sighting.drivenMyself) {
-                                        Text(
-                                            text = stringResource(R.string.status_driven_myself),
-                                            style = MaterialTheme.typography.labelSmall,
-                                            color = MaterialTheme.colorScheme.secondary
-                                        )
+                                    if (detailParts.isNotEmpty()) {
+                                        Text(detailParts.joinToString(" "))
                                     }
+                                },
+                                trailingContent = {
+                                    Column(horizontalAlignment = Alignment.End) {
+                                        Text(
+                                            text = stringResource(sighting.status.labelRes()),
+                                            style = MaterialTheme.typography.labelMedium,
+                                            color = MaterialTheme.colorScheme.primary
+                                        )
+                                        if (showSelfDriven && sighting.drivenMyself) {
+                                            Text(
+                                                text = stringResource(R.string.status_driven_myself),
+                                                style = MaterialTheme.typography.labelSmall,
+                                                color = MaterialTheme.colorScheme.secondary
+                                            )
+                                        }
+                                    }
+                                },
+                                content = {
+                                    Text(sighting.spottedOn.format(dateFormatter))
                                 }
-                            }
-                        )
+                            )
+                        }
                     }
                 }
             }
