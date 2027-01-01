@@ -1,0 +1,168 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Zuegedex Catalog",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion"],
+  "anyOf": [
+    { "required": ["series"] },
+    { "required": ["sets"] }
+  ],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "const": 1 },
+    "series": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/series" }
+    },
+    "sets": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/set" }
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "region": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}(?:-[A-Z0-9]{1,3})?$"
+    },
+    "localizedText": {
+      "type": "object",
+      "required": ["de"],
+      "propertyNames": {
+        "pattern": "^[a-z]{2}(?:-[A-Z]{2})?$"
+      },
+      "additionalProperties": { "type": "string", "minLength": 1 }
+    },
+    "wikipediaLinks": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "pattern": "^[a-z]{2,3}(?:-[a-z-]+)?$"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^https://[a-z-]+\\.wikipedia\\.org/wiki/.+"
+      }
+    },
+    "category": {
+      "type": "string",
+      "enum": ["LONG_DISTANCE", "REGIONAL", "S_BAHN"]
+    },
+    "drive": {
+      "type": "string",
+      "enum": ["ELECTRIC", "DIESEL", "BATTERY", "HYDROGEN", "STEAM"]
+    },
+    "rarity": {
+      "type": "string",
+      "enum": ["COMMON", "UNCOMMON", "RARE", "LEGENDARY"]
+    },
+    "serviceStatus": {
+      "type": "string",
+      "enum": ["ACTIVE", "UPCOMING", "RETIRING", "HISTORICAL", "RETIRED"]
+    },
+    "series": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "code",
+        "name",
+        "categories",
+        "drives",
+        "maxSpeedKmh",
+        "regions",
+        "serviceStatus",
+        "liveries"
+      ],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "code": { "type": "string", "minLength": 1 },
+        "name": { "type": "string", "minLength": 1 },
+        "categories": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/category" }
+        },
+        "drives": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/drive" }
+        },
+        "maxSpeedKmh": { "type": "integer", "minimum": 1, "maximum": 1000 },
+        "builtFrom": { "type": ["integer", "null"], "minimum": 1800 },
+        "builtTo": { "type": ["integer", "null"], "minimum": 1800 },
+        "regions": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/region" }
+        },
+        "serviceStatus": { "$ref": "#/$defs/serviceStatus" },
+        "wikidataId": {
+          "type": "string",
+          "pattern": "^Q[1-9][0-9]*$"
+        },
+        "wikipedia": { "$ref": "#/$defs/wikipediaLinks" },
+        "liveries": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/livery" }
+        }
+      }
+    },
+    "livery": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "name",
+        "operator",
+        "rarity",
+        "isSpecial"
+      ],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "name": { "$ref": "#/$defs/localizedText" },
+        "operator": { "type": "string", "minLength": 1 },
+        "categories": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/category" }
+        },
+        "rarity": { "$ref": "#/$defs/rarity" },
+        "isSpecial": { "type": "boolean" },
+        "regions": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/region" }
+        },
+        "serviceStatus": { "$ref": "#/$defs/serviceStatus" }
+      }
+    },
+    "set": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "title", "liveryIds"],
+      "properties": {
+        "id": { "$ref": "#/$defs/id" },
+        "title": { "$ref": "#/$defs/localizedText" },
+        "description": { "$ref": "#/$defs/localizedText" },
+        "liveryIds": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/id" }
+        }
+      }
+    }
+  }
+}
