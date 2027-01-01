@@ -1,34 +1,30 @@
 package dev.derston.zuegedex.ui
 
 import androidx.activity.compose.BackHandler
-import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.PaddingValues
-import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.navigationBarsPadding
-import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.filled.MenuBook
+import androidx.compose.material.icons.automirrored.outlined.MenuBook
+import androidx.compose.material.icons.filled.Person
+import androidx.compose.material.icons.filled.Train
+import androidx.compose.material.icons.outlined.Person
+import androidx.compose.material.icons.outlined.Train
 import androidx.compose.material.icons.rounded.Add
-import androidx.compose.material.icons.rounded.CollectionsBookmark
-import androidx.compose.material.icons.rounded.MenuBook
-import androidx.compose.material.icons.rounded.Person
-import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.FloatingActionButton
-import androidx.compose.material3.FloatingToolbarDefaults
-import androidx.compose.material3.HorizontalFloatingToolbar
 import androidx.compose.material3.Icon
-import androidx.compose.material3.IconToggleButton
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.ShortNavigationBar
+import androidx.compose.material3.ShortNavigationBarItem
 import androidx.compose.material3.SnackbarDuration
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.SnackbarResult
+import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
@@ -48,7 +44,6 @@ import dev.derston.zuegedex.ui.profile.ProfileScreen
 import dev.derston.zuegedex.ui.profile.SetDetailScreen
 import kotlinx.coroutines.launch
 
-@OptIn(ExperimentalMaterial3ExpressiveApi::class)
 @Composable
 fun ZuegedexApp(container: AppContainer) {
     val viewModel: ZuegedexViewModel = viewModel(factory = ZuegedexViewModel.factory(container))
@@ -62,6 +57,8 @@ fun ZuegedexApp(container: AppContainer) {
     val undoText = stringResource(R.string.action_undo)
     val photoImportFailedText = stringResource(R.string.snackbar_photo_import_failed)
 
+    val showChrome = state.currentScreen is AppScreen.Tabs
+
     BackHandler(enabled = state.backStack.size > 1) {
         viewModel.navigateBack()
     }
@@ -69,96 +66,99 @@ fun ZuegedexApp(container: AppContainer) {
     Scaffold(
         modifier = Modifier.fillMaxSize(),
         snackbarHost = {
-            SnackbarHost(
-                hostState = snackbarHostState,
-                modifier = if (state.currentScreen is AppScreen.Tabs) {
-                    Modifier.padding(bottom = 88.dp)
-                } else {
-                    Modifier
+            SnackbarHost(hostState = snackbarHostState)
+        },
+        bottomBar = {
+            if (showChrome) {
+                ShortNavigationBar {
+                    ShortNavigationBarItem(
+                        selected = state.selectedTab == MainTab.COLLECTION,
+                        onClick = { viewModel.selectTab(MainTab.COLLECTION) },
+                        icon = {
+                            Icon(
+                                imageVector = if (state.selectedTab == MainTab.COLLECTION) {
+                                    Icons.Filled.Train
+                                } else {
+                                    Icons.Outlined.Train
+                                },
+                                contentDescription = null
+                            )
+                        },
+                        label = { Text(stringResource(R.string.tab_collection)) }
+                    )
+                    ShortNavigationBarItem(
+                        selected = state.selectedTab == MainTab.LOGBOOK,
+                        onClick = { viewModel.selectTab(MainTab.LOGBOOK) },
+                        icon = {
+                            Icon(
+                                imageVector = if (state.selectedTab == MainTab.LOGBOOK) {
+                                    Icons.AutoMirrored.Filled.MenuBook
+                                } else {
+                                    Icons.AutoMirrored.Outlined.MenuBook
+                                },
+                                contentDescription = null
+                            )
+                        },
+                        label = { Text(stringResource(R.string.tab_logbook)) }
+                    )
+                    ShortNavigationBarItem(
+                        selected = state.selectedTab == MainTab.PROFILE,
+                        onClick = { viewModel.selectTab(MainTab.PROFILE) },
+                        icon = {
+                            Icon(
+                                imageVector = if (state.selectedTab == MainTab.PROFILE) {
+                                    Icons.Filled.Person
+                                } else {
+                                    Icons.Outlined.Person
+                                },
+                                contentDescription = null
+                            )
+                        },
+                        label = { Text(stringResource(R.string.tab_profile)) }
+                    )
                 }
-            )
+            }
+        },
+        floatingActionButton = {
+            if (showChrome) {
+                FloatingActionButton(onClick = { viewModel.openNewSighting() }) {
+                    Icon(
+                        imageVector = Icons.Rounded.Add,
+                        contentDescription = stringResource(R.string.action_add_sighting)
+                    )
+                }
+            }
         }
-    ) { _ ->
+    ) { scaffoldPadding ->
+        val tabBottomPadding = PaddingValues(bottom = scaffoldPadding.calculateBottomPadding() + 72.dp)
         when (val screen = state.currentScreen) {
             AppScreen.Tabs -> {
-                val bottomOverlayPadding = PaddingValues(bottom = 96.dp)
-                Box(modifier = Modifier.fillMaxSize()) {
-                    when (state.selectedTab) {
-                        MainTab.COLLECTION -> CollectionScreen(
-                            catalog = state.catalog,
-                            progressByLivery = state.progressByLivery,
-                            showSelfDriven = state.showSelfDriven,
-                            photoStorage = viewModel.photoStorage,
-                            onLiveryClick = viewModel::openLiveryDetail,
-                            bottomOverlayPadding = bottomOverlayPadding
-                        )
-                        MainTab.LOGBOOK -> LogbookScreen(
-                            catalog = state.catalog,
-                            sightings = state.sightings,
-                            showSelfDriven = state.showSelfDriven,
-                            photoStorage = viewModel.photoStorage,
-                            onSightingClick = viewModel::openEditSighting,
-                            bottomOverlayPadding = bottomOverlayPadding
-                        )
-                        MainTab.PROFILE -> ProfileScreen(
-                            catalog = state.catalog,
-                            progressByLivery = state.progressByLivery,
-                            showSelfDriven = state.showSelfDriven,
-                            onShowSelfDrivenChange = viewModel::setShowSelfDriven,
-                            onSetClick = viewModel::openSetDetail,
-                            onAboutClick = viewModel::openAboutSheet,
-                            bottomOverlayPadding = bottomOverlayPadding
-                        )
-                    }
-
-                    Row(
-                        modifier = Modifier
-                            .align(Alignment.BottomCenter)
-                            .navigationBarsPadding()
-                            .padding(horizontal = 16.dp, vertical = 16.dp),
-                        horizontalArrangement = Arrangement.spacedBy(12.dp),
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
-                        HorizontalFloatingToolbar(
-                            expanded = true,
-                            colors = FloatingToolbarDefaults.standardFloatingToolbarColors()
-                        ) {
-                            IconToggleButton(
-                                checked = state.selectedTab == MainTab.COLLECTION,
-                                onCheckedChange = { viewModel.selectTab(MainTab.COLLECTION) }
-                            ) {
-                                Icon(
-                                    imageVector = Icons.Rounded.CollectionsBookmark,
-                                    contentDescription = stringResource(R.string.tab_collection)
-                                )
-                            }
-                            IconToggleButton(
-                                checked = state.selectedTab == MainTab.LOGBOOK,
-                                onCheckedChange = { viewModel.selectTab(MainTab.LOGBOOK) }
-                            ) {
-                                Icon(
-                                    imageVector = Icons.Rounded.MenuBook,
-                                    contentDescription = stringResource(R.string.tab_logbook)
-                                )
-                            }
-                            IconToggleButton(
-                                checked = state.selectedTab == MainTab.PROFILE,
-                                onCheckedChange = { viewModel.selectTab(MainTab.PROFILE) }
-                            ) {
-                                Icon(
-                                    imageVector = Icons.Rounded.Person,
-                                    contentDescription = stringResource(R.string.tab_profile)
-                                )
-                            }
-                        }
-
-                        FloatingActionButton(onClick = { viewModel.openNewSighting() }) {
-                            Icon(
-                                imageVector = Icons.Rounded.Add,
-                                contentDescription = stringResource(R.string.action_add_sighting)
-                            )
-                        }
-                    }
+                when (state.selectedTab) {
+                    MainTab.COLLECTION -> CollectionScreen(
+                        catalog = state.catalog,
+                        progressByLivery = state.progressByLivery,
+                        showSelfDriven = state.showSelfDriven,
+                        photoStorage = viewModel.photoStorage,
+                        onLiveryClick = viewModel::openLiveryDetail,
+                        bottomOverlayPadding = tabBottomPadding
+                    )
+                    MainTab.LOGBOOK -> LogbookScreen(
+                        catalog = state.catalog,
+                        sightings = state.sightings,
+                        showSelfDriven = state.showSelfDriven,
+                        photoStorage = viewModel.photoStorage,
+                        onSightingClick = viewModel::openEditSighting,
+                        bottomOverlayPadding = tabBottomPadding
+                    )
+                    MainTab.PROFILE -> ProfileScreen(
+                        catalog = state.catalog,
+                        progressByLivery = state.progressByLivery,
+                        showSelfDriven = state.showSelfDriven,
+                        onShowSelfDrivenChange = viewModel::setShowSelfDriven,
+                        onSetClick = viewModel::openSetDetail,
+                        onAboutClick = viewModel::openAboutSheet,
+                        bottomOverlayPadding = tabBottomPadding
+                    )
                 }
             }
 

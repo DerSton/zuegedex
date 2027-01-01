@@ -15,14 +15,12 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.ChevronRight
-import androidx.compose.material.icons.rounded.Search
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.ListItem
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
@@ -42,6 +40,7 @@ import dev.derston.zuegedex.data.catalog.Catalog
 import dev.derston.zuegedex.data.catalog.TrainCategory
 import dev.derston.zuegedex.data.catalog.TrainSeries
 import dev.derston.zuegedex.data.catalog.localized
+import dev.derston.zuegedex.ui.components.PillSearchField
 import dev.derston.zuegedex.ui.components.labelRes
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -90,17 +89,11 @@ fun PickSeriesScreen(
                 .fillMaxSize()
                 .padding(top = innerPadding.calculateTopPadding())
         ) {
-            OutlinedTextField(
-                value = query,
-                onValueChange = { query = it },
-                placeholder = { Text(stringResource(R.string.pick_series_placeholder)) },
-                leadingIcon = {
-                    Icon(imageVector = Icons.Rounded.Search, contentDescription = null)
-                },
-                singleLine = true,
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(horizontal = 16.dp)
+            PillSearchField(
+                query = query,
+                onQueryChange = { query = it },
+                placeholder = stringResource(R.string.pick_series_placeholder),
+                modifier = Modifier.padding(horizontal = 16.dp)
             )
 
             LazyRow(

@@ -23,10 +23,12 @@ import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.ButtonGroupDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.DatePicker
 import androidx.compose.material3.DatePickerDialog
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.ListItem
@@ -35,13 +37,11 @@ import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedCard
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
-import androidx.compose.material3.SegmentedButton
-import androidx.compose.material3.SegmentedButtonDefaults
-import androidx.compose.material3.SingleChoiceSegmentedButtonRow
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
+import androidx.compose.material3.ToggleButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.rememberDatePickerState
 import androidx.compose.runtime.Composable
@@ -68,7 +68,7 @@ import java.time.format.DateTimeFormatter
 import java.time.format.FormatStyle
 import java.util.Locale
 
-@OptIn(ExperimentalMaterial3Api::class)
+@OptIn(ExperimentalMaterial3Api::class, ExperimentalMaterial3ExpressiveApi::class)
 @Composable
 fun SightingEditorScreen(
     catalog: Catalog?,
@@ -126,6 +126,7 @@ fun SightingEditorScreen(
                     Button(
                         onClick = onSave,
                         enabled = selectedLivery != null && !isSaving,
+                        shapes = ButtonDefaults.shapes(),
                         modifier = Modifier.padding(end = 8.dp)
                     ) {
                         Text(stringResource(R.string.action_save))
@@ -288,22 +289,27 @@ fun SightingEditorScreen(
 
             item {
                 EditorSection(title = stringResource(R.string.editor_section_status)) {
-                    SingleChoiceSegmentedButtonRow(modifier = Modifier.fillMaxWidth()) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(ButtonGroupDefaults.ConnectedSpaceBetween)
+                    ) {
                         SightingStatus.entries.forEachIndexed { index, status ->
-                            SegmentedButton(
-                                shape = SegmentedButtonDefaults.itemShape(
-                                    index = index,
-                                    count = SightingStatus.entries.size
-                                ),
-                                selected = draft.status == status,
-                                onClick = { onDraftChange { it.copy(status = status) } },
-                                label = {
-                                    Text(
-                                        text = stringResource(status.labelRes()),
-                                        maxLines = 1
-                                    )
-                                }
-                            )
+                            val shapes = when (index) {
+                                0 -> ButtonGroupDefaults.connectedLeadingButtonShapes()
+                                SightingStatus.entries.lastIndex -> ButtonGroupDefaults.connectedTrailingButtonShapes()
+                                else -> ButtonGroupDefaults.connectedMiddleButtonShapes()
+                            }
+                            ToggleButton(
+                                checked = draft.status == status,
+                                onCheckedChange = { onDraftChange { it.copy(status = status) } },
+                                shapes = shapes,
+                                modifier = Modifier.weight(1f)
+                            ) {
+                                Text(
+                                    text = stringResource(status.labelRes()),
+                                    maxLines = 1
+                                )
+                            }
                         }
                     }
                     if (showSelfDriven) {
@@ -369,6 +375,7 @@ fun SightingEditorScreen(
                 item {
                     OutlinedButton(
                         onClick = { showDeleteDialog = true },
+                        shapes = ButtonDefaults.shapes(),
                         colors = ButtonDefaults.outlinedButtonColors(
                             contentColor = MaterialTheme.colorScheme.error
                         ),

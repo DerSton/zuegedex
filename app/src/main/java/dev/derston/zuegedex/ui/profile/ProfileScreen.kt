@@ -9,16 +9,18 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.ChevronRight
 import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.LinearWavyProgressIndicator
 import androidx.compose.material3.ListItem
+import androidx.compose.material3.ListItemDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Switch
@@ -29,6 +31,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
@@ -142,38 +145,55 @@ fun ProfileScreen(
                 item {
                     SectionHeader(stringResource(R.string.profile_sets_header))
                 }
-                items(items = catalog.sets, key = { it.id }) { set ->
-                    val setTotal = set.liveryIds.size
-                    val setDone = set.liveryIds.count { id ->
-                        (progressByLivery[id]?.status ?: CollectionStatus.UNDISCOVERED) !=
-                            CollectionStatus.UNDISCOVERED
-                    }
-                    val setRatio = if (setTotal > 0) setDone.toFloat() / setTotal else 0f
+                item {
+                    Card(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(horizontal = 16.dp),
+                        colors = CardDefaults.cardColors(
+                            containerColor = MaterialTheme.colorScheme.surfaceContainerLow
+                        )
+                    ) {
+                        Column {
+                            catalog.sets.forEachIndexed { index, set ->
+                                val setTotal = set.liveryIds.size
+                                val setDone = set.liveryIds.count { id ->
+                                    (progressByLivery[id]?.status ?: CollectionStatus.UNDISCOVERED) !=
+                                        CollectionStatus.UNDISCOVERED
+                                }
+                                val setRatio = if (setTotal > 0) setDone.toFloat() / setTotal else 0f
 
-                    ListItem(
-                        modifier = Modifier.clickable { onSetClick(set.id) },
-                        headlineContent = { Text(set.title.localized()) },
-                        supportingContent = {
-                            LinearProgressIndicator(
-                                progress = { setRatio },
-                                modifier = Modifier
-                                    .fillMaxWidth()
-                                    .padding(top = 8.dp)
-                            )
-                        },
-                        trailingContent = {
-                            Row(verticalAlignment = Alignment.CenterVertically) {
-                                Text(
-                                    text = stringResource(R.string.profile_progress_ratio, setDone, setTotal),
-                                    style = MaterialTheme.typography.labelLarge
+                                ListItem(
+                                    modifier = Modifier.clickable { onSetClick(set.id) },
+                                    colors = ListItemDefaults.colors(containerColor = Color.Transparent),
+                                    headlineContent = { Text(set.title.localized()) },
+                                    supportingContent = {
+                                        LinearProgressIndicator(
+                                            progress = { setRatio },
+                                            modifier = Modifier
+                                                .fillMaxWidth()
+                                                .padding(top = 8.dp)
+                                        )
+                                    },
+                                    trailingContent = {
+                                        Row(verticalAlignment = Alignment.CenterVertically) {
+                                            Text(
+                                                text = stringResource(R.string.profile_progress_ratio, setDone, setTotal),
+                                                style = MaterialTheme.typography.labelLarge
+                                            )
+                                            Icon(
+                                                imageVector = Icons.Rounded.ChevronRight,
+                                                contentDescription = null
+                                            )
+                                        }
+                                    }
                                 )
-                                Icon(
-                                    imageVector = Icons.Rounded.ChevronRight,
-                                    contentDescription = null
-                                )
+                                if (index < catalog.sets.lastIndex) {
+                                    HorizontalDivider()
+                                }
                             }
                         }
-                    )
+                    }
                 }
             }
 
@@ -181,39 +201,51 @@ fun ProfileScreen(
                 SectionHeader(stringResource(R.string.profile_settings_header))
             }
             item {
-                ListItem(
-                    modifier = Modifier.clickable { openAppLanguageSettings(context) },
-                    headlineContent = { Text(stringResource(R.string.profile_language)) },
-                    supportingContent = {
-                        Text(currentLanguage.ifBlank { stringResource(R.string.profile_language_default) })
-                    },
-                    trailingContent = {
-                        Icon(imageVector = Icons.Rounded.ChevronRight, contentDescription = null)
-                    }
-                )
-            }
-            item {
-                ListItem(
-                    modifier = Modifier.clickable { onShowSelfDrivenChange(!showSelfDriven) },
-                    headlineContent = { Text(stringResource(R.string.profile_self_driven_title)) },
-                    supportingContent = { Text(stringResource(R.string.profile_self_driven_subtitle)) },
-                    trailingContent = {
-                        Switch(
-                            checked = showSelfDriven,
-                            onCheckedChange = onShowSelfDrivenChange
+                Card(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = 16.dp),
+                    colors = CardDefaults.cardColors(
+                        containerColor = MaterialTheme.colorScheme.surfaceContainerLow
+                    )
+                ) {
+                    Column {
+                        ListItem(
+                            modifier = Modifier.clickable { openAppLanguageSettings(context) },
+                            colors = ListItemDefaults.colors(containerColor = Color.Transparent),
+                            headlineContent = { Text(stringResource(R.string.profile_language)) },
+                            supportingContent = {
+                                Text(currentLanguage.ifBlank { stringResource(R.string.profile_language_default) })
+                            },
+                            trailingContent = {
+                                Icon(imageVector = Icons.Rounded.ChevronRight, contentDescription = null)
+                            }
+                        )
+                        HorizontalDivider()
+                        ListItem(
+                            modifier = Modifier.clickable { onShowSelfDrivenChange(!showSelfDriven) },
+                            colors = ListItemDefaults.colors(containerColor = Color.Transparent),
+                            headlineContent = { Text(stringResource(R.string.profile_self_driven_title)) },
+                            supportingContent = { Text(stringResource(R.string.profile_self_driven_subtitle)) },
+                            trailingContent = {
+                                Switch(
+                                    checked = showSelfDriven,
+                                    onCheckedChange = onShowSelfDrivenChange
+                                )
+                            }
+                        )
+                        HorizontalDivider()
+                        ListItem(
+                            modifier = Modifier.clickable { onAboutClick() },
+                            colors = ListItemDefaults.colors(containerColor = Color.Transparent),
+                            headlineContent = { Text(stringResource(R.string.profile_about_title)) },
+                            supportingContent = { Text(stringResource(R.string.profile_about_subtitle, versionName)) },
+                            trailingContent = {
+                                Icon(imageVector = Icons.Rounded.ChevronRight, contentDescription = null)
+                            }
                         )
                     }
-                )
-            }
-            item {
-                ListItem(
-                    modifier = Modifier.clickable { onAboutClick() },
-                    headlineContent = { Text(stringResource(R.string.profile_about_title)) },
-                    supportingContent = { Text(stringResource(R.string.profile_about_subtitle, versionName)) },
-                    trailingContent = {
-                        Icon(imageVector = Icons.Rounded.ChevronRight, contentDescription = null)
-                    }
-                )
+                }
             }
         }
     }

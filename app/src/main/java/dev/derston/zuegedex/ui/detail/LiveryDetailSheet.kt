@@ -16,13 +16,14 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material.icons.rounded.Train
 import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.Icon
 import androidx.compose.material3.ListItem
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.OutlinedButton
-import androidx.compose.material3.SuggestionChip
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -41,6 +42,7 @@ import dev.derston.zuegedex.data.catalog.localized
 import dev.derston.zuegedex.data.photo.PhotoStorage
 import dev.derston.zuegedex.data.sighting.LiveryProgress
 import dev.derston.zuegedex.data.sighting.Sighting
+import dev.derston.zuegedex.ui.components.InfoBadge
 import dev.derston.zuegedex.ui.components.LocalPhotoImage
 import dev.derston.zuegedex.ui.components.formatBuiltYears
 import dev.derston.zuegedex.ui.components.labelRes
@@ -49,7 +51,7 @@ import java.time.format.DateTimeFormatter
 import java.time.format.FormatStyle
 import java.util.Locale
 
-@OptIn(ExperimentalMaterial3Api::class)
+@OptIn(ExperimentalMaterial3Api::class, ExperimentalMaterial3ExpressiveApi::class)
 @Composable
 fun LiveryDetailSheet(
     series: TrainSeries,
@@ -157,7 +159,7 @@ fun LiveryDetailSheet(
 
             Row(
                 modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.SpaceBetween
+                horizontalArrangement = Arrangement.spacedBy(8.dp)
             ) {
                 SpecItem(
                     label = stringResource(R.string.detail_vmax),
@@ -178,32 +180,19 @@ fun LiveryDetailSheet(
 
             FlowRow(
                 horizontalArrangement = Arrangement.spacedBy(8.dp),
-                verticalArrangement = Arrangement.spacedBy(4.dp)
+                verticalArrangement = Arrangement.spacedBy(8.dp)
             ) {
-                SuggestionChip(
-                    onClick = {},
-                    label = { Text(stringResource(livery.rarity.labelRes())) }
-                )
-                SuggestionChip(
-                    onClick = {},
-                    label = { Text(stringResource(livery.serviceStatus.labelRes())) }
-                )
+                InfoBadge(text = stringResource(livery.rarity.labelRes()))
+                InfoBadge(text = stringResource(livery.serviceStatus.labelRes()))
                 livery.regions.forEach { region ->
-                    SuggestionChip(
-                        onClick = {},
-                        label = { Text(region) }
-                    )
+                    InfoBadge(text = region)
                 }
                 if (livery.isSpecial) {
-                    SuggestionChip(
-                        onClick = {},
-                        icon = {
-                            Icon(
-                                imageVector = Icons.Rounded.AutoAwesome,
-                                contentDescription = null
-                            )
-                        },
-                        label = { Text(stringResource(R.string.detail_special_livery)) }
+                    InfoBadge(
+                        text = stringResource(R.string.detail_special_livery),
+                        icon = Icons.Rounded.AutoAwesome,
+                        containerColor = MaterialTheme.colorScheme.tertiaryContainer,
+                        contentColor = MaterialTheme.colorScheme.onTertiaryContainer
                     )
                 }
             }
@@ -259,6 +248,7 @@ fun LiveryDetailSheet(
                 if (wikipediaUrl != null) {
                     OutlinedButton(
                         onClick = { openUrlInBrowser(context, wikipediaUrl) },
+                        shapes = ButtonDefaults.shapes(),
                         modifier = Modifier.weight(1f)
                     ) {
                         Text(stringResource(R.string.detail_wikipedia))
@@ -266,6 +256,7 @@ fun LiveryDetailSheet(
                 }
                 Button(
                     onClick = onAddSighting,
+                    shapes = ButtonDefaults.shapes(),
                     modifier = Modifier.weight(1f)
                 ) {
                     Text(stringResource(R.string.action_add_sighting))
@@ -281,15 +272,21 @@ private fun SpecItem(
     value: String,
     modifier: Modifier = Modifier
 ) {
-    Column(modifier = modifier) {
-        Text(
-            text = label,
-            style = MaterialTheme.typography.labelSmall,
-            color = MaterialTheme.colorScheme.onSurfaceVariant
-        )
-        Text(
-            text = value,
-            style = MaterialTheme.typography.titleSmall
-        )
+    Surface(
+        modifier = modifier,
+        color = MaterialTheme.colorScheme.surfaceContainerLow,
+        shape = MaterialTheme.shapes.medium
+    ) {
+        Column(modifier = Modifier.padding(12.dp)) {
+            Text(
+                text = label,
+                style = MaterialTheme.typography.labelSmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+            Text(
+                text = value,
+                style = MaterialTheme.typography.titleSmall
+            )
+        }
     }
 }
