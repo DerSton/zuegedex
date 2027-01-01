@@ -1,0 +1,295 @@
+package dev.derston.zuegedex.ui.detail
+
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.aspectRatio
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.AutoAwesome
+import androidx.compose.material.icons.rounded.Train
+import androidx.compose.material3.Button
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.Icon
+import androidx.compose.material3.ListItem
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.ModalBottomSheet
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.SuggestionChip
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.material3.rememberModalBottomSheetState
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
+import dev.derston.zuegedex.R
+import dev.derston.zuegedex.data.catalog.Livery
+import dev.derston.zuegedex.data.catalog.TrainSeries
+import dev.derston.zuegedex.data.catalog.localized
+import dev.derston.zuegedex.data.photo.PhotoStorage
+import dev.derston.zuegedex.data.sighting.LiveryProgress
+import dev.derston.zuegedex.data.sighting.Sighting
+import dev.derston.zuegedex.ui.components.LocalPhotoImage
+import dev.derston.zuegedex.ui.components.formatBuiltYears
+import dev.derston.zuegedex.ui.components.labelRes
+import dev.derston.zuegedex.ui.components.openUrlInBrowser
+import java.time.format.DateTimeFormatter
+import java.time.format.FormatStyle
+import java.util.Locale
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun LiveryDetailSheet(
+    series: TrainSeries,
+    livery: Livery,
+    progress: LiveryProgress,
+    sightings: List<Sighting>,
+    showSelfDriven: Boolean,
+    photoStorage: PhotoStorage,
+    onDismiss: () -> Unit,
+    onAddSighting: () -> Unit,
+    onEditSighting: (Sighting) -> Unit
+) {
+    val context = LocalContext.current
+    val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
+    val locale = Locale.getDefault()
+    val dateFormatter = remember(locale) {
+        DateTimeFormatter.ofLocalizedDate(FormatStyle.MEDIUM).withLocale(locale)
+    }
+    val wikipediaUrl = remember(series.wikipedia, locale) {
+        series.wikipedia[locale.language]
+            ?: series.wikipedia["de"]
+            ?: series.wikipedia["en"]
+            ?: series.wikipedia.values.firstOrNull()
+    }
+    val driveLabels = series.drives.map { stringResource(it.labelRes()) }.joinToString(", ")
+
+    ModalBottomSheet(
+        onDismissRequest = onDismiss,
+        sheetState = sheetState
+    ) {
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .verticalScroll(rememberScrollState())
+                .padding(horizontal = 16.dp)
+                .padding(bottom = 24.dp),
+            verticalArrangement = Arrangement.spacedBy(16.dp)
+        ) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.Top
+            ) {
+                Column(modifier = Modifier.weight(1f)) {
+                    Text(
+                        text = series.code,
+                        style = MaterialTheme.typography.labelMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                    Text(
+                        text = series.name,
+                        style = MaterialTheme.typography.headlineSmall
+                    )
+                    Text(
+                        text = livery.name.localized(),
+                        style = MaterialTheme.typography.titleMedium,
+                        color = MaterialTheme.colorScheme.primary
+                    )
+                    Text(
+                        text = livery.operator,
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                }
+                TextButton(onClick = onDismiss) {
+                    Text(stringResource(R.string.action_done))
+                }
+            }
+
+            val photoFile = progress.latestPhotoFileName?.let(photoStorage::resolve)
+            Surface(
+                shape = MaterialTheme.shapes.large,
+                color = MaterialTheme.colorScheme.surfaceContainerHighest,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .aspectRatio(16f / 10f)
+            ) {
+                LocalPhotoImage(
+                    file = photoFile,
+                    contentDescription = stringResource(R.string.cd_train_photo, series.name),
+                    maxSizePx = 1024,
+                    modifier = Modifier.fillMaxSize(),
+                    placeholder = {
+                        Column(
+                            modifier = Modifier.fillMaxSize(),
+                            horizontalAlignment = Alignment.CenterHorizontally,
+                            verticalArrangement = Arrangement.Center
+                        ) {
+                            Icon(
+                                imageVector = Icons.Rounded.Train,
+                                contentDescription = null,
+                                tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                                modifier = Modifier.size(40.dp)
+                            )
+                            Text(
+                                text = stringResource(R.string.detail_no_photo),
+                                style = MaterialTheme.typography.bodyMedium,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                modifier = Modifier.padding(top = 8.dp)
+                            )
+                        }
+                    }
+                )
+            }
+
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween
+            ) {
+                SpecItem(
+                    label = stringResource(R.string.detail_vmax),
+                    value = stringResource(R.string.detail_vmax_value, series.maxSpeedKmh),
+                    modifier = Modifier.weight(1f)
+                )
+                SpecItem(
+                    label = stringResource(R.string.detail_drive),
+                    value = driveLabels,
+                    modifier = Modifier.weight(1f)
+                )
+                SpecItem(
+                    label = stringResource(R.string.detail_built),
+                    value = formatBuiltYears(series.builtFrom, series.builtTo),
+                    modifier = Modifier.weight(1f)
+                )
+            }
+
+            FlowRow(
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalArrangement = Arrangement.spacedBy(4.dp)
+            ) {
+                SuggestionChip(
+                    onClick = {},
+                    label = { Text(stringResource(livery.rarity.labelRes())) }
+                )
+                SuggestionChip(
+                    onClick = {},
+                    label = { Text(stringResource(livery.serviceStatus.labelRes())) }
+                )
+                livery.regions.forEach { region ->
+                    SuggestionChip(
+                        onClick = {},
+                        label = { Text(region) }
+                    )
+                }
+                if (livery.isSpecial) {
+                    SuggestionChip(
+                        onClick = {},
+                        icon = {
+                            Icon(
+                                imageVector = Icons.Rounded.AutoAwesome,
+                                contentDescription = null
+                            )
+                        },
+                        label = { Text(stringResource(R.string.detail_special_livery)) }
+                    )
+                }
+            }
+
+            if (sightings.isNotEmpty()) {
+                Column {
+                    Text(
+                        text = stringResource(R.string.detail_my_sightings, sightings.size),
+                        style = MaterialTheme.typography.titleSmall,
+                        color = MaterialTheme.colorScheme.primary
+                    )
+                    sightings.forEach { sighting ->
+                        ListItem(
+                            modifier = Modifier.clickable { onEditSighting(sighting) },
+                            headlineContent = {
+                                Text(sighting.spottedOn.format(dateFormatter))
+                            },
+                            supportingContent = {
+                                val detailParts = listOfNotNull(
+                                    sighting.location?.takeIf { it.isNotBlank() },
+                                    sighting.line?.takeIf { it.isNotBlank() },
+                                    sighting.unitNumber?.takeIf { it.isNotBlank() }
+                                )
+                                if (detailParts.isNotEmpty()) {
+                                    Text(detailParts.joinToString(" "))
+                                }
+                            },
+                            trailingContent = {
+                                Column(horizontalAlignment = Alignment.End) {
+                                    Text(
+                                        text = stringResource(sighting.status.labelRes()),
+                                        style = MaterialTheme.typography.labelMedium,
+                                        color = MaterialTheme.colorScheme.primary
+                                    )
+                                    if (showSelfDriven && sighting.drivenMyself) {
+                                        Text(
+                                            text = stringResource(R.string.status_driven_myself),
+                                            style = MaterialTheme.typography.labelSmall,
+                                            color = MaterialTheme.colorScheme.secondary
+                                        )
+                                    }
+                                }
+                            }
+                        )
+                    }
+                }
+            }
+
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(12.dp)
+            ) {
+                if (wikipediaUrl != null) {
+                    OutlinedButton(
+                        onClick = { openUrlInBrowser(context, wikipediaUrl) },
+                        modifier = Modifier.weight(1f)
+                    ) {
+                        Text(stringResource(R.string.detail_wikipedia))
+                    }
+                }
+                Button(
+                    onClick = onAddSighting,
+                    modifier = Modifier.weight(1f)
+                ) {
+                    Text(stringResource(R.string.action_add_sighting))
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun SpecItem(
+    label: String,
+    value: String,
+    modifier: Modifier = Modifier
+) {
+    Column(modifier = modifier) {
+        Text(
+            text = label,
+            style = MaterialTheme.typography.labelSmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant
+        )
+        Text(
+            text = value,
+            style = MaterialTheme.typography.titleSmall
+        )
+    }
+}

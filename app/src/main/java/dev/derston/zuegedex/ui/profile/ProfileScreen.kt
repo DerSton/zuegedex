@@ -1,0 +1,245 @@
+package dev.derston.zuegedex.ui.profile
+
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.ChevronRight
+import androidx.compose.material3.Card
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
+import androidx.compose.material3.Icon
+import androidx.compose.material3.LinearProgressIndicator
+import androidx.compose.material3.LinearWavyProgressIndicator
+import androidx.compose.material3.ListItem
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Switch
+import androidx.compose.material3.Text
+import androidx.compose.material3.TopAppBar
+import androidx.compose.material3.TopAppBarDefaults
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.input.nestedscroll.nestedScroll
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.dp
+import dev.derston.zuegedex.R
+import dev.derston.zuegedex.data.catalog.Catalog
+import dev.derston.zuegedex.data.catalog.localized
+import dev.derston.zuegedex.data.sighting.CollectionStatus
+import dev.derston.zuegedex.data.sighting.LiveryProgress
+import dev.derston.zuegedex.ui.components.appVersionName
+import dev.derston.zuegedex.ui.components.openAppLanguageSettings
+import java.util.Locale
+
+@OptIn(ExperimentalMaterial3Api::class, ExperimentalMaterial3ExpressiveApi::class)
+@Composable
+fun ProfileScreen(
+    catalog: Catalog?,
+    progressByLivery: Map<String, LiveryProgress>,
+    showSelfDriven: Boolean,
+    onShowSelfDrivenChange: (Boolean) -> Unit,
+    onSetClick: (String) -> Unit,
+    onAboutClick: () -> Unit,
+    bottomOverlayPadding: PaddingValues,
+    modifier: Modifier = Modifier
+) {
+    val context = LocalContext.current
+    val versionName = remember(context) { appVersionName(context) }
+    val scrollBehavior = TopAppBarDefaults.pinnedScrollBehavior()
+
+    val totalCount = catalog?.liveryById?.size ?: 0
+    val statuses = remember(catalog, progressByLivery) {
+        catalog?.liveryById?.keys?.map { id ->
+            progressByLivery[id]?.status ?: CollectionStatus.UNDISCOVERED
+        }.orEmpty()
+    }
+    val seenCount = statuses.count { it == CollectionStatus.SEEN }
+    val photographedCount = statuses.count { it == CollectionStatus.PHOTOGRAPHED }
+    val riddenCount = statuses.count { it == CollectionStatus.RIDDEN }
+    val doneCount = seenCount + photographedCount + riddenCount
+    val ratio = if (totalCount > 0) doneCount.toFloat() / totalCount else 0f
+    val percent = (ratio * 100).toInt()
+    val currentLanguage = remember {
+        val locale = Locale.getDefault()
+        locale.getDisplayLanguage(locale).replaceFirstChar { it.titlecase(locale) }
+    }
+
+    Scaffold(
+        modifier = modifier
+            .fillMaxSize()
+            .nestedScroll(scrollBehavior.nestedScrollConnection),
+        topBar = {
+            TopAppBar(
+                title = { Text(stringResource(R.string.tab_profile)) },
+                scrollBehavior = scrollBehavior
+            )
+        }
+    ) { innerPadding ->
+        LazyColumn(
+            modifier = Modifier.fillMaxSize(),
+            contentPadding = PaddingValues(
+                top = innerPadding.calculateTopPadding() + 8.dp,
+                bottom = bottomOverlayPadding.calculateBottomPadding() + 16.dp
+            )
+        ) {
+            item {
+                Card(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = 16.dp)
+                ) {
+                    Column(
+                        modifier = Modifier.padding(16.dp),
+                        verticalArrangement = Arrangement.spacedBy(12.dp)
+                    ) {
+                        Text(
+                            text = stringResource(R.string.profile_overall_progress),
+                            style = MaterialTheme.typography.titleMedium
+                        )
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.SpaceBetween,
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Text(
+                                text = stringResource(R.string.profile_progress_ratio, doneCount, totalCount),
+                                style = MaterialTheme.typography.headlineSmall
+                            )
+                            Text(
+                                text = stringResource(R.string.profile_percentage, percent),
+                                style = MaterialTheme.typography.titleMedium,
+                                color = MaterialTheme.colorScheme.primary
+                            )
+                        }
+                        LinearWavyProgressIndicator(
+                            progress = { ratio },
+                            modifier = Modifier.fillMaxWidth()
+                        )
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.SpaceBetween
+                        ) {
+                            StatusCount(stringResource(R.string.status_seen), seenCount)
+                            StatusCount(stringResource(R.string.status_photographed), photographedCount)
+                            StatusCount(stringResource(R.string.status_ridden), riddenCount)
+                        }
+                    }
+                }
+            }
+
+            if (catalog != null && catalog.sets.isNotEmpty()) {
+                item {
+                    SectionHeader(stringResource(R.string.profile_sets_header))
+                }
+                items(items = catalog.sets, key = { it.id }) { set ->
+                    val setTotal = set.liveryIds.size
+                    val setDone = set.liveryIds.count { id ->
+                        (progressByLivery[id]?.status ?: CollectionStatus.UNDISCOVERED) !=
+                            CollectionStatus.UNDISCOVERED
+                    }
+                    val setRatio = if (setTotal > 0) setDone.toFloat() / setTotal else 0f
+
+                    ListItem(
+                        modifier = Modifier.clickable { onSetClick(set.id) },
+                        headlineContent = { Text(set.title.localized()) },
+                        supportingContent = {
+                            LinearProgressIndicator(
+                                progress = { setRatio },
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .padding(top = 8.dp)
+                            )
+                        },
+                        trailingContent = {
+                            Row(verticalAlignment = Alignment.CenterVertically) {
+                                Text(
+                                    text = stringResource(R.string.profile_progress_ratio, setDone, setTotal),
+                                    style = MaterialTheme.typography.labelLarge
+                                )
+                                Icon(
+                                    imageVector = Icons.Rounded.ChevronRight,
+                                    contentDescription = null
+                                )
+                            }
+                        }
+                    )
+                }
+            }
+
+            item {
+                SectionHeader(stringResource(R.string.profile_settings_header))
+            }
+            item {
+                ListItem(
+                    modifier = Modifier.clickable { openAppLanguageSettings(context) },
+                    headlineContent = { Text(stringResource(R.string.profile_language)) },
+                    supportingContent = {
+                        Text(currentLanguage.ifBlank { stringResource(R.string.profile_language_default) })
+                    },
+                    trailingContent = {
+                        Icon(imageVector = Icons.Rounded.ChevronRight, contentDescription = null)
+                    }
+                )
+            }
+            item {
+                ListItem(
+                    modifier = Modifier.clickable { onShowSelfDrivenChange(!showSelfDriven) },
+                    headlineContent = { Text(stringResource(R.string.profile_self_driven_title)) },
+                    supportingContent = { Text(stringResource(R.string.profile_self_driven_subtitle)) },
+                    trailingContent = {
+                        Switch(
+                            checked = showSelfDriven,
+                            onCheckedChange = onShowSelfDrivenChange
+                        )
+                    }
+                )
+            }
+            item {
+                ListItem(
+                    modifier = Modifier.clickable { onAboutClick() },
+                    headlineContent = { Text(stringResource(R.string.profile_about_title)) },
+                    supportingContent = { Text(stringResource(R.string.profile_about_subtitle, versionName)) },
+                    trailingContent = {
+                        Icon(imageVector = Icons.Rounded.ChevronRight, contentDescription = null)
+                    }
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun StatusCount(label: String, count: Int) {
+    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+        Text(
+            text = count.toString(),
+            style = MaterialTheme.typography.titleLarge
+        )
+        Text(
+            text = label,
+            style = MaterialTheme.typography.labelSmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant
+        )
+    }
+}
+
+@Composable
+private fun SectionHeader(title: String) {
+    Text(
+        text = title,
+        style = MaterialTheme.typography.titleSmall,
+        color = MaterialTheme.colorScheme.primary,
+        modifier = Modifier.padding(start = 16.dp, end = 16.dp, top = 24.dp, bottom = 8.dp)
+    )
+}

@@ -1,0 +1,144 @@
+<resources>
+    <string name="app_name">Zuegedex</string>
+
+    <!-- Navigation & Shell -->
+    <string name="tab_collection">Collection</string>
+    <string name="tab_logbook">Logbook</string>
+    <string name="tab_profile">Profile</string>
+    <string name="action_add_sighting">Log sighting</string>
+    <string name="action_back">Back</string>
+    <string name="action_close">Close</string>
+    <string name="action_done">Done</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_change">Change</string>
+    <string name="action_undo">Undo</string>
+
+    <!-- Snackbars -->
+    <string name="snackbar_sighting_saved">Sighting saved</string>
+    <string name="snackbar_sighting_updated">Sighting updated</string>
+    <string name="snackbar_sighting_deleted">Sighting deleted</string>
+    <string name="snackbar_photo_import_failed">Could not load photo</string>
+
+    <!-- Collection -->
+    <string name="collection_subtitle">%1$d / %2$d liveries</string>
+    <string name="search_collection_placeholder">Series or livery</string>
+    <string name="filter_all">All</string>
+    <string name="filter_open">Open</string>
+    <string name="filter_collected">Collected</string>
+    <string name="filter_long_distance">Long distance</string>
+    <string name="filter_regional">Regional</string>
+    <string name="filter_s_bahn">S-Bahn</string>
+    <string name="filter_special">Special</string>
+    <string name="empty_search">No matches</string>
+
+    <!-- Status -->
+    <string name="status_undiscovered">Open</string>
+    <string name="status_seen">Seen</string>
+    <string name="status_photographed">Photographed</string>
+    <string name="status_ridden">Ridden</string>
+    <string name="status_driven_myself">Driven myself</string>
+
+    <!-- Logbook -->
+    <plurals name="logbook_count">
+        <item quantity="one">%d sighting</item>
+        <item quantity="other">%d sightings</item>
+    </plurals>
+    <string name="logbook_empty_title">No sightings yet</string>
+    <string name="logbook_empty_subtitle">Tap + to log your first train</string>
+
+    <!-- Profile -->
+    <string name="profile_overall_progress">Overall progress</string>
+    <string name="profile_progress_ratio">%1$d / %2$d</string>
+    <string name="profile_percentage">%1$d %%</string>
+    <string name="profile_sets_header">Sets</string>
+    <string name="profile_settings_header">Settings &amp; Info</string>
+    <string name="profile_language">Language</string>
+    <string name="profile_language_default">English</string>
+    <string name="profile_self_driven_title">Show “Driven myself”</string>
+    <string name="profile_self_driven_subtitle">Optional extra stamp</string>
+    <string name="profile_about_title">About Zuegedex</string>
+    <string name="profile_about_subtitle">Version %1$s, licenses &amp; sources</string>
+
+    <!-- Livery Detail -->
+    <string name="detail_no_photo">No photo yet</string>
+    <string name="detail_vmax">Vmax</string>
+    <string name="detail_vmax_value">%1$d km/h</string>
+    <string name="detail_drive">Drive</string>
+    <string name="detail_built">Built</string>
+    <string name="detail_built_range">%1$d–%2$d</string>
+    <string name="detail_built_since">since %1$d</string>
+    <string name="detail_built_unknown">–</string>
+    <string name="detail_special_livery">Special livery</string>
+    <string name="detail_my_sightings">My sightings (%1$d)</string>
+    <string name="detail_wikipedia">Wikipedia</string>
+
+    <!-- About -->
+    <string name="about_description">Local open-source app with no account and no internet permission.</string>
+    <string name="about_version_label">Version</string>
+    <string name="about_version_value">1.0</string>
+    <string name="about_code_label">Code</string>
+    <string name="about_code_value">GPL-3.0-or-later</string>
+    <string name="about_catalog_label">Catalog</string>
+    <string name="about_catalog_value">CC BY-SA 4.0</string>
+    <string name="about_content_label">Content</string>
+    <string name="about_content_value">%1$d series, %2$d liveries</string>
+    <string name="about_sources_label">Sources</string>
+    <string name="about_sources_value">Wikipedia, Wikidata</string>
+    <string name="about_author_label">Author</string>
+    <string name="about_author_value">DerSton</string>
+
+    <!-- Sighting Editor -->
+    <string name="editor_new_title">New sighting</string>
+    <string name="editor_edit_title">Edit sighting</string>
+    <string name="editor_section_train">Train</string>
+    <string name="editor_pick_series">Choose series</string>
+    <string name="editor_pick_series_subtitle">Search or filter</string>
+    <string name="editor_section_photo">Photo</string>
+    <string name="editor_add_photo">Add photo</string>
+    <string name="editor_change_photo">Change photo</string>
+    <string name="editor_remove_photo">Remove photo</string>
+    <string name="editor_section_status">Status</string>
+    <string name="editor_section_details">Details</string>
+    <string name="editor_field_date">Date</string>
+    <string name="editor_field_location">Location / Station</string>
+    <string name="editor_field_line">Line</string>
+    <string name="editor_field_unit_number">Unit number</string>
+    <string name="editor_delete_button">Delete sighting</string>
+    <string name="delete_dialog_title">Delete sighting?</string>
+    <string name="delete_dialog_message">%1$s (%2$s) will be removed from the logbook.</string>
+
+    <!-- Pickers -->
+    <string name="pick_series_title">Choose series</string>
+    <string name="pick_series_placeholder">BR 412, ICE 4, Flirt, bwegt…</string>
+    <string name="pick_livery_subtitle">Choose livery</string>
+    <plurals name="livery_count">
+        <item quantity="one">%d livery</item>
+        <item quantity="other">%d liveries</item>
+    </plurals>
+
+    <!-- Drives -->
+    <string name="drive_electric">Electric</string>
+    <string name="drive_diesel">Diesel</string>
+    <string name="drive_battery">Battery</string>
+    <string name="drive_hydrogen">Hydrogen</string>
+    <string name="drive_steam">Steam</string>
+
+    <!-- Rarity -->
+    <string name="rarity_common">Common</string>
+    <string name="rarity_uncommon">Uncommon</string>
+    <string name="rarity_rare">Rare</string>
+    <string name="rarity_legendary">Legendary</string>
+
+    <!-- Service status -->
+    <string name="service_active">Active</string>
+    <string name="service_upcoming">Upcoming</string>
+    <string name="service_retiring">Retiring</string>
+    <string name="service_historical">Historical</string>
+    <string name="service_retired">Retired</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_special_livery">Special livery</string>
+    <string name="cd_train_photo">Photo of %1$s</string>
+</resources>
