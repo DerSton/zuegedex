@@ -51,7 +51,6 @@ import dev.derston.zuegedex.ui.components.emptyProgress
 fun CollectionScreen(
     catalog: Catalog?,
     progressByLivery: Map<String, LiveryProgress>,
-    showSelfDriven: Boolean,
     photoStorage: PhotoStorage,
     onLiveryClick: (String) -> Unit,
     bottomOverlayPadding: PaddingValues,
@@ -178,7 +177,6 @@ fun CollectionScreen(
                             series = series,
                             livery = livery,
                             progress = progressByLivery[livery.id] ?: emptyProgress(livery.id),
-                            showSelfDriven = showSelfDriven,
                             photoStorage = photoStorage,
                             onClick = { onLiveryClick(livery.id) }
                         )

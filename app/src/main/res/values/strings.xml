@@ -36,7 +36,6 @@
     <!-- Status -->
     <string name="status_undiscovered">Offen</string>
     <string name="status_seen">Gesehen</string>
-    <string name="status_photographed">Fotografiert</string>
     <string name="status_ridden">Mitgefahren</string>
     <string name="status_driven_myself">Selbst gefahren</string>
 
@@ -57,7 +56,8 @@
     <string name="profile_language">Sprache</string>
     <string name="profile_language_default">Deutsch</string>
     <string name="profile_self_driven_title">Selbst gefahren</string>
-    <string name="profile_self_driven_subtitle">Als Zusatz-Status anzeigen</string>
+    <string name="profile_self_driven_subtitle">Als Status im Editor anzeigen</string>
+    <string name="profile_with_photo">Mit Foto</string>
     <string name="profile_about_title">Über Zuegedex</string>
     <string name="profile_about_subtitle">Version %1$s</string>
 

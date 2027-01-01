@@ -2,11 +2,11 @@
   "formatVersion": 1,
   "database": {
     "version": 1,
-    "identityHash": "eadd3454b778ccd4e800e857cd730c2a",
+    "identityHash": "fca5e2c757483b92401d812323780407",
     "entities": [
       {
         "tableName": "sightings",
-        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `livery_id` TEXT NOT NULL, `status` TEXT NOT NULL, `driven_myself` INTEGER NOT NULL, `spotted_on` INTEGER NOT NULL, `created_at` INTEGER NOT NULL, `location` TEXT, `line` TEXT, `unit_number` TEXT, `photo_file_name` TEXT, PRIMARY KEY(`id`))",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `livery_id` TEXT NOT NULL, `status` TEXT NOT NULL, `spotted_on` INTEGER NOT NULL, `created_at` INTEGER NOT NULL, `location` TEXT, `line` TEXT, `unit_number` TEXT, `photo_file_name` TEXT, PRIMARY KEY(`id`))",
         "fields": [
           {
             "fieldPath": "id",
@@ -24,12 +24,6 @@
             "fieldPath": "status",
             "columnName": "status",
             "affinity": "TEXT",
-            "notNull": true
-          },
-          {
-            "fieldPath": "drivenMyself",
-            "columnName": "driven_myself",
-            "affinity": "INTEGER",
             "notNull": true
           },
           {
@@ -95,7 +89,7 @@
     ],
     "setupQueries": [
       "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
-      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, 'eadd3454b778ccd4e800e857cd730c2a')"
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, 'fca5e2c757483b92401d812323780407')"
     ]
   }
 }

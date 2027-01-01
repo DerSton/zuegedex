@@ -61,7 +61,6 @@ fun LiveryDetailSheet(
     livery: Livery,
     progress: LiveryProgress,
     sightings: List<Sighting>,
-    showSelfDriven: Boolean,
     photoStorage: PhotoStorage,
     onDismiss: () -> Unit,
     onAddSighting: () -> Unit,
@@ -233,13 +232,6 @@ fun LiveryDetailSheet(
                                             style = MaterialTheme.typography.labelMedium,
                                             color = MaterialTheme.colorScheme.primary
                                         )
-                                        if (showSelfDriven && sighting.drivenMyself) {
-                                            Text(
-                                                text = stringResource(R.string.status_driven_myself),
-                                                style = MaterialTheme.typography.labelSmall,
-                                                color = MaterialTheme.colorScheme.secondary
-                                            )
-                                        }
                                     }
                                 },
                                 content = {

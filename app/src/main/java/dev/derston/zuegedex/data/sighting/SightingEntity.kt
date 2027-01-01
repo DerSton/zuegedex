@@ -19,8 +19,6 @@ internal data class SightingEntity(
     @ColumnInfo(name = "livery_id")
     val liveryId: String,
     val status: SightingStatus,
-    @ColumnInfo(name = "driven_myself")
-    val drivenMyself: Boolean,
     @ColumnInfo(name = "spotted_on")
     val spottedOn: LocalDate,
     @ColumnInfo(name = "created_at")
@@ -37,7 +35,6 @@ internal fun SightingEntity.toDomain() = Sighting(
     id = id,
     liveryId = liveryId,
     status = status,
-    drivenMyself = drivenMyself,
     spottedOn = spottedOn,
     createdAt = createdAt,
     location = location,
@@ -50,7 +47,6 @@ internal fun Sighting.toEntity() = SightingEntity(
     id = id,
     liveryId = liveryId,
     status = status,
-    drivenMyself = drivenMyself,
     spottedOn = spottedOn,
     createdAt = createdAt,
     location = location,

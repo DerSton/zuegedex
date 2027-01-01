@@ -137,7 +137,6 @@ fun ZuegedexApp(container: AppContainer) {
                     MainTab.COLLECTION -> CollectionScreen(
                         catalog = state.catalog,
                         progressByLivery = state.progressByLivery,
-                        showSelfDriven = state.showSelfDriven,
                         photoStorage = viewModel.photoStorage,
                         onLiveryClick = viewModel::openLiveryDetail,
                         bottomOverlayPadding = tabBottomPadding
@@ -145,7 +144,6 @@ fun ZuegedexApp(container: AppContainer) {
                     MainTab.LOGBOOK -> LogbookScreen(
                         catalog = state.catalog,
                         sightings = state.sightings,
-                        showSelfDriven = state.showSelfDriven,
                         photoStorage = viewModel.photoStorage,
                         onSightingClick = viewModel::openEditSighting,
                         bottomOverlayPadding = tabBottomPadding
@@ -170,7 +168,6 @@ fun ZuegedexApp(container: AppContainer) {
                         catalog = catalog,
                         set = set,
                         progressByLivery = state.progressByLivery,
-                        showSelfDriven = state.showSelfDriven,
                         photoStorage = viewModel.photoStorage,
                         onBack = viewModel::navigateBack,
                         onLiveryClick = viewModel::openLiveryDetail
@@ -255,7 +252,6 @@ fun ZuegedexApp(container: AppContainer) {
             sightings = remember(state.sightings, activeLivery.id) {
                 state.sightings.filter { it.liveryId == activeLivery.id }
             },
-            showSelfDriven = state.showSelfDriven,
             photoStorage = viewModel.photoStorage,
             onDismiss = viewModel::closeLiveryDetail,
             onAddSighting = { viewModel.openNewSighting(preselectedLiveryId = activeLivery.id) },

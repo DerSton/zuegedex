@@ -54,7 +54,6 @@ import java.util.Locale
 fun LogbookScreen(
     catalog: Catalog?,
     sightings: List<Sighting>,
-    showSelfDriven: Boolean,
     photoStorage: PhotoStorage,
     onSightingClick: (Sighting) -> Unit,
     bottomOverlayPadding: PaddingValues,
@@ -193,13 +192,6 @@ fun LogbookScreen(
                                         style = MaterialTheme.typography.labelMedium,
                                         color = MaterialTheme.colorScheme.primary
                                     )
-                                    if (showSelfDriven && sighting.drivenMyself) {
-                                        Text(
-                                            text = stringResource(R.string.status_driven_myself),
-                                            style = MaterialTheme.typography.labelSmall,
-                                            color = MaterialTheme.colorScheme.secondary
-                                        )
-                                    }
                                 }
                             },
                             content = {

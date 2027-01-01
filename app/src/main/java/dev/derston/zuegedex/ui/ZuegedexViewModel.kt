@@ -57,7 +57,6 @@ data class EditorDraft(
     val editingId: String? = null,
     val liveryId: String? = null,
     val status: SightingStatus = SightingStatus.SEEN,
-    val drivenMyself: Boolean = false,
     val spottedOn: LocalDate = LocalDate.now(),
     val createdAt: Long = System.currentTimeMillis(),
     val location: String = "",
@@ -188,7 +187,6 @@ class ZuegedexViewModel(
                     editingId = sighting.id,
                     liveryId = sighting.liveryId,
                     status = sighting.status,
-                    drivenMyself = sighting.drivenMyself,
                     spottedOn = sighting.spottedOn,
                     createdAt = sighting.createdAt,
                     location = sighting.location.orEmpty(),
@@ -255,15 +253,9 @@ class ZuegedexViewModel(
                 return@launch
             }
             navState.update { state ->
-                val newStatus = if (state.editorDraft.status == SightingStatus.SEEN) {
-                    SightingStatus.PHOTOGRAPHED
-                } else {
-                    state.editorDraft.status
-                }
                 state.copy(
                     editorDraft = state.editorDraft.copy(
-                        photoFileName = fileName,
-                        status = newStatus
+                        photoFileName = fileName
                     )
                 )
             }
@@ -286,7 +278,6 @@ class ZuegedexViewModel(
             id = draft.editingId ?: UUID.randomUUID().toString(),
             liveryId = liveryId,
             status = draft.status,
-            drivenMyself = draft.drivenMyself,
             spottedOn = draft.spottedOn,
             createdAt = if (isUpdate) draft.createdAt else System.currentTimeMillis(),
             location = draft.location.trim().takeIf(String::isNotEmpty),

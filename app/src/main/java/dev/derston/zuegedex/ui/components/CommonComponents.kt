@@ -20,7 +20,6 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.AutoAwesome
-import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.Search
 import androidx.compose.material.icons.rounded.Train
@@ -197,7 +196,6 @@ fun LiveryGridCard(
     series: TrainSeries,
     livery: Livery,
     progress: LiveryProgress,
-    showSelfDriven: Boolean,
     photoStorage: PhotoStorage,
     onClick: () -> Unit,
     modifier: Modifier = Modifier
@@ -295,14 +293,6 @@ fun LiveryGridCard(
                             MaterialTheme.colorScheme.onSurfaceVariant
                         }
                     )
-                    if (showSelfDriven && progress.drivenMyself) {
-                        Icon(
-                            imageVector = Icons.Rounded.CheckCircle,
-                            contentDescription = stringResource(R.string.status_driven_myself),
-                            tint = MaterialTheme.colorScheme.primary,
-                            modifier = Modifier.size(18.dp)
-                        )
-                    }
                 }
             }
         }
@@ -328,14 +318,14 @@ fun LiveryGridCard(
 fun CollectionStatus.labelRes(): Int = when (this) {
     CollectionStatus.UNDISCOVERED -> R.string.status_undiscovered
     CollectionStatus.SEEN -> R.string.status_seen
-    CollectionStatus.PHOTOGRAPHED -> R.string.status_photographed
     CollectionStatus.RIDDEN -> R.string.status_ridden
+    CollectionStatus.DRIVEN -> R.string.status_driven_myself
 }
 
 fun SightingStatus.labelRes(): Int = when (this) {
     SightingStatus.SEEN -> R.string.status_seen
-    SightingStatus.PHOTOGRAPHED -> R.string.status_photographed
     SightingStatus.RIDDEN -> R.string.status_ridden
+    SightingStatus.DRIVEN -> R.string.status_driven_myself
 }
 
 fun TrainCategory.labelRes(): Int = when (this) {
@@ -377,7 +367,6 @@ fun formatBuiltYears(builtFrom: Int?, builtTo: Int?): String = when {
 fun emptyProgress(liveryId: String) = LiveryProgress(
     liveryId = liveryId,
     status = CollectionStatus.UNDISCOVERED,
-    drivenMyself = false,
     sightingCount = 0,
     firstSpottedOn = null,
     firstLocation = null,

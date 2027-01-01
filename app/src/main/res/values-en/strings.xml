@@ -36,7 +36,6 @@
     <!-- Status -->
     <string name="status_undiscovered">Missing</string>
     <string name="status_seen">Seen</string>
-    <string name="status_photographed">Photographed</string>
     <string name="status_ridden">Ridden</string>
     <string name="status_driven_myself">Driven myself</string>
 
@@ -57,7 +56,8 @@
     <string name="profile_language">Language</string>
     <string name="profile_language_default">English</string>
     <string name="profile_self_driven_title">Driven myself</string>
-    <string name="profile_self_driven_subtitle">Show as extra status</string>
+    <string name="profile_self_driven_subtitle">Show as status in editor</string>
+    <string name="profile_with_photo">With photo</string>
     <string name="profile_about_title">About Zuegedex</string>
     <string name="profile_about_subtitle">Version %1$s</string>
 

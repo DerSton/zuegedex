@@ -5,22 +5,21 @@ import java.util.UUID
 
 enum class SightingStatus {
     SEEN,
-    PHOTOGRAPHED,
-    RIDDEN
+    RIDDEN,
+    DRIVEN
 }
 
 enum class CollectionStatus(val rank: Int) {
     UNDISCOVERED(0),
     SEEN(1),
-    PHOTOGRAPHED(2),
-    RIDDEN(3)
+    RIDDEN(2),
+    DRIVEN(3)
 }
 
 data class Sighting(
     val id: String = UUID.randomUUID().toString(),
     val liveryId: String,
     val status: SightingStatus,
-    val drivenMyself: Boolean = false,
     val spottedOn: LocalDate = LocalDate.now(),
     val createdAt: Long = System.currentTimeMillis(),
     val location: String? = null,
@@ -32,20 +31,22 @@ data class Sighting(
 data class LiveryProgress(
     val liveryId: String,
     val status: CollectionStatus,
-    val drivenMyself: Boolean,
     val sightingCount: Int,
     val firstSpottedOn: LocalDate?,
     val firstLocation: String?,
     val latestPhotoFileName: String?,
     val unitNumbers: List<String>
-)
+) {
+    val hasPhoto: Boolean
+        get() = latestPhotoFileName != null
+}
 
 private val chronologicalOrder = compareBy<Sighting>({ it.spottedOn }, { it.createdAt })
 
-private fun Sighting.effectiveCollectionStatus(): CollectionStatus = when {
-    drivenMyself || status == SightingStatus.RIDDEN -> CollectionStatus.RIDDEN
-    status == SightingStatus.PHOTOGRAPHED || !photoFileName.isNullOrBlank() -> CollectionStatus.PHOTOGRAPHED
-    else -> CollectionStatus.SEEN
+private fun Sighting.toCollectionStatus(): CollectionStatus = when (status) {
+    SightingStatus.SEEN -> CollectionStatus.SEEN
+    SightingStatus.RIDDEN -> CollectionStatus.RIDDEN
+    SightingStatus.DRIVEN -> CollectionStatus.DRIVEN
 }
 
 fun deriveLiveryProgress(liveryId: String, sightings: List<Sighting>): LiveryProgress {
@@ -53,7 +54,6 @@ fun deriveLiveryProgress(liveryId: String, sightings: List<Sighting>): LiveryPro
         return LiveryProgress(
             liveryId = liveryId,
             status = CollectionStatus.UNDISCOVERED,
-            drivenMyself = false,
             sightingCount = 0,
             firstSpottedOn = null,
             firstLocation = null,
@@ -71,8 +71,7 @@ fun deriveLiveryProgress(liveryId: String, sightings: List<Sighting>): LiveryPro
 
     return LiveryProgress(
         liveryId = liveryId,
-        status = sightings.map { it.effectiveCollectionStatus() }.maxBy { it.rank },
-        drivenMyself = sightings.any { it.drivenMyself },
+        status = sightings.map { it.toCollectionStatus() }.maxBy { it.rank },
         sightingCount = sightings.size,
         firstSpottedOn = firstSighting.spottedOn,
         firstLocation = firstSighting.location?.trim()?.takeIf(String::isNotEmpty),

@@ -45,7 +45,6 @@ fun SetDetailScreen(
     catalog: Catalog,
     set: CatalogSet,
     progressByLivery: Map<String, LiveryProgress>,
-    showSelfDriven: Boolean,
     photoStorage: PhotoStorage,
     onBack: () -> Unit,
     onLiveryClick: (String) -> Unit
@@ -133,7 +132,6 @@ fun SetDetailScreen(
                     series = series,
                     livery = livery,
                     progress = progressByLivery[livery.id] ?: emptyProgress(livery.id),
-                    showSelfDriven = showSelfDriven,
                     photoStorage = photoStorage,
                     onClick = { onLiveryClick(livery.id) }
                 )

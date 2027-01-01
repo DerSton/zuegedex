@@ -67,9 +67,18 @@ fun ProfileScreen(
         }.orEmpty()
     }
     val seenCount = statuses.count { it == CollectionStatus.SEEN }
-    val photographedCount = statuses.count { it == CollectionStatus.PHOTOGRAPHED }
-    val riddenCount = statuses.count { it == CollectionStatus.RIDDEN }
-    val doneCount = seenCount + photographedCount + riddenCount
+    val riddenCount = if (showSelfDriven) {
+        statuses.count { it == CollectionStatus.RIDDEN }
+    } else {
+        statuses.count { it == CollectionStatus.RIDDEN || it == CollectionStatus.DRIVEN }
+    }
+    val drivenCount = statuses.count { it == CollectionStatus.DRIVEN }
+    val withPhotoCount = remember(catalog, progressByLivery) {
+        catalog?.liveryById?.keys?.count { id ->
+            progressByLivery[id]?.hasPhoto == true
+        } ?: 0
+    }
+    val doneCount = statuses.count { it != CollectionStatus.UNDISCOVERED }
     val ratio = if (totalCount > 0) doneCount.toFloat() / totalCount else 0f
     val percent = (ratio * 100).toInt()
     val currentLanguage = remember {
@@ -136,8 +145,11 @@ fun ProfileScreen(
                             horizontalArrangement = Arrangement.SpaceBetween
                         ) {
                             StatusCount(stringResource(R.string.status_seen), seenCount)
-                            StatusCount(stringResource(R.string.status_photographed), photographedCount)
                             StatusCount(stringResource(R.string.status_ridden), riddenCount)
+                            if (showSelfDriven) {
+                                StatusCount(stringResource(R.string.status_driven_myself), drivenCount)
+                            }
+                            StatusCount(stringResource(R.string.profile_with_photo), withPhotoCount)
                         }
                     }
                 }

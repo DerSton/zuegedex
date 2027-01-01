@@ -37,14 +37,11 @@ import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.FilledTonalIconButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
-import androidx.compose.material3.ListItemDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedCard
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
-import androidx.compose.material3.SegmentedListItem
-import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.ToggleButton
@@ -329,15 +326,20 @@ fun SightingEditorScreen(
             }
 
             item {
+                val availableStatuses = if (showSelfDriven || draft.status == SightingStatus.DRIVEN) {
+                    SightingStatus.entries
+                } else {
+                    listOf(SightingStatus.SEEN, SightingStatus.RIDDEN)
+                }
                 EditorSection(title = stringResource(R.string.editor_section_status)) {
                     Row(
                         modifier = Modifier.fillMaxWidth(),
                         horizontalArrangement = Arrangement.spacedBy(ButtonGroupDefaults.ConnectedSpaceBetween)
                     ) {
-                        SightingStatus.entries.forEachIndexed { index, status ->
+                        availableStatuses.forEachIndexed { index, status ->
                             val shapes = when (index) {
                                 0 -> ButtonGroupDefaults.connectedLeadingButtonShapes()
-                                SightingStatus.entries.lastIndex -> ButtonGroupDefaults.connectedTrailingButtonShapes()
+                                availableStatuses.lastIndex -> ButtonGroupDefaults.connectedTrailingButtonShapes()
                                 else -> ButtonGroupDefaults.connectedMiddleButtonShapes()
                             }
                             ToggleButton(
@@ -352,26 +354,6 @@ fun SightingEditorScreen(
                                 )
                             }
                         }
-                    }
-                    if (showSelfDriven) {
-                        SegmentedListItem(
-                            onClick = {
-                                onDraftChange { it.copy(drivenMyself = !it.drivenMyself) }
-                            },
-                            shapes = ListItemDefaults.segmentedShapes(index = 0, count = 1),
-                            colors = ListItemDefaults.segmentedColors(
-                                containerColor = MaterialTheme.colorScheme.surfaceContainerLow
-                            ),
-                            trailingContent = {
-                                Switch(
-                                    checked = draft.drivenMyself,
-                                    onCheckedChange = { checked ->
-                                        onDraftChange { it.copy(drivenMyself = checked) }
-                                    }
-                                )
-                            },
-                            content = { Text(stringResource(R.string.status_driven_myself)) }
-                        )
                     }
                 }
             }
