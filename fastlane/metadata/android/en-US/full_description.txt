@@ -1,0 +1,5 @@
+Zuegedex is an offline Android app for logging train sightings, train classes, and liveries.
+
+It includes a local catalog of train classes, liveries, and collection sets. Sightings are saved in a logbook with a status of seen, ridden, or optionally driven myself, along with date, station, vehicle number, notes, and a photo. German stations can be selected offline using data from DB InfraGO. Collection progress is shown by livery and by set.
+
+The app works completely offline without an account and does not request internet permission.

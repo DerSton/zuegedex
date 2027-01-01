@@ -1,0 +1,5 @@
+Zuegedex ist eine Offline-Android-App zum Erfassen von Baureihen, Lackierungen und Sichtungen.
+
+Die App enthält einen lokalen Katalog für Baureihen, Lackierungen und Sammel-Sets. Sichtungen werden im Logbuch mit dem Status gesehen, mitgefahren oder optional selbst gefahren sowie mit Datum, Betriebsstelle, Fahrzeugnummer, Notiz und Foto gespeichert. Deutsche Betriebsstellen lassen sich anhand von Daten der DB InfraGO offline auswählen. Der Fortschritt wird nach Lackierungen und Sammel-Sets angezeigt.
+
+Die App funktioniert vollständig offline ohne Konto und benötigt keine Internet-Berechtigung.
