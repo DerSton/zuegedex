@@ -22,6 +22,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.CalendarToday
 import androidx.compose.material.icons.rounded.ChevronRight
 import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.PhotoCamera
@@ -53,6 +54,7 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.ToggleButton
 import androidx.compose.material3.TopAppBar
+import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.material3.rememberDatePickerState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -62,6 +64,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalLocale
 import androidx.compose.ui.res.stringResource
@@ -104,6 +107,7 @@ fun SightingEditorScreen(
     onSave: () -> Unit,
     onConfirmDelete: () -> Unit
 ) {
+    val scrollBehavior = TopAppBarDefaults.pinnedScrollBehavior()
     val isEditing = draft.editingId != null
     val selectedLivery = draft.liveryId?.let { catalog?.liveryById?.get(it) }
     val selectedSeries = selectedLivery?.let { catalog?.seriesById?.get(it.seriesId) }
@@ -163,6 +167,9 @@ fun SightingEditorScreen(
     }
 
     Scaffold(
+        modifier = Modifier
+            .fillMaxSize()
+            .nestedScroll(scrollBehavior.nestedScrollConnection),
         topBar = {
             TopAppBar(
                 navigationIcon = {
@@ -189,7 +196,8 @@ fun SightingEditorScreen(
                     ) {
                         Text(stringResource(R.string.action_save))
                     }
-                }
+                },
+                scrollBehavior = scrollBehavior
             )
         }
     ) { innerPadding ->
@@ -403,6 +411,12 @@ fun SightingEditorScreen(
                             onValueChange = {},
                             readOnly = true,
                             label = { Text(stringResource(R.string.editor_field_date)) },
+                            trailingIcon = {
+                                Icon(
+                                    imageVector = Icons.Rounded.CalendarToday,
+                                    contentDescription = null
+                                )
+                            },
                             modifier = Modifier.fillMaxWidth()
                         )
                         Box(

@@ -23,10 +23,12 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
+import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import dev.derston.zuegedex.R
@@ -49,6 +51,7 @@ fun SetDetailScreen(
     onBack: () -> Unit,
     onLiveryClick: (String) -> Unit
 ) {
+    val scrollBehavior = TopAppBarDefaults.pinnedScrollBehavior()
     val items = remember(catalog, set) {
         set.liveryIds.mapNotNull { liveryId ->
             val livery = catalog.liveryById[liveryId] ?: return@mapNotNull null
@@ -65,6 +68,9 @@ fun SetDetailScreen(
     val percent = (ratio * 100).toInt()
 
     Scaffold(
+        modifier = Modifier
+            .fillMaxSize()
+            .nestedScroll(scrollBehavior.nestedScrollConnection),
         topBar = {
             TopAppBar(
                 title = { Text(set.title.localized()) },
@@ -75,7 +81,8 @@ fun SetDetailScreen(
                             contentDescription = stringResource(R.string.action_back)
                         )
                     }
-                }
+                },
+                scrollBehavior = scrollBehavior
             )
         }
     ) { innerPadding ->
