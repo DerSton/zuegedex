@@ -12,8 +12,10 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.aspectRatio
+import androidx.compose.foundation.layout.consumeWindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.size
@@ -31,19 +33,22 @@ import androidx.compose.material3.ButtonGroupDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.DatePicker
 import androidx.compose.material3.DatePickerDialog
+import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
+import androidx.compose.material3.ExposedDropdownMenu
+import androidx.compose.material3.ExposedDropdownMenuAnchorType
+import androidx.compose.material3.ExposedDropdownMenuBox
+import androidx.compose.material3.ExposedDropdownMenuDefaults
 import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.FilledTonalIconButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
-import androidx.compose.material3.ListItemDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedCard
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
-import androidx.compose.material3.SegmentedListItem
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.ToggleButton
@@ -189,7 +194,10 @@ fun SightingEditorScreen(
         }
     ) { innerPadding ->
         LazyColumn(
-            modifier = Modifier.fillMaxSize(),
+            modifier = Modifier
+                .fillMaxSize()
+                .consumeWindowInsets(innerPadding)
+                .imePadding(),
             contentPadding = PaddingValues(
                 start = 16.dp,
                 end = 16.dp,
@@ -403,44 +411,42 @@ fun SightingEditorScreen(
                                 .clickable { showDatePicker = true }
                         )
                     }
-                    OutlinedTextField(
-                        value = draft.location,
-                        onValueChange = { value ->
-                            suppressSuggestions = false
-                            onDraftChange { it.copy(location = value) }
-                        },
-                        label = { Text(stringResource(R.string.editor_field_location)) },
-                        singleLine = true,
-                        modifier = Modifier.fillMaxWidth()
-                    )
-                    if (suggestions.isNotEmpty()) {
-                        Column(
-                            verticalArrangement = Arrangement.spacedBy(ListItemDefaults.SegmentedGap),
-                            modifier = Modifier.fillMaxWidth()
+                    val showStationMenu = suggestions.isNotEmpty()
+                    ExposedDropdownMenuBox(
+                        expanded = showStationMenu,
+                        onExpandedChange = {}
+                    ) {
+                        OutlinedTextField(
+                            value = draft.location,
+                            onValueChange = { value ->
+                                suppressSuggestions = false
+                                onDraftChange { it.copy(location = value) }
+                            },
+                            label = { Text(stringResource(R.string.editor_field_location)) },
+                            singleLine = true,
+                            modifier = Modifier
+                                .menuAnchor(ExposedDropdownMenuAnchorType.PrimaryEditable)
+                                .fillMaxWidth()
+                        )
+                        ExposedDropdownMenu(
+                            expanded = showStationMenu,
+                            onDismissRequest = { suppressSuggestions = true }
                         ) {
-                            suggestions.forEachIndexed { index, station ->
-                                SegmentedListItem(
-                                    onClick = {
-                                        suppressSuggestions = true
-                                        onDraftChange { it.copy(location = station.name) }
-                                    },
-                                    shapes = ListItemDefaults.segmentedShapes(
-                                        index = index,
-                                        count = suggestions.size
-                                    ),
-                                    colors = ListItemDefaults.colors(
-                                        containerColor = MaterialTheme.colorScheme.surfaceContainerLow
-                                    ),
-                                    trailingContent = {
+                            suggestions.forEach { station ->
+                                DropdownMenuItem(
+                                    text = { Text(station.name) },
+                                    trailingIcon = {
                                         Text(
                                             text = station.ds100,
                                             style = MaterialTheme.typography.labelMedium,
                                             color = MaterialTheme.colorScheme.onSurfaceVariant
                                         )
                                     },
-                                    content = {
-                                        Text(station.name)
-                                    }
+                                    onClick = {
+                                        suppressSuggestions = true
+                                        onDraftChange { it.copy(location = station.name) }
+                                    },
+                                    contentPadding = ExposedDropdownMenuDefaults.ItemContentPadding
                                 )
                             }
                         }
