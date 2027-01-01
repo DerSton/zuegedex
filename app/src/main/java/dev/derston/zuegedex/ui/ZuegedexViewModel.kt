@@ -22,6 +22,7 @@ import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
+import java.io.File
 import java.time.LocalDate
 import java.util.UUID
 
@@ -240,9 +241,15 @@ class ZuegedexViewModel(
         }
     }
 
-    fun importEditorPhoto(uri: Uri, onError: () -> Unit = {}) {
+    fun importEditorPhoto(
+        uri: Uri,
+        tempFileToDelete: File? = null,
+        onError: () -> Unit = {}
+    ) {
         viewModelScope.launch {
-            val fileName = runCatching { photoStorage.importPhoto(uri) }.getOrNull()
+            val fileName = runCatching {
+                photoStorage.importPhoto(uri, tempFileToDelete)
+            }.getOrNull()
             if (fileName == null) {
                 onError()
                 return@launch

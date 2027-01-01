@@ -187,8 +187,8 @@ fun ZuegedexApp(container: AppContainer) {
                     photoStorage = viewModel.photoStorage,
                     onClose = viewModel::navigateBack,
                     onPickTrain = viewModel::openPickSeries,
-                    onImportPhoto = { uri ->
-                        viewModel.importEditorPhoto(uri) {
+                    onImportPhoto = { uri, tempFile ->
+                        viewModel.importEditorPhoto(uri, tempFile) {
                             scope.launch {
                                 snackbarHostState.currentSnackbarData?.dismiss()
                                 snackbarHostState.showSnackbar(photoImportFailedText)

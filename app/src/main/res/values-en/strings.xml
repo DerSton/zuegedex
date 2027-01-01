@@ -96,8 +96,8 @@
     <string name="editor_pick_series">Choose series</string>
     <string name="editor_pick_series_subtitle">Search or filter</string>
     <string name="editor_section_photo">Photo</string>
-    <string name="editor_add_photo">Add photo</string>
-    <string name="editor_change_photo">Change photo</string>
+    <string name="editor_take_photo">Take photo</string>
+    <string name="editor_pick_gallery">From gallery</string>
     <string name="editor_remove_photo">Remove photo</string>
     <string name="editor_section_status">Status</string>
     <string name="editor_section_details">Details</string>
