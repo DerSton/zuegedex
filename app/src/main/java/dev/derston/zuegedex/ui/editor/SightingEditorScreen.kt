@@ -67,6 +67,7 @@ import dev.derston.zuegedex.data.photo.PhotoStorage
 import dev.derston.zuegedex.data.sighting.SightingStatus
 import dev.derston.zuegedex.ui.EditorDraft
 import dev.derston.zuegedex.ui.components.LocalPhotoImage
+import dev.derston.zuegedex.ui.components.PhotoViewerDialog
 import dev.derston.zuegedex.ui.components.labelRes
 import java.io.File
 import java.time.Instant
@@ -108,6 +109,7 @@ fun SightingEditorScreen(
 
     var showDatePicker by remember { mutableStateOf(false) }
     var showDeleteDialog by remember { mutableStateOf(false) }
+    var showPhotoViewer by remember { mutableStateOf(false) }
     var pendingCapture by remember { mutableStateOf<PendingCapture?>(null) }
 
     val photoPickerLauncher = rememberLauncherForActivityResult(
@@ -248,7 +250,10 @@ fun SightingEditorScreen(
                     val hasPhoto = !draft.photoFileName.isNullOrBlank()
                     val photoFile = if (hasPhoto) draft.photoFileName.let(photoStorage::resolve) else null
                     if (photoFile != null) {
-                        Card(modifier = Modifier.fillMaxWidth()) {
+                        Card(
+                            onClick = { showPhotoViewer = true },
+                            modifier = Modifier.fillMaxWidth()
+                        ) {
                             Box(modifier = Modifier.fillMaxWidth()) {
                                 LocalPhotoImage(
                                     file = photoFile,
@@ -487,6 +492,19 @@ fun SightingEditorScreen(
                     Text(stringResource(R.string.action_delete))
                 }
             }
+        )
+    }
+
+    val previewPhotoFile = draft.photoFileName
+        ?.takeIf { it.isNotBlank() }
+        ?.let(photoStorage::resolve)
+    if (showPhotoViewer && previewPhotoFile != null) {
+        PhotoViewerDialog(
+            file = previewPhotoFile,
+            contentDescription = selectedSeries?.name?.let {
+                stringResource(R.string.cd_train_photo, it)
+            },
+            onDismiss = { showPhotoViewer = false }
         )
     }
 }

@@ -29,7 +29,10 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
@@ -44,6 +47,7 @@ import dev.derston.zuegedex.data.sighting.LiveryProgress
 import dev.derston.zuegedex.data.sighting.Sighting
 import dev.derston.zuegedex.ui.components.InfoBadge
 import dev.derston.zuegedex.ui.components.LocalPhotoImage
+import dev.derston.zuegedex.ui.components.PhotoViewerDialog
 import dev.derston.zuegedex.ui.components.formatBuiltYears
 import dev.derston.zuegedex.ui.components.labelRes
 import dev.derston.zuegedex.ui.components.openUrlInBrowser
@@ -76,6 +80,8 @@ fun LiveryDetailSheet(
             ?: series.wikipedia["en"]
             ?: series.wikipedia.values.firstOrNull()
     }
+    var showPhotoViewer by remember { mutableStateOf(false) }
+    val photoFile = progress.latestPhotoFileName?.let(photoStorage::resolve)
     val driveLabels = series.drives.map { stringResource(it.labelRes()) }.joinToString(", ")
 
     ModalBottomSheet(
@@ -121,13 +127,19 @@ fun LiveryDetailSheet(
                 }
             }
 
-            val photoFile = progress.latestPhotoFileName?.let(photoStorage::resolve)
             Surface(
                 shape = MaterialTheme.shapes.large,
                 color = MaterialTheme.colorScheme.surfaceContainerHighest,
                 modifier = Modifier
                     .fillMaxWidth()
                     .aspectRatio(16f / 10f)
+                    .then(
+                        if (photoFile != null) {
+                            Modifier.clickable { showPhotoViewer = true }
+                        } else {
+                            Modifier
+                        }
+                    )
             ) {
                 LocalPhotoImage(
                     file = photoFile,
@@ -263,6 +275,14 @@ fun LiveryDetailSheet(
                 }
             }
         }
+    }
+
+    if (showPhotoViewer && photoFile != null) {
+        PhotoViewerDialog(
+            file = photoFile,
+            contentDescription = stringResource(R.string.cd_train_photo, series.name),
+            onDismiss = { showPhotoViewer = false }
+        )
     }
 }
 
