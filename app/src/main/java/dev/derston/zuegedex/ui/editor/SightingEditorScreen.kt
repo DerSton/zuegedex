@@ -56,6 +56,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import dev.derston.zuegedex.R
 import dev.derston.zuegedex.data.catalog.Catalog
@@ -346,11 +348,15 @@ fun SightingEditorScreen(
                                 checked = draft.status == status,
                                 onCheckedChange = { onDraftChange { it.copy(status = status) } },
                                 shapes = shapes,
+                                contentPadding = PaddingValues(horizontal = 8.dp),
                                 modifier = Modifier.weight(1f)
                             ) {
                                 Text(
                                     text = stringResource(status.labelRes()),
-                                    maxLines = 1
+                                    maxLines = 1,
+                                    softWrap = false,
+                                    overflow = TextOverflow.Ellipsis,
+                                    textAlign = TextAlign.Center
                                 )
                             }
                         }

@@ -34,6 +34,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import dev.derston.zuegedex.R
 import dev.derston.zuegedex.data.catalog.Catalog
@@ -142,14 +143,30 @@ fun ProfileScreen(
                         )
                         Row(
                             modifier = Modifier.fillMaxWidth(),
-                            horizontalArrangement = Arrangement.SpaceBetween
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
                         ) {
-                            StatusCount(stringResource(R.string.status_seen), seenCount)
-                            StatusCount(stringResource(R.string.status_ridden), riddenCount)
+                            StatusCount(
+                                label = stringResource(R.string.status_seen),
+                                count = seenCount,
+                                modifier = Modifier.weight(1f)
+                            )
+                            StatusCount(
+                                label = stringResource(R.string.status_ridden),
+                                count = riddenCount,
+                                modifier = Modifier.weight(1f)
+                            )
                             if (showSelfDriven) {
-                                StatusCount(stringResource(R.string.status_driven_myself), drivenCount)
+                                StatusCount(
+                                    label = stringResource(R.string.status_driven_myself),
+                                    count = drivenCount,
+                                    modifier = Modifier.weight(1f)
+                                )
                             }
-                            StatusCount(stringResource(R.string.profile_with_photo), withPhotoCount)
+                            StatusCount(
+                                label = stringResource(R.string.profile_with_photo),
+                                count = withPhotoCount,
+                                modifier = Modifier.weight(1f)
+                            )
                         }
                     }
                 }
@@ -273,8 +290,15 @@ fun ProfileScreen(
 }
 
 @Composable
-private fun StatusCount(label: String, count: Int) {
-    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+private fun StatusCount(
+    label: String,
+    count: Int,
+    modifier: Modifier = Modifier
+) {
+    Column(
+        modifier = modifier,
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {
         Text(
             text = count.toString(),
             style = MaterialTheme.typography.titleLarge
@@ -282,7 +306,8 @@ private fun StatusCount(label: String, count: Int) {
         Text(
             text = label,
             style = MaterialTheme.typography.labelSmall,
-            color = MaterialTheme.colorScheme.onSurfaceVariant
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            textAlign = TextAlign.Center
         )
     }
 }
