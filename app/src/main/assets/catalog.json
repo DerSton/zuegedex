@@ -6,12 +6,18 @@
       "id": "de-br-412",
       "code": "BR 412",
       "name": "ICE 4",
-      "categories": ["LONG_DISTANCE"],
-      "drives": ["ELECTRIC"],
+      "categories": [
+        "LONG_DISTANCE"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
       "maxSpeedKmh": 265,
       "builtFrom": 2013,
       "builtTo": 2023,
-      "regions": ["DE"],
+      "regions": [
+        "DE"
+      ],
       "serviceStatus": "ACTIVE",
       "wikidataId": "Q324870",
       "wikipedia": {
@@ -21,16 +27,32 @@
       "liveries": [
         {
           "id": "de-br-412-db-fernverkehr",
-          "name": { "de": "DB Fernverkehr", "en": "DB Long Distance" },
+          "name": {
+            "de": "DB Fernverkehr",
+            "en": "DB Long Distance"
+          },
           "operator": "DB Fernverkehr",
           "rarity": "COMMON",
           "isSpecial": false
         },
         {
           "id": "de-br-412-deutschland-ice",
-          "name": { "de": "Deutschland-ICE", "en": "Germany ICE" },
+          "name": {
+            "de": "Deutschland-ICE",
+            "en": "Germany ICE"
+          },
           "operator": "DB Fernverkehr",
           "rarity": "LEGENDARY",
+          "isSpecial": true
+        },
+        {
+          "id": "de-br-412-klimaschuetzer",
+          "name": {
+            "de": "Klimaschützer (Grüner Streifen)",
+            "en": "Climate Protector (Green Stripe)"
+          },
+          "operator": "DB Fernverkehr",
+          "rarity": "RARE",
           "isSpecial": true
         }
       ]
@@ -39,12 +61,18 @@
       "id": "de-br-403",
       "code": "BR 403",
       "name": "ICE 3",
-      "categories": ["LONG_DISTANCE"],
-      "drives": ["ELECTRIC"],
+      "categories": [
+        "LONG_DISTANCE"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
       "maxSpeedKmh": 300,
       "builtFrom": 1997,
       "builtTo": 2006,
-      "regions": ["DE"],
+      "regions": [
+        "DE"
+      ],
       "serviceStatus": "ACTIVE",
       "wikidataId": "Q532736",
       "wikipedia": {
@@ -54,14 +82,20 @@
       "liveries": [
         {
           "id": "de-br-403-db-fernverkehr",
-          "name": { "de": "DB Fernverkehr", "en": "DB Long Distance" },
+          "name": {
+            "de": "DB Fernverkehr",
+            "en": "DB Long Distance"
+          },
           "operator": "DB Fernverkehr",
           "rarity": "COMMON",
           "isSpecial": false
         },
         {
           "id": "de-br-403-regenbogen-ice",
-          "name": { "de": "Regenbogen-ICE", "en": "Rainbow ICE" },
+          "name": {
+            "de": "Regenbogen-ICE",
+            "en": "Rainbow ICE"
+          },
           "operator": "DB Fernverkehr",
           "rarity": "LEGENDARY",
           "isSpecial": true
@@ -72,12 +106,18 @@
       "id": "de-br-401",
       "code": "BR 401",
       "name": "ICE 1",
-      "categories": ["LONG_DISTANCE"],
-      "drives": ["ELECTRIC"],
+      "categories": [
+        "LONG_DISTANCE"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
       "maxSpeedKmh": 280,
       "builtFrom": 1989,
       "builtTo": 1993,
-      "regions": ["DE"],
+      "regions": [
+        "DE"
+      ],
       "serviceStatus": "ACTIVE",
       "wikidataId": "Q702311",
       "wikipedia": {
@@ -87,10 +127,34 @@
       "liveries": [
         {
           "id": "de-br-401-db-fernverkehr",
-          "name": { "de": "DB Fernverkehr", "en": "DB Long Distance" },
+          "name": {
+            "de": "DB Fernverkehr",
+            "en": "DB Long Distance"
+          },
           "operator": "DB Fernverkehr",
           "rarity": "UNCOMMON",
           "isSpecial": false
+        },
+        {
+          "id": "de-br-401-orientrot-retro",
+          "name": {
+            "de": "Orientrot / Pastellviolett (Ursprungslackierung)",
+            "en": "Orient Red / Pastel Violet (Original Livery)"
+          },
+          "operator": "DB Fernverkehr",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "serviceStatus": "HISTORICAL"
+        },
+        {
+          "id": "de-br-401-30-jahre-ice",
+          "name": {
+            "de": "30 Jahre ICE (Tz 186)",
+            "en": "30 Years ICE (Tz 186)"
+          },
+          "operator": "DB Fernverkehr",
+          "rarity": "LEGENDARY",
+          "isSpecial": true
         }
       ]
     },
@@ -98,12 +162,18 @@
       "id": "de-br-411",
       "code": "BR 411",
       "name": "ICE T",
-      "categories": ["LONG_DISTANCE"],
-      "drives": ["ELECTRIC"],
+      "categories": [
+        "LONG_DISTANCE"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
       "maxSpeedKmh": 230,
       "builtFrom": 1996,
       "builtTo": 2005,
-      "regions": ["DE"],
+      "regions": [
+        "DE"
+      ],
       "serviceStatus": "ACTIVE",
       "wikidataId": "Q696668",
       "wikipedia": {
@@ -113,7 +183,10 @@
       "liveries": [
         {
           "id": "de-br-411-db-fernverkehr",
-          "name": { "de": "DB Fernverkehr", "en": "DB Long Distance" },
+          "name": {
+            "de": "DB Fernverkehr",
+            "en": "DB Long Distance"
+          },
           "operator": "DB Fernverkehr",
           "rarity": "UNCOMMON",
           "isSpecial": false
@@ -124,12 +197,18 @@
       "id": "de-br-101",
       "code": "BR 101",
       "name": "BR 101",
-      "categories": ["LONG_DISTANCE"],
-      "drives": ["ELECTRIC"],
+      "categories": [
+        "LONG_DISTANCE"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
       "maxSpeedKmh": 220,
       "builtFrom": 1995,
       "builtTo": 1999,
-      "regions": ["DE"],
+      "regions": [
+        "DE"
+      ],
       "serviceStatus": "RETIRING",
       "wikidataId": "Q697749",
       "wikipedia": {
@@ -139,18 +218,55 @@
       "liveries": [
         {
           "id": "de-br-101-db-verkehrsrot",
-          "name": { "de": "DB Verkehrsrot", "en": "DB Traffic Red" },
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
           "operator": "DB Fernverkehr",
           "rarity": "RARE",
           "isSpecial": false
         },
         {
           "id": "de-br-101-rheingold",
-          "name": { "de": "Rheingold (Retro)", "en": "Rheingold (Retro)" },
+          "name": {
+            "de": "Rheingold (Retro)",
+            "en": "Rheingold (Retro)"
+          },
           "operator": "DB Museum",
           "rarity": "LEGENDARY",
           "isSpecial": true,
           "serviceStatus": "HISTORICAL"
+        },
+        {
+          "id": "de-br-101-metropolitan",
+          "name": {
+            "de": "Metropolitan Express Train",
+            "en": "Metropolitan Express Train"
+          },
+          "operator": "DB Fernverkehr",
+          "rarity": "LEGENDARY",
+          "isSpecial": true,
+          "serviceStatus": "HISTORICAL"
+        },
+        {
+          "id": "de-br-101-50-jahre-ic",
+          "name": {
+            "de": "50 Jahre Intercity (101 110)",
+            "en": "50 Years Intercity (101 110)"
+          },
+          "operator": "DB Fernverkehr",
+          "rarity": "RARE",
+          "isSpecial": true
+        },
+        {
+          "id": "de-br-101-bahncard",
+          "name": {
+            "de": "BahnCard-Werbelok",
+            "en": "BahnCard Promotional Livery"
+          },
+          "operator": "DB Fernverkehr",
+          "rarity": "RARE",
+          "isSpecial": true
         }
       ]
     },
@@ -158,12 +274,19 @@
       "id": "de-br-146",
       "code": "BR 146",
       "name": "TRAXX P160 AC",
-      "categories": ["REGIONAL", "LONG_DISTANCE"],
-      "drives": ["ELECTRIC"],
+      "categories": [
+        "REGIONAL",
+        "LONG_DISTANCE"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
       "maxSpeedKmh": 160,
       "builtFrom": 2005,
       "builtTo": null,
-      "regions": ["DE"],
+      "regions": [
+        "DE"
+      ],
       "serviceStatus": "ACTIVE",
       "wikidataId": "Q21680470",
       "wikipedia": {
@@ -173,19 +296,97 @@
       "liveries": [
         {
           "id": "de-br-146-db-verkehrsrot",
-          "name": { "de": "DB Verkehrsrot", "en": "DB Traffic Red" },
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
           "operator": "DB Regio",
-          "categories": ["REGIONAL"],
+          "categories": [
+            "REGIONAL"
+          ],
           "rarity": "COMMON",
           "isSpecial": false
         },
         {
           "id": "de-br-146-ic2",
-          "name": { "de": "DB Fernverkehr (IC 2)", "en": "DB Long Distance (IC 2)" },
+          "name": {
+            "de": "DB Fernverkehr (IC 2)",
+            "en": "DB Long Distance (IC 2)"
+          },
           "operator": "DB Fernverkehr",
-          "categories": ["LONG_DISTANCE"],
+          "categories": [
+            "LONG_DISTANCE"
+          ],
           "rarity": "UNCOMMON",
           "isSpecial": false
+        },
+        {
+          "id": "de-br-146-bwegt",
+          "name": {
+            "de": "bwegt",
+            "en": "bwegt"
+          },
+          "operator": "DB Regio BW",
+          "categories": [
+            "REGIONAL"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BW"
+          ]
+        },
+        {
+          "id": "de-br-146-metronom",
+          "name": {
+            "de": "metronom",
+            "en": "metronom"
+          },
+          "operator": "metronom Eisenbahngesellschaft",
+          "categories": [
+            "REGIONAL"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-NI",
+            "DE-HB",
+            "DE-HH"
+          ]
+        },
+        {
+          "id": "de-br-146-nah-sh",
+          "name": {
+            "de": "NAH.SH",
+            "en": "NAH.SH"
+          },
+          "operator": "DB Regio Schleswig-Holstein",
+          "categories": [
+            "REGIONAL"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-SH",
+            "DE-HH"
+          ]
+        },
+        {
+          "id": "de-br-146-vbb-re1",
+          "name": {
+            "de": "VBB (RE1 / Ost)",
+            "en": "VBB (RE1 / East)"
+          },
+          "operator": "DB Regio Nordost",
+          "categories": [
+            "REGIONAL"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BE",
+            "DE-BB"
+          ]
         }
       ]
     },
@@ -193,12 +394,19 @@
       "id": "de-br-442",
       "code": "BR 442",
       "name": "Talent 2",
-      "categories": ["REGIONAL", "S_BAHN"],
-      "drives": ["ELECTRIC"],
+      "categories": [
+        "REGIONAL",
+        "S_BAHN"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
       "maxSpeedKmh": 160,
       "builtFrom": 2008,
       "builtTo": 2021,
-      "regions": ["DE"],
+      "regions": [
+        "DE"
+      ],
       "serviceStatus": "ACTIVE",
       "wikidataId": "Q729191",
       "wikipedia": {
@@ -208,19 +416,135 @@
       "liveries": [
         {
           "id": "de-br-442-db-verkehrsrot",
-          "name": { "de": "DB Verkehrsrot", "en": "DB Traffic Red" },
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
           "operator": "DB Regio",
           "rarity": "COMMON",
           "isSpecial": false
         },
         {
           "id": "de-br-442-bwegt",
-          "name": { "de": "bwegt", "en": "bwegt" },
+          "name": {
+            "de": "bwegt",
+            "en": "bwegt"
+          },
           "operator": "DB Regio BW",
-          "categories": ["REGIONAL"],
+          "categories": [
+            "REGIONAL"
+          ],
           "rarity": "COMMON",
           "isSpecial": false,
-          "regions": ["DE-BW"]
+          "regions": [
+            "DE-BW"
+          ]
+        },
+        {
+          "id": "de-br-442-s-bahn-mitteldeutschland",
+          "name": {
+            "de": "S-Bahn Mitteldeutschland",
+            "en": "S-Bahn Mitteldeutschland"
+          },
+          "operator": "DB Regio Südost",
+          "categories": [
+            "S_BAHN",
+            "REGIONAL"
+          ],
+          "rarity": "COMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-SN",
+            "DE-ST",
+            "DE-TH",
+            "DE-BB"
+          ]
+        },
+        {
+          "id": "de-br-442-abellio-sts",
+          "name": {
+            "de": "Abellio Rail Mitteldeutschland",
+            "en": "Abellio Rail Central Germany"
+          },
+          "operator": "Abellio Rail Mitteldeutschland",
+          "categories": [
+            "REGIONAL"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-ST",
+            "DE-TH",
+            "DE-SN",
+            "DE-HE"
+          ]
+        },
+        {
+          "id": "de-br-442-sweg-bwegt",
+          "name": {
+            "de": "SWEG / bwegt (Breisgau)",
+            "en": "SWEG / bwegt (Breisgau)"
+          },
+          "operator": "SWEG",
+          "categories": [
+            "REGIONAL",
+            "S_BAHN"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BW"
+          ]
+        },
+        {
+          "id": "de-br-442-vbb",
+          "name": {
+            "de": "VBB (DB Regio Nordost)",
+            "en": "VBB (DB Regio Northeast)"
+          },
+          "operator": "DB Regio Nordost",
+          "categories": [
+            "REGIONAL"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BE",
+            "DE-BB"
+          ]
+        },
+        {
+          "id": "de-br-442-werdenfelsbahn",
+          "name": {
+            "de": "Werdenfelsbahn (Bahnland Bayern)",
+            "en": "Werdenfelsbahn (Bavaria)"
+          },
+          "operator": "DB Regio Bayern",
+          "categories": [
+            "REGIONAL"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BY"
+          ]
+        },
+        {
+          "id": "de-br-442-ftx",
+          "name": {
+            "de": "Franken-Thüringen-Express",
+            "en": "Franken-Thüringen-Express"
+          },
+          "operator": "DB Regio Bayern",
+          "categories": [
+            "REGIONAL"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BY",
+            "DE-TH"
+          ]
         }
       ]
     },
@@ -228,12 +552,19 @@
       "id": "stadler-flirt-3",
       "code": "FLIRT 3",
       "name": "Stadler FLIRT 3",
-      "categories": ["REGIONAL", "S_BAHN"],
-      "drives": ["ELECTRIC"],
+      "categories": [
+        "REGIONAL",
+        "S_BAHN"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
       "maxSpeedKmh": 160,
       "builtFrom": 2013,
       "builtTo": null,
-      "regions": ["DE"],
+      "regions": [
+        "DE"
+      ],
       "serviceStatus": "ACTIVE",
       "wikidataId": "Q668935",
       "wikipedia": {
@@ -243,21 +574,122 @@
       "liveries": [
         {
           "id": "stadler-flirt-3-suwex",
-          "name": { "de": "SÜWEX", "en": "SÜWEX" },
+          "name": {
+            "de": "SÜWEX",
+            "en": "SÜWEX"
+          },
           "operator": "DB Regio Mitte",
-          "categories": ["REGIONAL"],
+          "categories": [
+            "REGIONAL"
+          ],
           "rarity": "UNCOMMON",
           "isSpecial": false,
-          "regions": ["DE-RP", "DE-SL"]
+          "regions": [
+            "DE-RP",
+            "DE-SL"
+          ]
         },
         {
           "id": "stadler-flirt-3-westfalenbahn",
-          "name": { "de": "WestfalenBahn", "en": "WestfalenBahn" },
+          "name": {
+            "de": "WestfalenBahn",
+            "en": "WestfalenBahn"
+          },
           "operator": "WestfalenBahn",
-          "categories": ["REGIONAL"],
+          "categories": [
+            "REGIONAL"
+          ],
           "rarity": "UNCOMMON",
           "isSpecial": false,
-          "regions": ["DE-NI", "DE-NW"]
+          "regions": [
+            "DE-NI",
+            "DE-NW"
+          ]
+        },
+        {
+          "id": "stadler-flirt-3-arverio-bw",
+          "name": {
+            "de": "Arverio BW (bwegt)",
+            "en": "Arverio BW (bwegt)"
+          },
+          "operator": "Arverio Baden-Württemberg",
+          "categories": [
+            "REGIONAL"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BW"
+          ]
+        },
+        {
+          "id": "stadler-flirt-3-arverio-by",
+          "name": {
+            "de": "Arverio Bayern",
+            "en": "Arverio Bavaria"
+          },
+          "operator": "Arverio Bayern",
+          "categories": [
+            "REGIONAL"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BY"
+          ]
+        },
+        {
+          "id": "stadler-flirt-3-eurobahn",
+          "name": {
+            "de": "eurobahn",
+            "en": "eurobahn"
+          },
+          "operator": "eurobahn (Keolis)",
+          "categories": [
+            "REGIONAL"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-NW",
+            "DE-NI"
+          ]
+        },
+        {
+          "id": "stadler-flirt-3-nordwestbahn",
+          "name": {
+            "de": "NordWestBahn (FLIRT 3XL)",
+            "en": "NordWestBahn (FLIRT 3XL)"
+          },
+          "operator": "NordWestBahn",
+          "categories": [
+            "REGIONAL",
+            "S_BAHN"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-NI",
+            "DE-HB",
+            "DE-NW"
+          ]
+        },
+        {
+          "id": "stadler-flirt-3-vbb",
+          "name": {
+            "de": "VBB (Ost)",
+            "en": "VBB (East)"
+          },
+          "operator": "DB Regio Nordost",
+          "categories": [
+            "REGIONAL"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BE",
+            "DE-BB"
+          ]
         }
       ]
     },
@@ -265,12 +697,18 @@
       "id": "de-br-648",
       "code": "BR 648",
       "name": "Coradia Lint 41",
-      "categories": ["REGIONAL"],
-      "drives": ["DIESEL"],
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "DIESEL"
+      ],
       "maxSpeedKmh": 140,
       "builtFrom": 1999,
       "builtTo": null,
-      "regions": ["DE"],
+      "regions": [
+        "DE"
+      ],
       "serviceStatus": "ACTIVE",
       "wikidataId": "Q5204384",
       "wikipedia": {
@@ -280,34 +718,163 @@
       "liveries": [
         {
           "id": "de-br-648-db-verkehrsrot",
-          "name": { "de": "DB Verkehrsrot", "en": "DB Traffic Red" },
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
           "operator": "DB Regio",
           "rarity": "COMMON",
           "isSpecial": false
         },
         {
           "id": "de-br-648-nah-sh",
-          "name": { "de": "NAH.SH", "en": "NAH.SH" },
+          "name": {
+            "de": "NAH.SH",
+            "en": "NAH.SH"
+          },
           "operator": "DB Regio SH / erixx Holstein",
           "rarity": "UNCOMMON",
           "isSpecial": false,
-          "regions": ["DE-SH"]
+          "regions": [
+            "DE-SH"
+          ]
         },
         {
           "id": "de-br-648-erixx",
-          "name": { "de": "erixx", "en": "erixx" },
+          "name": {
+            "de": "erixx",
+            "en": "erixx"
+          },
           "operator": "erixx",
           "rarity": "UNCOMMON",
           "isSpecial": false,
-          "regions": ["DE-NI"]
+          "regions": [
+            "DE-NI"
+          ]
         },
         {
           "id": "de-br-648-nordwestbahn",
-          "name": { "de": "NordWestBahn", "en": "NordWestBahn" },
+          "name": {
+            "de": "NordWestBahn",
+            "en": "NordWestBahn"
+          },
           "operator": "NordWestBahn",
           "rarity": "UNCOMMON",
           "isSpecial": false,
-          "regions": ["DE-NI", "DE-HB"]
+          "regions": [
+            "DE-NI",
+            "DE-HB"
+          ]
+        },
+        {
+          "id": "de-br-648-bwegt",
+          "name": {
+            "de": "bwegt",
+            "en": "bwegt"
+          },
+          "operator": "SWEG / DB Regio",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BW"
+          ]
+        },
+        {
+          "id": "de-br-648-vlexx",
+          "name": {
+            "de": "vlexx",
+            "en": "vlexx"
+          },
+          "operator": "vlexx",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-RP",
+            "DE-SL",
+            "DE-HE"
+          ]
+        },
+        {
+          "id": "de-br-648-hlb",
+          "name": {
+            "de": "Hessische Landesbahn (HLB)",
+            "en": "Hessische Landesbahn (HLB)"
+          },
+          "operator": "HLB",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-HE",
+            "DE-RP",
+            "DE-NW"
+          ]
+        },
+        {
+          "id": "de-br-648-evb",
+          "name": {
+            "de": "evb (Elbe-Weser)",
+            "en": "evb (Elbe-Weser)"
+          },
+          "operator": "evb",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-NI"
+          ]
+        },
+        {
+          "id": "de-br-648-akn",
+          "name": {
+            "de": "AKN Eisenbahn",
+            "en": "AKN Eisenbahn"
+          },
+          "operator": "AKN",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "regions": [
+            "DE-SH",
+            "DE-HH"
+          ]
+        },
+        {
+          "id": "de-br-648-brb",
+          "name": {
+            "de": "Bayerische Regiobahn (BRB)",
+            "en": "Bayerische Regiobahn (BRB)"
+          },
+          "operator": "BRB",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BY"
+          ]
+        },
+        {
+          "id": "de-br-648-start",
+          "name": {
+            "de": "start Niedersachsen / Taunus",
+            "en": "start Lower Saxony / Taunus"
+          },
+          "operator": "Regionalverkehre Start Deutschland",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-NI",
+            "DE-HE"
+          ]
+        },
+        {
+          "id": "de-br-648-abellio",
+          "name": {
+            "de": "Abellio Rail (Dieselnetz Sachsen-Anhalt)",
+            "en": "Abellio Rail (Dieselnetz Sachsen-Anhalt)"
+          },
+          "operator": "Abellio / Start",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-ST"
+          ]
         }
       ]
     },
@@ -315,12 +882,18 @@
       "id": "de-br-423",
       "code": "BR 423",
       "name": "BR 423",
-      "categories": ["S_BAHN"],
-      "drives": ["ELECTRIC"],
+      "categories": [
+        "S_BAHN"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
       "maxSpeedKmh": 140,
       "builtFrom": 1998,
       "builtTo": 2007,
-      "regions": ["DE"],
+      "regions": [
+        "DE"
+      ],
       "serviceStatus": "ACTIVE",
       "wikidataId": "Q256736",
       "wikipedia": {
@@ -330,10 +903,5022 @@
       "liveries": [
         {
           "id": "de-br-423-db-verkehrsrot",
-          "name": { "de": "DB Verkehrsrot", "en": "DB Traffic Red" },
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
           "operator": "DB Regio",
           "rarity": "COMMON",
           "isSpecial": false
+        },
+        {
+          "id": "de-br-423-s-bahn-muenchen",
+          "name": {
+            "de": "S-Bahn München (Redesign)",
+            "en": "Munich S-Bahn (Redesign)"
+          },
+          "operator": "DB Regio Bayern",
+          "rarity": "COMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BY"
+          ]
+        },
+        {
+          "id": "de-br-423-s-bahn-stuttgart",
+          "name": {
+            "de": "S-Bahn Stuttgart",
+            "en": "Stuttgart S-Bahn"
+          },
+          "operator": "DB Regio Baden-Württemberg",
+          "rarity": "COMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BW"
+          ]
+        },
+        {
+          "id": "de-br-423-s-bahn-rhein-main",
+          "name": {
+            "de": "S-Bahn Rhein-Main (RMV)",
+            "en": "Rhine-Main S-Bahn (RMV)"
+          },
+          "operator": "DB Regio Mitte",
+          "rarity": "COMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-HE",
+            "DE-RP"
+          ]
+        },
+        {
+          "id": "de-br-423-s-bahn-koeln",
+          "name": {
+            "de": "S-Bahn Köln",
+            "en": "Cologne S-Bahn"
+          },
+          "operator": "DB Regio NRW",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-NW"
+          ]
+        },
+        {
+          "id": "de-br-423-50-jahre-s-bahn-muenchen",
+          "name": {
+            "de": "50 Jahre S-Bahn München (Retro)",
+            "en": "50 Years Munich S-Bahn (Retro)"
+          },
+          "operator": "DB Regio Bayern",
+          "rarity": "LEGENDARY",
+          "isSpecial": true,
+          "regions": [
+            "DE-BY"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-br-402",
+      "code": "BR 402",
+      "name": "ICE 2",
+      "categories": [
+        "LONG_DISTANCE"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 280,
+      "builtFrom": 1994,
+      "builtTo": 1998,
+      "regions": [
+        "DE"
+      ],
+      "serviceStatus": "RETIRING",
+      "wikidataId": "Q694679",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/ICE_2",
+        "en": "https://en.wikipedia.org/wiki/ICE_2"
+      },
+      "liveries": [
+        {
+          "id": "de-br-402-db-fernverkehr",
+          "name": {
+            "de": "DB Fernverkehr (Verkehrsrot)",
+            "en": "DB Long Distance (Traffic Red)"
+          },
+          "operator": "DB Fernverkehr",
+          "rarity": "COMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-402-orientrot-retro",
+          "name": {
+            "de": "Orientrot / Pastellviolett (Ursprungslackierung)",
+            "en": "Orient Red / Pastel Violet (Original Livery)"
+          },
+          "operator": "DB Fernverkehr",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "serviceStatus": "HISTORICAL"
+        }
+      ]
+    },
+    {
+      "id": "de-br-406",
+      "code": "BR 406",
+      "name": "ICE 3M",
+      "categories": [
+        "LONG_DISTANCE"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 330,
+      "builtFrom": 1997,
+      "builtTo": 2001,
+      "regions": [
+        "DE",
+        "NL",
+        "BE",
+        "FR"
+      ],
+      "serviceStatus": "RETIRED",
+      "wikidataId": "Q1151799",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_406",
+        "en": "https://en.wikipedia.org/wiki/DBAG_Class_406"
+      },
+      "liveries": [
+        {
+          "id": "de-br-406-db-fernverkehr",
+          "name": {
+            "de": "DB Fernverkehr (ICE International)",
+            "en": "DB Long Distance (ICE International)"
+          },
+          "operator": "DB Fernverkehr",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "serviceStatus": "RETIRED"
+        },
+        {
+          "id": "de-br-406-ns-ice-international",
+          "name": {
+            "de": "NS ICE International",
+            "en": "NS ICE International"
+          },
+          "operator": "Nederlandse Spoorwegen",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "regions": [
+            "DE",
+            "NL"
+          ],
+          "serviceStatus": "RETIRED"
+        },
+        {
+          "id": "de-br-406-europa-ice",
+          "name": {
+            "de": "Europa / Europe (Tz 4601)",
+            "en": "Europa / Europe (Tz 4601)"
+          },
+          "operator": "DB Fernverkehr",
+          "rarity": "LEGENDARY",
+          "isSpecial": true,
+          "serviceStatus": "RETIRED"
+        }
+      ]
+    },
+    {
+      "id": "de-br-407",
+      "code": "BR 407",
+      "name": "ICE 3MS (Velaro D)",
+      "categories": [
+        "LONG_DISTANCE"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 320,
+      "builtFrom": 2009,
+      "builtTo": 2012,
+      "regions": [
+        "DE",
+        "FR",
+        "BE"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q3011142",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_407",
+        "en": "https://en.wikipedia.org/wiki/DBAG_Class_407"
+      },
+      "liveries": [
+        {
+          "id": "de-br-407-db-fernverkehr",
+          "name": {
+            "de": "DB Fernverkehr",
+            "en": "DB Long Distance"
+          },
+          "operator": "DB Fernverkehr",
+          "rarity": "UNCOMMON",
+          "isSpecial": false
+        }
+      ]
+    },
+    {
+      "id": "de-br-408",
+      "code": "BR 408",
+      "name": "ICE 3neo (Velaro MS)",
+      "categories": [
+        "LONG_DISTANCE"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 320,
+      "builtFrom": 2021,
+      "builtTo": null,
+      "regions": [
+        "DE",
+        "NL",
+        "BE"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q112306195",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_408",
+        "en": "https://en.wikipedia.org/wiki/DBAG_Class_408"
+      },
+      "liveries": [
+        {
+          "id": "de-br-408-db-fernverkehr",
+          "name": {
+            "de": "DB Fernverkehr",
+            "en": "DB Long Distance"
+          },
+          "operator": "DB Fernverkehr",
+          "rarity": "COMMON",
+          "isSpecial": false
+        }
+      ]
+    },
+    {
+      "id": "de-br-415",
+      "code": "BR 415",
+      "name": "ICE T (5-teilig)",
+      "categories": [
+        "LONG_DISTANCE"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 230,
+      "builtFrom": 1998,
+      "builtTo": 2000,
+      "regions": [
+        "DE",
+        "CH",
+        "AT"
+      ],
+      "serviceStatus": "RETIRED",
+      "wikidataId": "Q137972762",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_415",
+        "en": "https://en.wikipedia.org/wiki/ICE_T"
+      },
+      "liveries": [
+        {
+          "id": "de-br-415-db-fernverkehr",
+          "name": {
+            "de": "DB Fernverkehr",
+            "en": "DB Long Distance"
+          },
+          "operator": "DB Fernverkehr",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "serviceStatus": "RETIRED"
+        }
+      ]
+    },
+    {
+      "id": "de-br-605",
+      "code": "BR 605",
+      "name": "ICE TD",
+      "categories": [
+        "LONG_DISTANCE"
+      ],
+      "drives": [
+        "DIESEL"
+      ],
+      "maxSpeedKmh": 200,
+      "builtFrom": 1998,
+      "builtTo": 2000,
+      "regions": [
+        "DE",
+        "DK"
+      ],
+      "serviceStatus": "RETIRED",
+      "wikidataId": "Q659660",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_605",
+        "en": "https://en.wikipedia.org/wiki/DBAG_Class_605"
+      },
+      "liveries": [
+        {
+          "id": "de-br-605-db-fernverkehr",
+          "name": {
+            "de": "DB Fernverkehr",
+            "en": "DB Long Distance"
+          },
+          "operator": "DB Fernverkehr",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "serviceStatus": "RETIRED"
+        },
+        {
+          "id": "de-br-605-advanced-trainlab",
+          "name": {
+            "de": "advanced TrainLab",
+            "en": "advanced TrainLab"
+          },
+          "operator": "DB Systemtechnik",
+          "rarity": "LEGENDARY",
+          "isSpecial": true,
+          "regions": [
+            "DE"
+          ],
+          "serviceStatus": "ACTIVE"
+        }
+      ]
+    },
+    {
+      "id": "de-br-105",
+      "code": "BR 105 / Talgo 230",
+      "name": "ICE L",
+      "categories": [
+        "LONG_DISTANCE"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 230,
+      "builtFrom": 2023,
+      "builtTo": null,
+      "regions": [
+        "DE"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q62056771",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/ICE_L",
+        "en": "https://en.wikipedia.org/wiki/ICE_L"
+      },
+      "liveries": [
+        {
+          "id": "de-br-105-db-fernverkehr",
+          "name": {
+            "de": "DB Fernverkehr (ICE L)",
+            "en": "DB Long Distance (ICE L)"
+          },
+          "operator": "DB Fernverkehr",
+          "rarity": "UNCOMMON",
+          "isSpecial": false
+        }
+      ]
+    },
+    {
+      "id": "tgv-2n2",
+      "code": "TGV 2N2",
+      "name": "TGV Euroduplex",
+      "categories": [
+        "LONG_DISTANCE"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 320,
+      "builtFrom": 2010,
+      "builtTo": 2023,
+      "regions": [
+        "DE",
+        "FR",
+        "CH",
+        "ES",
+        "LU"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q727577",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Alstom_Euroduplex",
+        "en": "https://en.wikipedia.org/wiki/Euroduplex"
+      },
+      "liveries": [
+        {
+          "id": "tgv-2n2-sncf-inoui",
+          "name": {
+            "de": "SNCF TGV inOui",
+            "en": "SNCF TGV inOui"
+          },
+          "operator": "SNCF Voyageurs",
+          "rarity": "UNCOMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "tgv-2n2-carmillon",
+          "name": {
+            "de": "SNCF Carmillon",
+            "en": "SNCF Carmillon"
+          },
+          "operator": "SNCF Voyageurs",
+          "rarity": "UNCOMMON",
+          "isSpecial": false
+        }
+      ]
+    },
+    {
+      "id": "eurostar-pbka",
+      "code": "PBKA",
+      "name": "Eurostar PBKA (ex-Thalys)",
+      "categories": [
+        "LONG_DISTANCE"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 300,
+      "builtFrom": 1995,
+      "builtTo": 1998,
+      "regions": [
+        "DE",
+        "FR",
+        "BE",
+        "NL"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q1058839",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Thalys_PBKA",
+        "en": "https://en.wikipedia.org/wiki/Eurostar_PBKA"
+      },
+      "liveries": [
+        {
+          "id": "eurostar-pbka-eurostar",
+          "name": {
+            "de": "Eurostar",
+            "en": "Eurostar"
+          },
+          "operator": "Eurostar Group",
+          "rarity": "UNCOMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "eurostar-pbka-thalys",
+          "name": {
+            "de": "Thalys (Rubinrot)",
+            "en": "Thalys (Ruby Red)"
+          },
+          "operator": "Thalys",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "serviceStatus": "HISTORICAL"
+        }
+      ]
+    },
+    {
+      "id": "oebb-railjet",
+      "code": "RJ",
+      "name": "ÖBB Railjet",
+      "categories": [
+        "LONG_DISTANCE"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 230,
+      "builtFrom": 2008,
+      "builtTo": null,
+      "regions": [
+        "AT",
+        "DE",
+        "CH",
+        "HU",
+        "CZ",
+        "SK",
+        "IT"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q327051",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Railjet",
+        "en": "https://en.wikipedia.org/wiki/Railjet"
+      },
+      "liveries": [
+        {
+          "id": "oebb-railjet-standard",
+          "name": {
+            "de": "ÖBB Railjet Standard",
+            "en": "ÖBB Railjet Standard"
+          },
+          "operator": "ÖBB",
+          "rarity": "UNCOMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "oebb-railjet-cd",
+          "name": {
+            "de": "ČD railjet",
+            "en": "ČD railjet"
+          },
+          "operator": "České dráhy",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "regions": [
+            "CZ",
+            "AT",
+            "DE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sbb-rabe-501",
+      "code": "RABe 501",
+      "name": "SBB Giruno (Stadler SMILE)",
+      "categories": [
+        "LONG_DISTANCE"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 250,
+      "builtFrom": 2017,
+      "builtTo": null,
+      "regions": [
+        "CH",
+        "DE",
+        "IT",
+        "AT"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q16798908",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Stadler_SMILE",
+        "en": "https://en.wikipedia.org/wiki/SBB_RABe_501"
+      },
+      "liveries": [
+        {
+          "id": "sbb-rabe-501-sbb-standard",
+          "name": {
+            "de": "SBB CFF FFS Fernverkehr",
+            "en": "SBB CFF FFS Long Distance"
+          },
+          "operator": "SBB",
+          "rarity": "UNCOMMON",
+          "isSpecial": false
+        }
+      ]
+    },
+    {
+      "id": "sbb-rabe-503",
+      "code": "RABe 503 / ETR 610",
+      "name": "SBB Astoro (Pendolino)",
+      "categories": [
+        "LONG_DISTANCE"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 250,
+      "builtFrom": 2007,
+      "builtTo": 2017,
+      "regions": [
+        "CH",
+        "DE",
+        "IT"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q1023756",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Alstom_ETR_610",
+        "en": "https://en.wikipedia.org/wiki/SBB_RABe_503"
+      },
+      "liveries": [
+        {
+          "id": "sbb-rabe-503-sbb-ece",
+          "name": {
+            "de": "SBB Astoro (ECE)",
+            "en": "SBB Astoro (ECE)"
+          },
+          "operator": "SBB",
+          "rarity": "RARE",
+          "isSpecial": false
+        }
+      ]
+    },
+    {
+      "id": "cd-comfortjet",
+      "code": "ComfortJet",
+      "name": "ČD ComfortJet",
+      "categories": [
+        "LONG_DISTANCE"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 230,
+      "builtFrom": 2022,
+      "builtTo": 2026,
+      "regions": [
+        "CZ",
+        "DE",
+        "AT",
+        "SK",
+        "HU"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/ComfortJet",
+        "en": "https://en.wikipedia.org/wiki/ComfortJet"
+      },
+      "liveries": [
+        {
+          "id": "cd-comfortjet-najbrt",
+          "name": {
+            "de": "ČD ComfortJet (Najbrt)",
+            "en": "ČD ComfortJet (Najbrt)"
+          },
+          "operator": "České dráhy",
+          "rarity": "RARE",
+          "isSpecial": false
+        }
+      ]
+    },
+    {
+      "id": "de-br-147",
+      "code": "BR 147",
+      "name": "Bombardier TRAXX P160 AC3",
+      "categories": [
+        "LONG_DISTANCE",
+        "REGIONAL"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 160,
+      "builtFrom": 2014,
+      "builtTo": null,
+      "regions": [
+        "DE",
+        "CH"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q31838630",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Bombardier_Traxx#TRAXX_AC3_(P160_AC3)",
+        "en": "https://en.wikipedia.org/wiki/Alstom_Traxx"
+      },
+      "liveries": [
+        {
+          "id": "de-br-147-ic2",
+          "name": {
+            "de": "DB Fernverkehr (IC 2)",
+            "en": "DB Long Distance (IC 2)"
+          },
+          "operator": "DB Fernverkehr",
+          "categories": [
+            "LONG_DISTANCE"
+          ],
+          "rarity": "COMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-147-db-verkehrsrot",
+          "name": {
+            "de": "DB Regio Verkehrsrot",
+            "en": "DB Regio Traffic Red"
+          },
+          "operator": "DB Regio",
+          "categories": [
+            "REGIONAL"
+          ],
+          "rarity": "COMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-147-bwegt",
+          "name": {
+            "de": "bwegt",
+            "en": "bwegt"
+          },
+          "operator": "DB Regio Baden-Württemberg",
+          "categories": [
+            "REGIONAL"
+          ],
+          "regions": [
+            "DE-BW"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false
+        }
+      ]
+    },
+    {
+      "id": "de-br-4110",
+      "code": "BR 4010 / 4110",
+      "name": "DB Intercity 2 (Stadler KISS)",
+      "categories": [
+        "LONG_DISTANCE"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 200,
+      "builtFrom": 2011,
+      "builtTo": 2017,
+      "regions": [
+        "DE",
+        "AT",
+        "CH"
+      ],
+      "serviceStatus": "RETIRED",
+      "wikidataId": "Q672992",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Stadler_KISS",
+        "en": "https://en.wikipedia.org/wiki/Stadler_KISS"
+      },
+      "liveries": [
+        {
+          "id": "de-br-4110-ic2",
+          "name": {
+            "de": "DB Fernverkehr (IC 2 KISS)",
+            "en": "DB Long Distance (IC 2 KISS)"
+          },
+          "operator": "DB Fernverkehr",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "serviceStatus": "RETIRED"
+        },
+        {
+          "id": "de-br-4110-oebb-ic",
+          "name": {
+            "de": "ÖBB Intercity (ex-DB KISS)",
+            "en": "ÖBB Intercity (ex-DB KISS)"
+          },
+          "operator": "ÖBB",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "AT"
+          ],
+          "serviceStatus": "ACTIVE"
+        }
+      ]
+    },
+    {
+      "id": "de-br-103",
+      "code": "BR 103",
+      "name": "DB-Baureihe 103 (E 03)",
+      "categories": [
+        "LONG_DISTANCE"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 200,
+      "builtFrom": 1965,
+      "builtTo": 1974,
+      "regions": [
+        "DE"
+      ],
+      "serviceStatus": "HISTORICAL",
+      "wikidataId": "Q388564",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_103",
+        "en": "https://en.wikipedia.org/wiki/DB_Class_103"
+      },
+      "liveries": [
+        {
+          "id": "de-br-103-tee",
+          "name": {
+            "de": "TEE (Trans-Europ-Express)",
+            "en": "TEE (Trans-Europ-Express)"
+          },
+          "operator": "DB Museum",
+          "rarity": "LEGENDARY",
+          "isSpecial": false,
+          "serviceStatus": "HISTORICAL"
+        },
+        {
+          "id": "de-br-103-orientrot",
+          "name": {
+            "de": "Orientrot",
+            "en": "Orient Red"
+          },
+          "operator": "Deutsche Bundesbahn",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "serviceStatus": "RETIRED"
+        },
+        {
+          "id": "de-br-103-verkehrsrot",
+          "name": {
+            "de": "Verkehrsrot",
+            "en": "Traffic Red"
+          },
+          "operator": "DB Fernverkehr",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "serviceStatus": "RETIRED"
+        },
+        {
+          "id": "de-br-103-lufthansa-airport-express",
+          "name": {
+            "de": "Lufthansa Airport Express (103 101)",
+            "en": "Lufthansa Airport Express (103 101)"
+          },
+          "operator": "Deutsche Bundesbahn / Lufthansa",
+          "rarity": "LEGENDARY",
+          "isSpecial": true,
+          "serviceStatus": "RETIRED"
+        },
+        {
+          "id": "de-br-103-touristikzug",
+          "name": {
+            "de": "Touristikzug (103 220)",
+            "en": "Touristikzug (103 220)"
+          },
+          "operator": "DB Museum",
+          "rarity": "LEGENDARY",
+          "isSpecial": true,
+          "serviceStatus": "HISTORICAL"
+        }
+      ]
+    },
+    {
+      "id": "de-br-120",
+      "code": "BR 120",
+      "name": "DB-Baureihe 120",
+      "categories": [
+        "LONG_DISTANCE"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 200,
+      "builtFrom": 1979,
+      "builtTo": 1989,
+      "regions": [
+        "DE"
+      ],
+      "serviceStatus": "RETIRED",
+      "wikidataId": "Q570390",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_120",
+        "en": "https://en.wikipedia.org/wiki/DB_Class_120"
+      },
+      "liveries": [
+        {
+          "id": "de-br-120-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
+          "operator": "DB Fernverkehr",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "serviceStatus": "RETIRED"
+        },
+        {
+          "id": "de-br-120-orientrot",
+          "name": {
+            "de": "Orientrot",
+            "en": "Orient Red"
+          },
+          "operator": "Deutsche Bundesbahn",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "serviceStatus": "RETIRED"
+        },
+        {
+          "id": "de-br-120-tee",
+          "name": {
+            "de": "TEE (Vorserie / 120 001)",
+            "en": "TEE (Prototype / 120 001)"
+          },
+          "operator": "DB Museum",
+          "rarity": "LEGENDARY",
+          "isSpecial": false,
+          "serviceStatus": "HISTORICAL"
+        }
+      ]
+    },
+    {
+      "id": "de-br-181",
+      "code": "BR 181",
+      "name": "DB-Baureihe 181 (E 310)",
+      "categories": [
+        "LONG_DISTANCE"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 160,
+      "builtFrom": 1966,
+      "builtTo": 1975,
+      "regions": [
+        "DE",
+        "FR",
+        "LU"
+      ],
+      "serviceStatus": "HISTORICAL",
+      "wikidataId": "Q479989",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_181",
+        "en": "https://en.wikipedia.org/wiki/DB_Class_181"
+      },
+      "liveries": [
+        {
+          "id": "de-br-181-ozeanblau-beige",
+          "name": {
+            "de": "Ozeanblau-Beige",
+            "en": "Ocean Blue / Beige"
+          },
+          "operator": "Deutsche Bundesbahn",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "serviceStatus": "HISTORICAL"
+        },
+        {
+          "id": "de-br-181-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
+          "operator": "DB Fernverkehr",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "serviceStatus": "RETIRED"
+        },
+        {
+          "id": "de-br-181-orientrot",
+          "name": {
+            "de": "Orientrot",
+            "en": "Orient Red"
+          },
+          "operator": "Deutsche Bundesbahn",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "serviceStatus": "RETIRED"
+        }
+      ]
+    },
+    {
+      "id": "de-br-182",
+      "code": "BR 182",
+      "name": "Siemens ES64U2 (Taurus)",
+      "categories": [
+        "LONG_DISTANCE",
+        "REGIONAL"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 230,
+      "builtFrom": 1999,
+      "builtTo": 2006,
+      "regions": [
+        "DE",
+        "AT"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q21045658",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Siemens_ES64U2",
+        "en": "https://en.wikipedia.org/wiki/DBAG_Class_182"
+      },
+      "liveries": [
+        {
+          "id": "de-br-182-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
+          "operator": "DB Regio",
+          "categories": [
+            "REGIONAL"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-182-flixtrain",
+          "name": {
+            "de": "FlixTrain",
+            "en": "FlixTrain"
+          },
+          "operator": "FlixTrain",
+          "categories": [
+            "LONG_DISTANCE"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-182-mrce-dispolok",
+          "name": {
+            "de": "MRCE / Dispolok",
+            "en": "MRCE / Dispolok"
+          },
+          "operator": "MRCE",
+          "rarity": "RARE",
+          "isSpecial": false
+        }
+      ]
+    },
+    {
+      "id": "siemens-vectron",
+      "code": "BR 193 / Vectron",
+      "name": "Siemens Vectron",
+      "categories": [
+        "LONG_DISTANCE",
+        "REGIONAL"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 230,
+      "builtFrom": 2010,
+      "builtTo": null,
+      "regions": [
+        "DE",
+        "AT",
+        "CH",
+        "CZ",
+        "NL",
+        "PL",
+        "SE",
+        "DK"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q1039633",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Siemens_Vectron",
+        "en": "https://en.wikipedia.org/wiki/Siemens_Vectron"
+      },
+      "liveries": [
+        {
+          "id": "siemens-vectron-flixtrain",
+          "name": {
+            "de": "FlixTrain",
+            "en": "FlixTrain"
+          },
+          "operator": "FlixTrain",
+          "categories": [
+            "LONG_DISTANCE"
+          ],
+          "regions": [
+            "DE"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "siemens-vectron-oebb-nightjet",
+          "name": {
+            "de": "ÖBB Nightjet",
+            "en": "ÖBB Nightjet"
+          },
+          "operator": "ÖBB",
+          "categories": [
+            "LONG_DISTANCE"
+          ],
+          "regions": [
+            "AT",
+            "DE",
+            "CH",
+            "NL"
+          ],
+          "rarity": "RARE",
+          "isSpecial": false
+        },
+        {
+          "id": "siemens-vectron-db-fernverkehr",
+          "name": {
+            "de": "DB Fernverkehr (ICE L Ersatzbespannung / EC)",
+            "en": "DB Long Distance (ICE L Interim / EC)"
+          },
+          "operator": "DB Fernverkehr",
+          "categories": [
+            "LONG_DISTANCE"
+          ],
+          "regions": [
+            "DE"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "siemens-vectron-cd-najbrt",
+          "name": {
+            "de": "ČD Najbrt (Berliner / ComfortJet)",
+            "en": "ČD Najbrt (Berliner / ComfortJet)"
+          },
+          "operator": "České dráhy",
+          "categories": [
+            "LONG_DISTANCE"
+          ],
+          "regions": [
+            "CZ",
+            "DE"
+          ],
+          "rarity": "RARE",
+          "isSpecial": false
+        },
+        {
+          "id": "siemens-vectron-snalltaget",
+          "name": {
+            "de": "Snälltåget",
+            "en": "Snälltåget"
+          },
+          "operator": "Snälltåget",
+          "categories": [
+            "LONG_DISTANCE"
+          ],
+          "regions": [
+            "SE",
+            "DK",
+            "DE"
+          ],
+          "rarity": "RARE",
+          "isSpecial": false
+        },
+        {
+          "id": "siemens-vectron-ell",
+          "name": {
+            "de": "ELL (European Locomotive Leasing)",
+            "en": "ELL (European Locomotive Leasing)"
+          },
+          "operator": "ELL",
+          "rarity": "COMMON",
+          "isSpecial": false
+        }
+      ]
+    },
+    {
+      "id": "de-br-425",
+      "code": "BR 425",
+      "name": "ET 425",
+      "categories": [
+        "REGIONAL",
+        "S_BAHN"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 160,
+      "builtFrom": 1999,
+      "builtTo": 2008,
+      "regions": [
+        "DE"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q540147",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_425_(1999)",
+        "en": "https://en.wikipedia.org/wiki/DBAG_Class_425"
+      },
+      "liveries": [
+        {
+          "id": "de-br-425-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
+          "operator": "DB Regio",
+          "rarity": "COMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-425-s-bahn-rheinneckar",
+          "name": {
+            "de": "S-Bahn RheinNeckar",
+            "en": "S-Bahn RheinNeckar"
+          },
+          "operator": "DB Regio Mitte",
+          "categories": [
+            "S_BAHN"
+          ],
+          "rarity": "COMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BW",
+            "DE-RP",
+            "DE-HE"
+          ]
+        },
+        {
+          "id": "de-br-425-s-bahn-hannover-transdev",
+          "name": {
+            "de": "S-Bahn Hannover (Transdev)",
+            "en": "S-Bahn Hannover (Transdev)"
+          },
+          "operator": "Transdev Hannover",
+          "categories": [
+            "S_BAHN"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-NI"
+          ]
+        },
+        {
+          "id": "de-br-425-bwegt",
+          "name": {
+            "de": "bwegt",
+            "en": "bwegt"
+          },
+          "operator": "DB Regio BW",
+          "categories": [
+            "REGIONAL"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BW"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-br-426",
+      "code": "BR 426",
+      "name": "ET 426",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 160,
+      "builtFrom": 1999,
+      "builtTo": 2002,
+      "regions": [
+        "DE"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q16724386",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_426",
+        "en": "https://en.wikipedia.org/wiki/DBAG_Class_426"
+      },
+      "liveries": [
+        {
+          "id": "de-br-426-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
+          "operator": "DB Regio",
+          "rarity": "UNCOMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-426-db-regio-bayern",
+          "name": {
+            "de": "DB Regio Bayern (Bahnland Bayern)",
+            "en": "DB Regio Bavaria"
+          },
+          "operator": "DB Regio Bayern",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "regions": [
+            "DE-BY"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stadler-flirt-1",
+      "code": "FLIRT 1",
+      "name": "Stadler FLIRT (1. Generation)",
+      "categories": [
+        "REGIONAL",
+        "S_BAHN"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 160,
+      "builtFrom": 2004,
+      "builtTo": 2013,
+      "regions": [
+        "DE"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q668935",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Stadler_FLIRT",
+        "en": "https://en.wikipedia.org/wiki/Stadler_FLIRT"
+      },
+      "liveries": [
+        {
+          "id": "stadler-flirt-1-cantus",
+          "name": {
+            "de": "cantus",
+            "en": "cantus"
+          },
+          "operator": "cantus Verkehrsgesellschaft",
+          "categories": [
+            "REGIONAL"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-HE",
+            "DE-NI",
+            "DE-TH"
+          ]
+        },
+        {
+          "id": "stadler-flirt-1-eurobahn",
+          "name": {
+            "de": "eurobahn",
+            "en": "eurobahn"
+          },
+          "operator": "eurobahn (Keolis)",
+          "categories": [
+            "REGIONAL"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-NW",
+            "DE-NI"
+          ]
+        },
+        {
+          "id": "stadler-flirt-1-hlb",
+          "name": {
+            "de": "Hessische Landesbahn (HLB)",
+            "en": "Hessische Landesbahn (HLB)"
+          },
+          "operator": "HLB Hessenbahn",
+          "categories": [
+            "REGIONAL"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-HE"
+          ]
+        },
+        {
+          "id": "stadler-flirt-1-westfalenbahn",
+          "name": {
+            "de": "WestfalenBahn",
+            "en": "WestfalenBahn"
+          },
+          "operator": "WestfalenBahn",
+          "categories": [
+            "REGIONAL"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-NW",
+            "DE-NI"
+          ]
+        },
+        {
+          "id": "stadler-flirt-1-brb",
+          "name": {
+            "de": "Bayerische Regiobahn (BRB)",
+            "en": "Bayerische Regiobahn (BRB)"
+          },
+          "operator": "BRB (Transdev)",
+          "categories": [
+            "REGIONAL"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BY"
+          ]
+        },
+        {
+          "id": "stadler-flirt-1-abellio",
+          "name": {
+            "de": "Abellio / VRR",
+            "en": "Abellio / VRR"
+          },
+          "operator": "VRR / DB Regio NRW",
+          "categories": [
+            "REGIONAL",
+            "S_BAHN"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-NW"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-br-429",
+      "code": "BR 429",
+      "name": "DB-Baureihe 429 (FLIRT 5-teilig)",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 160,
+      "builtFrom": 2007,
+      "builtTo": 2014,
+      "regions": [
+        "DE"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q13436876",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_429",
+        "en": "https://en.wikipedia.org/wiki/Stadler_FLIRT"
+      },
+      "liveries": [
+        {
+          "id": "de-br-429-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot (DB Regio Nordost)",
+            "en": "DB Traffic Red (DB Regio Northeast)"
+          },
+          "operator": "DB Regio Nordost",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-MV",
+            "DE-BB",
+            "DE-BE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-br-440",
+      "code": "BR 440 / 1440",
+      "name": "Alstom Coradia Continental",
+      "categories": [
+        "REGIONAL",
+        "S_BAHN"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 160,
+      "builtFrom": 2008,
+      "builtTo": 2025,
+      "regions": [
+        "DE"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q735224",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Alstom_Coradia_Continental",
+        "en": "https://en.wikipedia.org/wiki/Alstom_Coradia_Continental"
+      },
+      "liveries": [
+        {
+          "id": "de-br-440-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
+          "operator": "DB Regio",
+          "categories": [
+            "REGIONAL"
+          ],
+          "rarity": "COMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-440-agilis",
+          "name": {
+            "de": "agilis",
+            "en": "agilis"
+          },
+          "operator": "agilis Eisenbahngesellschaft",
+          "categories": [
+            "REGIONAL"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BY"
+          ]
+        },
+        {
+          "id": "de-br-440-nwb-rsb",
+          "name": {
+            "de": "Regio-S-Bahn Bremen/Niedersachsen",
+            "en": "Regio-S-Bahn Bremen/Lower Saxony"
+          },
+          "operator": "NordWestBahn",
+          "categories": [
+            "S_BAHN",
+            "REGIONAL"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-HB",
+            "DE-NI"
+          ]
+        },
+        {
+          "id": "de-br-440-s-bahn-rheinruhr",
+          "name": {
+            "de": "S-Bahn Rhein-Ruhr (VRR)",
+            "en": "S-Bahn Rhein-Ruhr (VRR)"
+          },
+          "operator": "DB Regio NRW",
+          "categories": [
+            "S_BAHN"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-NW"
+          ]
+        },
+        {
+          "id": "de-br-440-hlb",
+          "name": {
+            "de": "Hessische Landesbahn (HLB)",
+            "en": "Hessische Landesbahn (HLB)"
+          },
+          "operator": "HLB Hessenbahn",
+          "categories": [
+            "REGIONAL"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-HE"
+          ]
+        },
+        {
+          "id": "de-br-440-mrb",
+          "name": {
+            "de": "Mitteldeutsche Regiobahn (MRB)",
+            "en": "Mitteldeutsche Regiobahn (MRB)"
+          },
+          "operator": "Transdev Regio Ost",
+          "categories": [
+            "REGIONAL"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-SN"
+          ]
+        },
+        {
+          "id": "de-br-440-enno",
+          "name": {
+            "de": "enno",
+            "en": "enno"
+          },
+          "operator": "metronom / enno",
+          "categories": [
+            "REGIONAL"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-NI"
+          ]
+        },
+        {
+          "id": "de-br-440-bwegt",
+          "name": {
+            "de": "bwegt (S-Bahn/RE Breisgau)",
+            "en": "bwegt (Breisgau)"
+          },
+          "operator": "DB Regio BW",
+          "categories": [
+            "REGIONAL",
+            "S_BAHN"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BW"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-br-445",
+      "code": "BR 445 / 446",
+      "name": "Bombardier Twindexx Vario",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 160,
+      "builtFrom": 2013,
+      "builtTo": 2019,
+      "regions": [
+        "DE"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q112727450",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Bombardier_Twindexx",
+        "en": "https://en.wikipedia.org/wiki/Bombardier_Twindexx"
+      },
+      "liveries": [
+        {
+          "id": "de-br-445-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
+          "operator": "DB Regio",
+          "rarity": "COMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-445-nah-sh",
+          "name": {
+            "de": "NAH.SH",
+            "en": "NAH.SH"
+          },
+          "operator": "DB Regio Schleswig-Holstein",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-SH",
+            "DE-HH"
+          ]
+        },
+        {
+          "id": "de-br-445-rmv-main-neckar",
+          "name": {
+            "de": "RMV (Main-Neckar-Ried-Express)",
+            "en": "RMV (Main-Neckar-Ried-Express)"
+          },
+          "operator": "DB Regio Mitte",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-HE",
+            "DE-BW"
+          ]
+        },
+        {
+          "id": "de-br-445-main-spessart",
+          "name": {
+            "de": "Main-Spessart-Express (DB Regio Bayern)",
+            "en": "Main-Spessart-Express"
+          },
+          "operator": "DB Regio Bayern",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BY",
+            "DE-HE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stadler-kiss",
+      "code": "KISS",
+      "name": "Stadler KISS (Regional)",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 160,
+      "builtFrom": 2008,
+      "builtTo": null,
+      "regions": [
+        "DE"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q672992",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Stadler_KISS",
+        "en": "https://en.wikipedia.org/wiki/Stadler_KISS"
+      },
+      "liveries": [
+        {
+          "id": "stadler-kiss-odeg",
+          "name": {
+            "de": "ODEG (VBB)",
+            "en": "ODEG (VBB)"
+          },
+          "operator": "ODEG",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BE",
+            "DE-BB",
+            "DE-MV",
+            "DE-ST"
+          ]
+        },
+        {
+          "id": "stadler-kiss-westfalenbahn",
+          "name": {
+            "de": "WestfalenBahn",
+            "en": "WestfalenBahn"
+          },
+          "operator": "WestfalenBahn",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-NW",
+            "DE-NI"
+          ]
+        },
+        {
+          "id": "stadler-kiss-cfl",
+          "name": {
+            "de": "CFL (RE 11)",
+            "en": "CFL (RE 11)"
+          },
+          "operator": "CFL",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "regions": [
+            "DE-RP",
+            "DE-SL",
+            "LU"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-br-460",
+      "code": "BR 460",
+      "name": "Siemens Desiro ML",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 160,
+      "builtFrom": 2007,
+      "builtTo": 2008,
+      "regions": [
+        "DE-RP",
+        "DE-NW",
+        "DE-SL"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q443874",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Siemens_Desiro_ML",
+        "en": "https://en.wikipedia.org/wiki/Siemens_Desiro_ML"
+      },
+      "liveries": [
+        {
+          "id": "de-br-460-mittelrheinbahn",
+          "name": {
+            "de": "MittelrheinBahn (Trans Regio)",
+            "en": "MittelrheinBahn (Trans Regio)"
+          },
+          "operator": "Trans Regio",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-RP",
+            "DE-NW"
+          ]
+        },
+        {
+          "id": "de-br-460-odeg-desiro-ml",
+          "name": {
+            "de": "ODEG (Ostseeküste)",
+            "en": "ODEG (Baltic Coast)"
+          },
+          "operator": "ODEG",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-MV",
+            "DE-BB"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-br-462",
+      "code": "BR 462",
+      "name": "Siemens Desiro HC",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 160,
+      "builtFrom": 2016,
+      "builtTo": null,
+      "regions": [
+        "DE"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q13144186",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Siemens_Desiro_HC",
+        "en": "https://en.wikipedia.org/wiki/Siemens_Desiro_HC"
+      },
+      "liveries": [
+        {
+          "id": "de-br-462-rrx",
+          "name": {
+            "de": "RRX (Rhein-Ruhr-Express)",
+            "en": "RRX (Rhein-Ruhr-Express)"
+          },
+          "operator": "National Express",
+          "rarity": "COMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-NW"
+          ]
+        },
+        {
+          "id": "de-br-462-bwegt",
+          "name": {
+            "de": "bwegt (Rheintal)",
+            "en": "bwegt (Rhine Valley)"
+          },
+          "operator": "DB Regio BW",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BW"
+          ]
+        },
+        {
+          "id": "de-br-462-ftx",
+          "name": {
+            "de": "Franken-Thüringen-Express",
+            "en": "Franken-Thüringen-Express"
+          },
+          "operator": "DB Regio Bayern",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BY",
+            "DE-TH"
+          ]
+        },
+        {
+          "id": "de-br-462-fex-vbb",
+          "name": {
+            "de": "ODEG / VBB (Elbe-Spree)",
+            "en": "ODEG / VBB (Elbe-Spree)"
+          },
+          "operator": "ODEG",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BE",
+            "DE-BB",
+            "DE-SN",
+            "DE-MV"
+          ]
+        },
+        {
+          "id": "de-br-462-arverio-bayern",
+          "name": {
+            "de": "Arverio Bayern (Augsburg)",
+            "en": "Arverio Bavaria (Augsburg)"
+          },
+          "operator": "Arverio Bayern",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BY"
+          ]
+        },
+        {
+          "id": "de-br-462-donau-isar",
+          "name": {
+            "de": "Donau-Isar-Express",
+            "en": "Donau-Isar-Express"
+          },
+          "operator": "DB Regio Bayern",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BY"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-br-463",
+      "code": "BR 463",
+      "name": "Siemens Mireo",
+      "categories": [
+        "REGIONAL",
+        "S_BAHN"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 160,
+      "builtFrom": 2018,
+      "builtTo": null,
+      "regions": [
+        "DE"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q26836339",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Siemens_Mireo",
+        "en": "https://en.wikipedia.org/wiki/Siemens_Mireo"
+      },
+      "liveries": [
+        {
+          "id": "de-br-463-bwegt",
+          "name": {
+            "de": "bwegt (Rheintal / Karlsruher Netz)",
+            "en": "bwegt (Rhine Valley / Karlsruhe)"
+          },
+          "operator": "DB Regio BW",
+          "categories": [
+            "REGIONAL"
+          ],
+          "rarity": "COMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BW"
+          ]
+        },
+        {
+          "id": "de-br-463-s-bahn-rheinneckar",
+          "name": {
+            "de": "S-Bahn RheinNeckar",
+            "en": "S-Bahn RheinNeckar"
+          },
+          "operator": "DB Regio Mitte",
+          "categories": [
+            "S_BAHN"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BW",
+            "DE-RP",
+            "DE-HE"
+          ]
+        },
+        {
+          "id": "de-br-463-vbb-lausitz",
+          "name": {
+            "de": "VBB (Lausitznetz)",
+            "en": "VBB (Lusatia Network)"
+          },
+          "operator": "DB Regio Nordost",
+          "categories": [
+            "REGIONAL"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BB",
+            "DE-BE",
+            "DE-SN"
+          ]
+        },
+        {
+          "id": "de-br-463-arverio-bayern",
+          "name": {
+            "de": "Arverio Bayern (Augsburg)",
+            "en": "Arverio Bavaria (Augsburg)"
+          },
+          "operator": "Arverio Bayern",
+          "categories": [
+            "REGIONAL"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BY"
+          ]
+        },
+        {
+          "id": "de-br-463-agilis",
+          "name": {
+            "de": "agilis (Regensburg/Donautalbahn)",
+            "en": "agilis (Regensburg/Danube Valley)"
+          },
+          "operator": "agilis Eisenbahngesellschaft",
+          "categories": [
+            "REGIONAL"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BY"
+          ]
+        },
+        {
+          "id": "de-br-463-db-regio-mitteldeutschland",
+          "name": {
+            "de": "DB Regio (Mitteldeutschland)",
+            "en": "DB Regio (Central Germany)"
+          },
+          "operator": "DB Regio Südost",
+          "categories": [
+            "REGIONAL"
+          ],
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-SN",
+            "DE-ST",
+            "DE-TH"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bombardier-talent-3",
+      "code": "BR 8442",
+      "name": "Bombardier Talent 3",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 160,
+      "builtFrom": 2016,
+      "builtTo": 2021,
+      "regions": [
+        "DE"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q41337750",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Bombardier_Talent_3",
+        "en": "https://en.wikipedia.org/wiki/Bombardier_Talent_3"
+      },
+      "liveries": [
+        {
+          "id": "bombardier-talent-3-bwegt",
+          "name": {
+            "de": "bwegt (SWEG)",
+            "en": "bwegt (SWEG)"
+          },
+          "operator": "SWEG Bahn Stuttgart",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BW"
+          ]
+        },
+        {
+          "id": "bombardier-talent-3-vlexx",
+          "name": {
+            "de": "vlexx",
+            "en": "vlexx"
+          },
+          "operator": "vlexx",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-SL",
+            "DE-RP"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alstom-coradia-max",
+      "code": "Coradia Max",
+      "name": "Alstom Coradia Max",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 160,
+      "builtFrom": 2021,
+      "builtTo": null,
+      "regions": [
+        "DE"
+      ],
+      "serviceStatus": "UPCOMING",
+      "wikidataId": "Q124344069",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Alstom_Coradia_Max",
+        "en": "https://en.wikipedia.org/wiki/Alstom_Coradia_Max"
+      },
+      "liveries": [
+        {
+          "id": "alstom-coradia-max-lnvg",
+          "name": {
+            "de": "Niedersachsen (Expresskreuz)",
+            "en": "Lower Saxony (Expresskreuz)"
+          },
+          "operator": "DB Regio Nord",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "regions": [
+            "DE-NI",
+            "DE-HB"
+          ]
+        },
+        {
+          "id": "alstom-coradia-max-bwegt",
+          "name": {
+            "de": "bwegt",
+            "en": "bwegt"
+          },
+          "operator": "Landesanstalt Schienenfahrzeuge BW",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "regions": [
+            "DE-BW"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-br-110",
+      "code": "BR 110",
+      "name": "DB-Baureihe E 10 / 110",
+      "categories": [
+        "REGIONAL",
+        "LONG_DISTANCE"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 140,
+      "builtFrom": 1952,
+      "builtTo": 1969,
+      "regions": [
+        "DE"
+      ],
+      "serviceStatus": "HISTORICAL",
+      "wikidataId": "Q655676",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_E_10",
+        "en": "https://en.wikipedia.org/wiki/DB_Class_E_10"
+      },
+      "liveries": [
+        {
+          "id": "de-br-110-tri",
+          "name": {
+            "de": "TRI Train Rental",
+            "en": "TRI Train Rental"
+          },
+          "operator": "TRI Train Rental",
+          "categories": [
+            "REGIONAL"
+          ],
+          "rarity": "RARE",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-110-centralbahn",
+          "name": {
+            "de": "Centralbahn (Historisch)",
+            "en": "Centralbahn (Historic)"
+          },
+          "operator": "Centralbahn",
+          "categories": [
+            "LONG_DISTANCE",
+            "REGIONAL"
+          ],
+          "rarity": "LEGENDARY",
+          "isSpecial": true,
+          "serviceStatus": "HISTORICAL"
+        },
+        {
+          "id": "de-br-110-cobaltblau",
+          "name": {
+            "de": "Kobaltblau (DB Museum)",
+            "en": "Cobalt Blue (DB Museum)"
+          },
+          "operator": "DB Museum",
+          "rarity": "LEGENDARY",
+          "isSpecial": true,
+          "serviceStatus": "HISTORICAL"
+        }
+      ]
+    },
+    {
+      "id": "de-br-111",
+      "code": "BR 111",
+      "name": "DB-Baureihe 111",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 160,
+      "builtFrom": 1974,
+      "builtTo": 1984,
+      "regions": [
+        "DE"
+      ],
+      "serviceStatus": "RETIRING",
+      "wikidataId": "Q558185",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_111",
+        "en": "https://en.wikipedia.org/wiki/DB_Class_111"
+      },
+      "liveries": [
+        {
+          "id": "de-br-111-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
+          "operator": "DB Regio",
+          "rarity": "UNCOMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-111-tri",
+          "name": {
+            "de": "TRI / RailAdventure (Ersatzverkehr)",
+            "en": "TRI / Private Operators"
+          },
+          "operator": "TRI Train Rental",
+          "rarity": "RARE",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-111-ozeanblau-beige",
+          "name": {
+            "de": "Ozeanblau-Beige (Retro)",
+            "en": "Ocean Blue-Beige (Retro)"
+          },
+          "operator": "DB Museum / SmartRail",
+          "rarity": "LEGENDARY",
+          "isSpecial": true,
+          "serviceStatus": "HISTORICAL"
+        },
+        {
+          "id": "de-br-111-s-bahn-kieselgrau-orange",
+          "name": {
+            "de": "S-Bahn-Lackierung (Retro)",
+            "en": "S-Bahn Livery (Retro)"
+          },
+          "operator": "DB Museum / Train Charter Services",
+          "categories": [
+            "S_BAHN",
+            "REGIONAL"
+          ],
+          "rarity": "LEGENDARY",
+          "isSpecial": true,
+          "serviceStatus": "HISTORICAL"
+        }
+      ]
+    },
+    {
+      "id": "de-br-112",
+      "code": "BR 112",
+      "name": "DB-Baureihe 112 (DR 212)",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 160,
+      "builtFrom": 1990,
+      "builtTo": 1994,
+      "regions": [
+        "DE"
+      ],
+      "serviceStatus": "RETIRING",
+      "wikidataId": "Q16724365",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DR-Baureihe_212",
+        "en": "https://en.wikipedia.org/wiki/DR_Class_212"
+      },
+      "liveries": [
+        {
+          "id": "de-br-112-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
+          "operator": "DB Regio",
+          "rarity": "UNCOMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-112-wfl",
+          "name": {
+            "de": "Wedler Franz Logistik (WFL)",
+            "en": "Wedler Franz Logistik (WFL)"
+          },
+          "operator": "WFL",
+          "rarity": "RARE",
+          "isSpecial": false
+        }
+      ]
+    },
+    {
+      "id": "de-br-114",
+      "code": "BR 114",
+      "name": "DB-Baureihe 114 (ex BR 112.0)",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 160,
+      "builtFrom": 1990,
+      "builtTo": 1991,
+      "regions": [
+        "DE"
+      ],
+      "serviceStatus": "RETIRING",
+      "wikidataId": "Q16724365",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DR-Baureihe_212",
+        "en": "https://en.wikipedia.org/wiki/DR_Class_212"
+      },
+      "liveries": [
+        {
+          "id": "de-br-114-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
+          "operator": "DB Regio",
+          "rarity": "UNCOMMON",
+          "isSpecial": false
+        }
+      ]
+    },
+    {
+      "id": "de-br-115",
+      "code": "BR 115",
+      "name": "DB-Baureihe 115",
+      "categories": [
+        "LONG_DISTANCE",
+        "REGIONAL"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 140,
+      "builtFrom": 1956,
+      "builtTo": 1969,
+      "regions": [
+        "DE"
+      ],
+      "serviceStatus": "RETIRED",
+      "wikidataId": "Q655676",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_E_10",
+        "en": "https://en.wikipedia.org/wiki/DB_Class_E_10"
+      },
+      "liveries": [
+        {
+          "id": "de-br-115-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot (AutoZug)",
+            "en": "DB Traffic Red (AutoZug)"
+          },
+          "operator": "DB Fernverkehr / DB AutoZug",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "serviceStatus": "RETIRED"
+        }
+      ]
+    },
+    {
+      "id": "de-br-141",
+      "code": "BR 141",
+      "name": "DB-Baureihe E 41 / 141 (Knallfrosch)",
+      "categories": [
+        "REGIONAL",
+        "S_BAHN"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 120,
+      "builtFrom": 1956,
+      "builtTo": 1971,
+      "regions": [
+        "DE"
+      ],
+      "serviceStatus": "HISTORICAL",
+      "wikidataId": "Q324988",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_E_41",
+        "en": "https://en.wikipedia.org/wiki/DB_Class_E_41"
+      },
+      "liveries": [
+        {
+          "id": "de-br-141-chromoxidgruen",
+          "name": {
+            "de": "Chromoxidgrün (DB Museum)",
+            "en": "Chrome Oxide Green (DB Museum)"
+          },
+          "operator": "DB Museum",
+          "rarity": "LEGENDARY",
+          "isSpecial": true,
+          "serviceStatus": "HISTORICAL"
+        },
+        {
+          "id": "de-br-141-ozeanblau-beige",
+          "name": {
+            "de": "Ozeanblau-Beige (DB Museum)",
+            "en": "Ocean Blue-Beige (DB Museum)"
+          },
+          "operator": "DB Museum",
+          "rarity": "LEGENDARY",
+          "isSpecial": true,
+          "serviceStatus": "HISTORICAL"
+        }
+      ]
+    },
+    {
+      "id": "de-br-143",
+      "code": "BR 143",
+      "name": "DB-Baureihe 143 (DR 243)",
+      "categories": [
+        "REGIONAL",
+        "S_BAHN"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 120,
+      "builtFrom": 1982,
+      "builtTo": 1991,
+      "regions": [
+        "DE"
+      ],
+      "serviceStatus": "RETIRING",
+      "wikidataId": "Q378792",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DR-Baureihe_243",
+        "en": "https://en.wikipedia.org/wiki/DR_Class_243"
+      },
+      "liveries": [
+        {
+          "id": "de-br-143-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
+          "operator": "DB Regio",
+          "rarity": "UNCOMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-143-dr-bordeauxrot",
+          "name": {
+            "de": "DR Bordeauxrot (Historisch)",
+            "en": "DR Bordeaux Red (Historic)"
+          },
+          "operator": "DB Museum / WFL",
+          "rarity": "LEGENDARY",
+          "isSpecial": true,
+          "serviceStatus": "HISTORICAL"
+        },
+        {
+          "id": "de-br-143-wfl",
+          "name": {
+            "de": "Wedler Franz Logistik (WFL)",
+            "en": "Wedler Franz Logistik (WFL)"
+          },
+          "operator": "WFL",
+          "rarity": "RARE",
+          "isSpecial": false
+        }
+      ]
+    },
+    {
+      "id": "de-br-145",
+      "code": "BR 145",
+      "name": "DB-Baureihe 145",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 140,
+      "builtFrom": 1997,
+      "builtTo": 2000,
+      "regions": [
+        "DE"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q12056024",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_145",
+        "en": "https://en.wikipedia.org/wiki/DBAG_Class_145"
+      },
+      "liveries": [
+        {
+          "id": "de-br-145-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
+          "operator": "DB Regio",
+          "rarity": "RARE",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-145-press",
+          "name": {
+            "de": "PRESS (Pressnitztalbahn)",
+            "en": "PRESS (Pressnitztalbahn)"
+          },
+          "operator": "PRESS",
+          "rarity": "RARE",
+          "isSpecial": false
+        }
+      ]
+    },
+    {
+      "id": "de-br-620",
+      "code": "BR 620",
+      "name": "Alstom Coradia LINT 81",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "DIESEL"
+      ],
+      "maxSpeedKmh": 140,
+      "builtFrom": 2013,
+      "builtTo": null,
+      "regions": [
+        "DE-NW",
+        "DE-RP",
+        "DE-SL",
+        "DE-HE",
+        "DE-BY",
+        "DE-NI"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q351337",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Alstom_Coradia_LINT",
+        "en": "https://en.wikipedia.org/wiki/Alstom_Coradia_LINT"
+      },
+      "liveries": [
+        {
+          "id": "de-br-620-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot (vareo)",
+            "en": "DB Traffic Red (vareo)"
+          },
+          "operator": "DB Regio",
+          "rarity": "COMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-NW",
+            "DE-RP"
+          ]
+        },
+        {
+          "id": "de-br-620-vlexx",
+          "name": {
+            "de": "vlexx",
+            "en": "vlexx"
+          },
+          "operator": "vlexx",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-RP",
+            "DE-SL",
+            "DE-HE"
+          ]
+        },
+        {
+          "id": "de-br-620-brb",
+          "name": {
+            "de": "Bayerische Regiobahn (BRB)",
+            "en": "Bayerische Regiobahn (BRB)"
+          },
+          "operator": "BRB",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BY"
+          ]
+        },
+        {
+          "id": "de-br-620-bwegt",
+          "name": {
+            "de": "bwegt",
+            "en": "bwegt"
+          },
+          "operator": "SWEG / DB Regio",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BW"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-br-622",
+      "code": "BR 622",
+      "name": "Alstom Coradia LINT 54",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "DIESEL"
+      ],
+      "maxSpeedKmh": 140,
+      "builtFrom": 2011,
+      "builtTo": null,
+      "regions": [
+        "DE-NW",
+        "DE-RP",
+        "DE-SL",
+        "DE-HE",
+        "DE-BY",
+        "DE-NI",
+        "DE-BW",
+        "DE-SH",
+        "DE-HH"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q351337",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Alstom_Coradia_LINT",
+        "en": "https://en.wikipedia.org/wiki/Alstom_Coradia_LINT"
+      },
+      "liveries": [
+        {
+          "id": "de-br-622-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot (vareo)",
+            "en": "DB Traffic Red (vareo)"
+          },
+          "operator": "DB Regio",
+          "rarity": "COMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-NW",
+            "DE-RP"
+          ]
+        },
+        {
+          "id": "de-br-622-vlexx",
+          "name": {
+            "de": "vlexx",
+            "en": "vlexx"
+          },
+          "operator": "vlexx",
+          "rarity": "COMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-RP",
+            "DE-SL",
+            "DE-HE"
+          ]
+        },
+        {
+          "id": "de-br-622-erixx",
+          "name": {
+            "de": "erixx",
+            "en": "erixx"
+          },
+          "operator": "erixx",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-NI"
+          ]
+        },
+        {
+          "id": "de-br-622-bwegt",
+          "name": {
+            "de": "bwegt",
+            "en": "bwegt"
+          },
+          "operator": "SWEG / DB Regio",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BW"
+          ]
+        },
+        {
+          "id": "de-br-622-brb",
+          "name": {
+            "de": "Bayerische Regiobahn (BRB)",
+            "en": "Bayerische Regiobahn (BRB)"
+          },
+          "operator": "BRB",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BY"
+          ]
+        },
+        {
+          "id": "de-br-622-akn",
+          "name": {
+            "de": "AKN Eisenbahn",
+            "en": "AKN Eisenbahn"
+          },
+          "operator": "AKN",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "regions": [
+            "DE-SH",
+            "DE-HH"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-br-623",
+      "code": "BR 623",
+      "name": "Alstom Coradia LINT 41 (neu)",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "DIESEL"
+      ],
+      "maxSpeedKmh": 120,
+      "builtFrom": 2015,
+      "builtTo": null,
+      "regions": [
+        "DE-RP",
+        "DE-SL",
+        "DE-MV",
+        "DE-BB",
+        "DE-BW",
+        "DE-BY"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q351337",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Alstom_Coradia_LINT",
+        "en": "https://en.wikipedia.org/wiki/Alstom_Coradia_LINT"
+      },
+      "liveries": [
+        {
+          "id": "de-br-623-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
+          "operator": "DB Regio",
+          "rarity": "COMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-623-db-suedwest",
+          "name": {
+            "de": "DB Regio Dieselnetz Südwest",
+            "en": "DB Regio Dieselnetz Südwest"
+          },
+          "operator": "DB Regio",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-RP",
+            "DE-SL"
+          ]
+        },
+        {
+          "id": "de-br-623-bwegt",
+          "name": {
+            "de": "bwegt",
+            "en": "bwegt"
+          },
+          "operator": "DB Regio / SWEG",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BW"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-br-640",
+      "code": "BR 640",
+      "name": "Alstom Coradia LINT 27",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "DIESEL"
+      ],
+      "maxSpeedKmh": 120,
+      "builtFrom": 1999,
+      "builtTo": 2013,
+      "regions": [
+        "DE-NW",
+        "DE-HE",
+        "DE-NI",
+        "DE-ST",
+        "DE-BY"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q351337",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Alstom_Coradia_LINT",
+        "en": "https://en.wikipedia.org/wiki/Alstom_Coradia_LINT"
+      },
+      "liveries": [
+        {
+          "id": "de-br-640-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
+          "operator": "DB Regio",
+          "rarity": "COMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-640-hlb",
+          "name": {
+            "de": "Hessische Landesbahn (HLB)",
+            "en": "Hessische Landesbahn (HLB)"
+          },
+          "operator": "HLB",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-HE"
+          ]
+        },
+        {
+          "id": "de-br-640-vectus",
+          "name": {
+            "de": "vectus (ehemalig)",
+            "en": "vectus (former)"
+          },
+          "operator": "vectus",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "regions": [
+            "DE-HE",
+            "DE-RP"
+          ],
+          "serviceStatus": "HISTORICAL"
+        }
+      ]
+    },
+    {
+      "id": "de-br-654",
+      "code": "BR 654",
+      "name": "Alstom Coradia iLint",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "HYDROGEN"
+      ],
+      "maxSpeedKmh": 140,
+      "builtFrom": 2016,
+      "builtTo": null,
+      "regions": [
+        "DE-NI",
+        "DE-HE"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q54034265",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Alstom_Coradia_LINT",
+        "en": "https://en.wikipedia.org/wiki/Alstom_Coradia_LINT"
+      },
+      "liveries": [
+        {
+          "id": "de-br-654-evb",
+          "name": {
+            "de": "evb (Wasserstoffzug)",
+            "en": "evb (Hydrogen Train)"
+          },
+          "operator": "evb",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "regions": [
+            "DE-NI"
+          ]
+        },
+        {
+          "id": "de-br-654-rmv-start",
+          "name": {
+            "de": "RMV / start Taunus",
+            "en": "RMV / start Taunus"
+          },
+          "operator": "Regionalverkehre Start Deutschland",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "regions": [
+            "DE-HE"
+          ]
+        },
+        {
+          "id": "de-br-654-alstom-proto",
+          "name": {
+            "de": "Alstom Prototyp",
+            "en": "Alstom Prototype"
+          },
+          "operator": "Alstom",
+          "rarity": "LEGENDARY",
+          "isSpecial": true,
+          "regions": [
+            "DE-NI"
+          ],
+          "serviceStatus": "HISTORICAL"
+        }
+      ]
+    },
+    {
+      "id": "de-br-642",
+      "code": "BR 642",
+      "name": "Siemens Desiro Classic",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "DIESEL"
+      ],
+      "maxSpeedKmh": 120,
+      "builtFrom": 1998,
+      "builtTo": 2008,
+      "regions": [
+        "DE"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q17189236",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_642",
+        "en": "https://en.wikipedia.org/wiki/Siemens_Desiro"
+      },
+      "liveries": [
+        {
+          "id": "de-br-642-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
+          "operator": "DB Regio",
+          "rarity": "COMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-642-erzgebirgsbahn",
+          "name": {
+            "de": "Erzgebirgsbahn",
+            "en": "Erzgebirgsbahn"
+          },
+          "operator": "Erzgebirgsbahn",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-SN"
+          ]
+        },
+        {
+          "id": "de-br-642-westfrankenbahn",
+          "name": {
+            "de": "Westfrankenbahn",
+            "en": "Westfrankenbahn"
+          },
+          "operator": "Westfrankenbahn",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BY",
+            "DE-BW",
+            "DE-HE"
+          ]
+        },
+        {
+          "id": "de-br-642-trilex",
+          "name": {
+            "de": "trilex",
+            "en": "trilex"
+          },
+          "operator": "Die Länderbahn",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-SN",
+            "CZ"
+          ]
+        },
+        {
+          "id": "de-br-642-vogtlandbahn",
+          "name": {
+            "de": "Vogtlandbahn",
+            "en": "Vogtlandbahn"
+          },
+          "operator": "Die Länderbahn",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-SN",
+            "DE-TH",
+            "DE-BY"
+          ]
+        },
+        {
+          "id": "de-br-642-nordwestbahn",
+          "name": {
+            "de": "NordWestBahn",
+            "en": "NordWestBahn"
+          },
+          "operator": "NordWestBahn",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-NI",
+            "DE-NW"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-br-563",
+      "code": "BR 563",
+      "name": "Siemens Mireo Plus B",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "BATTERY",
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 140,
+      "builtFrom": 2023,
+      "builtTo": null,
+      "regions": [
+        "DE-BB",
+        "DE-BE",
+        "DE-BW",
+        "DE-HE",
+        "DE-RP",
+        "DE-NW"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q114860017",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Siemens_Mireo",
+        "en": "https://en.wikipedia.org/wiki/Siemens_Mireo"
+      },
+      "liveries": [
+        {
+          "id": "de-br-563-neb",
+          "name": {
+            "de": "NEB (Netz Ostbrandenburg)",
+            "en": "NEB (East Brandenburg Network)"
+          },
+          "operator": "NEB",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BB",
+            "DE-BE"
+          ]
+        },
+        {
+          "id": "de-br-563-bwegt",
+          "name": {
+            "de": "bwegt (Ortenau-Netz)",
+            "en": "bwegt (Ortenau Network)"
+          },
+          "operator": "SWEG",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BW"
+          ]
+        },
+        {
+          "id": "de-br-563-hlb",
+          "name": {
+            "de": "Hessische Landesbahn (Westerwaldnetz)",
+            "en": "Hessische Landesbahn (Westerwald Network)"
+          },
+          "operator": "HLB",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "regions": [
+            "DE-HE",
+            "DE-RP",
+            "DE-NW"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "siemens-mireo-plus-h",
+      "code": "Mireo Plus H",
+      "name": "Siemens Mireo Plus H",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "HYDROGEN"
+      ],
+      "maxSpeedKmh": 140,
+      "builtFrom": 2023,
+      "builtTo": null,
+      "regions": [
+        "DE-BB",
+        "DE-BE",
+        "DE-BY"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q114860023",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Siemens_Mireo_Plus_H",
+        "en": "https://en.wikipedia.org/wiki/Siemens_Mireo"
+      },
+      "liveries": [
+        {
+          "id": "siemens-mireo-plus-h-neb",
+          "name": {
+            "de": "NEB Heidekrautbahn",
+            "en": "NEB Heidekrautbahn"
+          },
+          "operator": "NEB",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "regions": [
+            "DE-BB",
+            "DE-BE"
+          ]
+        },
+        {
+          "id": "siemens-mireo-plus-h-brb",
+          "name": {
+            "de": "BRB Testbetrieb",
+            "en": "BRB Trial Service"
+          },
+          "operator": "BRB",
+          "rarity": "LEGENDARY",
+          "isSpecial": true,
+          "regions": [
+            "DE-BY"
+          ]
+        },
+        {
+          "id": "siemens-mireo-plus-h-sob",
+          "name": {
+            "de": "Südostbayernbahn (Mühldorf)",
+            "en": "Südostbayernbahn (Mühldorf)"
+          },
+          "operator": "DB Regio (SOB)",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "regions": [
+            "DE-BY"
+          ],
+          "serviceStatus": "UPCOMING"
+        }
+      ]
+    },
+    {
+      "id": "de-br-650",
+      "code": "BR 650",
+      "name": "Stadler Regio-Shuttle RS 1",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "DIESEL"
+      ],
+      "maxSpeedKmh": 120,
+      "builtFrom": 1996,
+      "builtTo": 2013,
+      "regions": [
+        "DE"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q1188054",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Stadler_Regio-Shuttle_RS1",
+        "en": "https://en.wikipedia.org/wiki/Stadler_Regio-Shuttle_RS1"
+      },
+      "liveries": [
+        {
+          "id": "de-br-650-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
+          "operator": "DB Regio",
+          "rarity": "COMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-650-bwegt",
+          "name": {
+            "de": "bwegt",
+            "en": "bwegt"
+          },
+          "operator": "SWEG / DB Regio",
+          "rarity": "COMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BW"
+          ]
+        },
+        {
+          "id": "de-br-650-agilis",
+          "name": {
+            "de": "agilis",
+            "en": "agilis"
+          },
+          "operator": "agilis",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BY"
+          ]
+        },
+        {
+          "id": "de-br-650-odeg",
+          "name": {
+            "de": "ODEG",
+            "en": "ODEG"
+          },
+          "operator": "ODEG",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BB",
+            "DE-MV",
+            "DE-SN"
+          ]
+        },
+        {
+          "id": "de-br-650-erfurter-bahn",
+          "name": {
+            "de": "Erfurter Bahn / Süd-Thüringen-Bahn",
+            "en": "Erfurter Bahn / Süd-Thüringen-Bahn"
+          },
+          "operator": "Erfurter Bahn",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-TH",
+            "DE-BY",
+            "DE-HE"
+          ]
+        },
+        {
+          "id": "de-br-650-neb",
+          "name": {
+            "de": "NEB (Niederbarnimer Eisenbahn)",
+            "en": "NEB (Niederbarnimer Eisenbahn)"
+          },
+          "operator": "NEB",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BB",
+            "DE-BE"
+          ]
+        },
+        {
+          "id": "de-br-650-waldbahn",
+          "name": {
+            "de": "waldbahn",
+            "en": "waldbahn"
+          },
+          "operator": "Die Länderbahn",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BY"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-br-646",
+      "code": "BR 646",
+      "name": "Stadler GTW 2/6",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "DIESEL"
+      ],
+      "maxSpeedKmh": 120,
+      "builtFrom": 1998,
+      "builtTo": 2005,
+      "regions": [
+        "DE-MV",
+        "DE-BB",
+        "DE-HE"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q3967972",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Stadler_GTW",
+        "en": "https://en.wikipedia.org/wiki/Stadler_GTW"
+      },
+      "liveries": [
+        {
+          "id": "de-br-646-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
+          "operator": "DB Regio",
+          "rarity": "UNCOMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-646-ubb",
+          "name": {
+            "de": "Usedomer Bäderbahn (UBB)",
+            "en": "Usedomer Bäderbahn (UBB)"
+          },
+          "operator": "UBB",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-MV"
+          ]
+        },
+        {
+          "id": "de-br-646-hlb",
+          "name": {
+            "de": "Hessische Landesbahn (HLB)",
+            "en": "Hessische Landesbahn (HLB)"
+          },
+          "operator": "HLB",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "regions": [
+            "DE-HE"
+          ]
+        },
+        {
+          "id": "de-br-646-odeg",
+          "name": {
+            "de": "ODEG",
+            "en": "ODEG"
+          },
+          "operator": "ODEG",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "regions": [
+            "DE-BB",
+            "DE-MV"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-br-526",
+      "code": "BR 526",
+      "name": "Stadler FLIRT Akku",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "BATTERY",
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 160,
+      "builtFrom": 2021,
+      "builtTo": null,
+      "regions": [
+        "DE-SH",
+        "DE-RP",
+        "DE-SL",
+        "DE-BW"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q116505982",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Stadler_Flirt",
+        "en": "https://en.wikipedia.org/wiki/Stadler_FLIRT"
+      },
+      "liveries": [
+        {
+          "id": "de-br-526-nah-sh-erixx",
+          "name": {
+            "de": "NAH.SH (erixx Holstein)",
+            "en": "NAH.SH (erixx Holstein)"
+          },
+          "operator": "erixx Holstein",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-SH"
+          ]
+        },
+        {
+          "id": "de-br-526-nah-sh-nordbahn",
+          "name": {
+            "de": "NAH.SH (nordbahn)",
+            "en": "NAH.SH (nordbahn)"
+          },
+          "operator": "nordbahn",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-SH"
+          ]
+        },
+        {
+          "id": "de-br-526-pfalznetz",
+          "name": {
+            "de": "DB Regio Pfalznetz",
+            "en": "DB Regio Pfalznetz"
+          },
+          "operator": "DB Regio Mitte",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-RP",
+            "DE-SL",
+            "DE-BW"
+          ],
+          "serviceStatus": "ACTIVE"
+        }
+      ]
+    },
+    {
+      "id": "stadler-wink",
+      "code": "WINK",
+      "name": "Stadler WINK",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "DIESEL",
+        "BATTERY"
+      ],
+      "maxSpeedKmh": 140,
+      "builtFrom": 2020,
+      "builtTo": null,
+      "regions": [
+        "NL",
+        "DE-NI"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q43401503",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Stadler_Wink",
+        "en": "https://en.wikipedia.org/wiki/Stadler_WINK"
+      },
+      "liveries": [
+        {
+          "id": "stadler-wink-arriva-nl",
+          "name": {
+            "de": "Arriva (Wunderline)",
+            "en": "Arriva (Wunderline)"
+          },
+          "operator": "Arriva Nederland",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "regions": [
+            "NL",
+            "DE-NI"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-br-643",
+      "code": "BR 643",
+      "name": "Bombardier Talent 1 (DMU)",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "DIESEL"
+      ],
+      "maxSpeedKmh": 120,
+      "builtFrom": 1998,
+      "builtTo": 2005,
+      "regions": [
+        "DE-NW",
+        "DE-RP",
+        "DE-BW",
+        "DE-NI",
+        "DE-BY"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q9167419",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Bombardier_Talent",
+        "en": "https://en.wikipedia.org/wiki/Bombardier_Talent"
+      },
+      "liveries": [
+        {
+          "id": "de-br-643-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
+          "operator": "DB Regio",
+          "rarity": "COMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-643-nordwestbahn",
+          "name": {
+            "de": "NordWestBahn",
+            "en": "NordWestBahn"
+          },
+          "operator": "NordWestBahn",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-NW",
+            "DE-NI"
+          ]
+        },
+        {
+          "id": "de-br-643-eurobahn",
+          "name": {
+            "de": "eurobahn",
+            "en": "eurobahn"
+          },
+          "operator": "eurobahn",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-NW"
+          ]
+        },
+        {
+          "id": "de-br-643-euregiobahn",
+          "name": {
+            "de": "euregiobahn",
+            "en": "euregiobahn"
+          },
+          "operator": "DB Regio NRW",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-NW",
+            "BE",
+            "NL"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-br-644",
+      "code": "BR 644",
+      "name": "Bombardier Talent 1 (DEMU)",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "DIESEL"
+      ],
+      "maxSpeedKmh": 120,
+      "builtFrom": 1998,
+      "builtTo": 2001,
+      "regions": [
+        "DE-NW",
+        "DE-RP",
+        "DE-BW"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q1195655",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Bombardier_Talent",
+        "en": "https://en.wikipedia.org/wiki/Bombardier_Talent"
+      },
+      "liveries": [
+        {
+          "id": "de-br-644-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
+          "operator": "DB Regio",
+          "rarity": "COMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-644-bwegt",
+          "name": {
+            "de": "bwegt",
+            "en": "bwegt"
+          },
+          "operator": "SWEG / DB Regio",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "regions": [
+            "DE-BW"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-br-612",
+      "code": "BR 612",
+      "name": "Bombardier RegioSwinger",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "DIESEL"
+      ],
+      "maxSpeedKmh": 160,
+      "builtFrom": 1998,
+      "builtTo": 2003,
+      "regions": [
+        "DE-BY",
+        "DE-BW",
+        "DE-TH",
+        "DE-SN",
+        "DE-ST",
+        "DE-NI",
+        "DE-RP",
+        "DE-SL"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q862570",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_612_(1998)",
+        "en": "https://en.wikipedia.org/wiki/DBAG_Class_612"
+      },
+      "liveries": [
+        {
+          "id": "de-br-612-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
+          "operator": "DB Regio",
+          "rarity": "COMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-612-bwegt",
+          "name": {
+            "de": "bwegt",
+            "en": "bwegt"
+          },
+          "operator": "DB Regio Baden-Württemberg",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BW"
+          ]
+        },
+        {
+          "id": "de-br-612-db-ic",
+          "name": {
+            "de": "DB Intercity (ehemalig)",
+            "en": "DB Intercity (former)"
+          },
+          "operator": "DB Fernverkehr",
+          "rarity": "LEGENDARY",
+          "isSpecial": true,
+          "categories": [
+            "LONG_DISTANCE"
+          ],
+          "serviceStatus": "HISTORICAL"
+        }
+      ]
+    },
+    {
+      "id": "de-br-632",
+      "code": "BR 632",
+      "name": "PESA Link II",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "DIESEL"
+      ],
+      "maxSpeedKmh": 140,
+      "builtFrom": 2012,
+      "builtTo": 2019,
+      "regions": [
+        "DE-NW",
+        "DE-HE",
+        "DE-BB",
+        "DE-BE"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q822508",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Pesa_Link",
+        "en": "https://en.wikipedia.org/wiki/Pesa_Link"
+      },
+      "liveries": [
+        {
+          "id": "de-br-632-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
+          "operator": "DB Regio",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-NW",
+            "DE-HE"
+          ]
+        },
+        {
+          "id": "de-br-632-neb",
+          "name": {
+            "de": "NEB (Niederbarnimer Eisenbahn)",
+            "en": "NEB (Niederbarnimer Eisenbahn)"
+          },
+          "operator": "NEB",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BB",
+            "DE-BE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-br-633",
+      "code": "BR 633",
+      "name": "PESA Link III",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "DIESEL"
+      ],
+      "maxSpeedKmh": 140,
+      "builtFrom": 2016,
+      "builtTo": 2020,
+      "regions": [
+        "DE-NW",
+        "DE-HE",
+        "DE-BB",
+        "DE-BE"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q106368283",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Pesa_Link",
+        "en": "https://en.wikipedia.org/wiki/Pesa_Link"
+      },
+      "liveries": [
+        {
+          "id": "de-br-633-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot (Sauerlandnetz)",
+            "en": "DB Traffic Red (Sauerland Network)"
+          },
+          "operator": "DB Regio",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-NW",
+            "DE-HE"
+          ]
+        },
+        {
+          "id": "de-br-633-neb",
+          "name": {
+            "de": "NEB (Niederbarnimer Eisenbahn)",
+            "en": "NEB (Niederbarnimer Eisenbahn)"
+          },
+          "operator": "NEB",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "regions": [
+            "DE-BB",
+            "DE-BE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-br-641",
+      "code": "BR 641",
+      "name": "Alstom Coradia A TER",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "DIESEL"
+      ],
+      "maxSpeedKmh": 120,
+      "builtFrom": 2001,
+      "builtTo": 2002,
+      "regions": [
+        "DE-TH",
+        "DE-BY",
+        "DE-BW",
+        "CH"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q106087817",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Alstom_Coradia_A_TER",
+        "en": "https://en.wikipedia.org/wiki/A_TER"
+      },
+      "liveries": [
+        {
+          "id": "de-br-641-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot (Walfisch)",
+            "en": "DB Traffic Red (Whale)"
+          },
+          "operator": "DB Regio",
+          "rarity": "UNCOMMON",
+          "isSpecial": false
+        }
+      ]
+    },
+    {
+      "id": "de-br-615",
+      "code": "BR 615",
+      "name": "Bombardier Itino",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "DIESEL"
+      ],
+      "maxSpeedKmh": 140,
+      "builtFrom": 2002,
+      "builtTo": 2010,
+      "regions": [
+        "DE-HE",
+        "DE-BW",
+        "DE-BY"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q724532",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Bombardier_Itino",
+        "en": "https://en.wikipedia.org/wiki/Bombardier_Itino"
+      },
+      "liveries": [
+        {
+          "id": "de-br-615-vias",
+          "name": {
+            "de": "VIAS (Odenwaldbahn)",
+            "en": "VIAS (Odenwaldbahn)"
+          },
+          "operator": "VIAS Rail",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-HE",
+            "DE-BW",
+            "DE-BY"
+          ]
+        },
+        {
+          "id": "de-br-615-erfurter-bahn",
+          "name": {
+            "de": "Erfurter Bahn (ehemalig)",
+            "en": "Erfurter Bahn (former)"
+          },
+          "operator": "Erfurter Bahn",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "regions": [
+            "DE-TH"
+          ],
+          "serviceStatus": "RETIRED"
+        }
+      ]
+    },
+    {
+      "id": "de-br-609",
+      "code": "BR 609",
+      "name": "Integral S5D95",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "DIESEL"
+      ],
+      "maxSpeedKmh": 140,
+      "builtFrom": 1998,
+      "builtTo": 1998,
+      "regions": [
+        "DE-NW",
+        "DE-BY"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q177425",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Integral_S5D95"
+      },
+      "liveries": [
+        {
+          "id": "de-br-609-regiobahn",
+          "name": {
+            "de": "Regiobahn (S28)",
+            "en": "Regiobahn (S28)"
+          },
+          "operator": "Regiobahn",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "categories": [
+            "S_BAHN",
+            "REGIONAL"
+          ],
+          "regions": [
+            "DE-NW"
+          ]
+        },
+        {
+          "id": "de-br-609-bob",
+          "name": {
+            "de": "Bayerische Oberlandbahn (ehemalig)",
+            "en": "Bayerische Oberlandbahn (former)"
+          },
+          "operator": "BOB",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "regions": [
+            "DE-BY"
+          ],
+          "serviceStatus": "HISTORICAL"
+        }
+      ]
+    },
+    {
+      "id": "de-br-628",
+      "code": "BR 628",
+      "name": "DB-Baureihe 628 / 629",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "DIESEL"
+      ],
+      "maxSpeedKmh": 120,
+      "builtFrom": 1974,
+      "builtTo": 1996,
+      "regions": [
+        "DE"
+      ],
+      "serviceStatus": "RETIRING",
+      "wikidataId": "Q452325",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_628",
+        "en": "https://en.wikipedia.org/wiki/DB_Class_628"
+      },
+      "liveries": [
+        {
+          "id": "de-br-628-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
+          "operator": "DB Regio",
+          "rarity": "COMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-628-mintgruen",
+          "name": {
+            "de": "Mintgrün (Produktfarben)",
+            "en": "Mint Green (Retro)"
+          },
+          "operator": "DB / Museal",
+          "rarity": "LEGENDARY",
+          "isSpecial": true,
+          "serviceStatus": "HISTORICAL"
+        },
+        {
+          "id": "de-br-628-sob",
+          "name": {
+            "de": "Südostbayernbahn",
+            "en": "Südostbayernbahn"
+          },
+          "operator": "DB Regio (SOB)",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BY"
+          ]
+        },
+        {
+          "id": "de-br-628-kurhessenbahn",
+          "name": {
+            "de": "Kurhessenbahn",
+            "en": "Kurhessenbahn"
+          },
+          "operator": "DB Regio (KHB)",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-HE",
+            "DE-NW"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-br-610",
+      "code": "BR 610",
+      "name": "DB-Baureihe 610 (Pendolino)",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "DIESEL"
+      ],
+      "maxSpeedKmh": 160,
+      "builtFrom": 1992,
+      "builtTo": 1992,
+      "regions": [
+        "DE-BY"
+      ],
+      "serviceStatus": "RETIRED",
+      "wikidataId": "Q316830",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_610",
+        "en": "https://en.wikipedia.org/wiki/DB_Class_610"
+      },
+      "liveries": [
+        {
+          "id": "de-br-610-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
+          "operator": "DB Regio",
+          "rarity": "LEGENDARY",
+          "isSpecial": false,
+          "serviceStatus": "RETIRED"
+        },
+        {
+          "id": "de-br-610-mintgruen",
+          "name": {
+            "de": "Mintgrün (Produktfarben)",
+            "en": "Mint Green (Original)"
+          },
+          "operator": "Deutsche Bundesbahn",
+          "rarity": "LEGENDARY",
+          "isSpecial": true,
+          "serviceStatus": "HISTORICAL"
+        }
+      ]
+    },
+    {
+      "id": "de-br-611",
+      "code": "BR 611",
+      "name": "DB-Baureihe 611",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "DIESEL"
+      ],
+      "maxSpeedKmh": 160,
+      "builtFrom": 1996,
+      "builtTo": 1997,
+      "regions": [
+        "DE-BW",
+        "DE-NI",
+        "DE-ST"
+      ],
+      "serviceStatus": "RETIRED",
+      "wikidataId": "Q860575",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_611",
+        "en": "https://en.wikipedia.org/wiki/DB_Class_611"
+      },
+      "liveries": [
+        {
+          "id": "de-br-611-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
+          "operator": "DB Regio",
+          "rarity": "LEGENDARY",
+          "isSpecial": false,
+          "serviceStatus": "RETIRED"
+        }
+      ]
+    },
+    {
+      "id": "de-br-798",
+      "code": "BR 798",
+      "name": "Uerdinger Schienenbus (VT 98)",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "DIESEL"
+      ],
+      "maxSpeedKmh": 90,
+      "builtFrom": 1953,
+      "builtTo": 1962,
+      "regions": [
+        "DE"
+      ],
+      "serviceStatus": "HISTORICAL",
+      "wikidataId": "Q1151916",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_VT_98",
+        "en": "https://en.wikipedia.org/wiki/Uerdingen_railbus"
+      },
+      "liveries": [
+        {
+          "id": "de-br-798-purpurrot",
+          "name": {
+            "de": "Purpurrot (Bundesbahn)",
+            "en": "Crimson (Classic DB)"
+          },
+          "operator": "Museumsbahnen / DB",
+          "rarity": "LEGENDARY",
+          "isSpecial": true,
+          "serviceStatus": "HISTORICAL"
+        }
+      ]
+    },
+    {
+      "id": "de-br-218",
+      "code": "BR 218",
+      "name": "DB-Baureihe 218",
+      "categories": [
+        "REGIONAL",
+        "LONG_DISTANCE"
+      ],
+      "drives": [
+        "DIESEL"
+      ],
+      "maxSpeedKmh": 140,
+      "builtFrom": 1968,
+      "builtTo": 1979,
+      "regions": [
+        "DE"
+      ],
+      "serviceStatus": "RETIRING",
+      "wikidataId": "Q564855",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_218",
+        "en": "https://en.wikipedia.org/wiki/DB_Class_218"
+      },
+      "liveries": [
+        {
+          "id": "de-br-218-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
+          "operator": "DB Regio / DB Fernverkehr",
+          "rarity": "UNCOMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-218-altrot",
+          "name": {
+            "de": "Altrot (Bundesbahn)",
+            "en": "Old Red (Classic DB)"
+          },
+          "operator": "DB / Privat",
+          "rarity": "LEGENDARY",
+          "isSpecial": true,
+          "serviceStatus": "HISTORICAL"
+        },
+        {
+          "id": "de-br-218-ozeanblau-beige",
+          "name": {
+            "de": "Ozeanblau-Beige (Retro)",
+            "en": "Ocean Blue & Beige (Retro)"
+          },
+          "operator": "DB / RP / Press",
+          "rarity": "LEGENDARY",
+          "isSpecial": true,
+          "serviceStatus": "HISTORICAL"
+        },
+        {
+          "id": "de-br-218-orientrot",
+          "name": {
+            "de": "Orientrot (Retro)",
+            "en": "Orient Red (Retro)"
+          },
+          "operator": "DB / Privat",
+          "rarity": "LEGENDARY",
+          "isSpecial": true,
+          "serviceStatus": "HISTORICAL"
+        },
+        {
+          "id": "de-br-218-press",
+          "name": {
+            "de": "PRESS (Pressnitztalbahn)",
+            "en": "PRESS (Pressnitztalbahn)"
+          },
+          "operator": "PRESS",
+          "rarity": "RARE",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-218-rp-sylt",
+          "name": {
+            "de": "IC / Sylt Shuttle (Fernverkehr)",
+            "en": "IC / Sylt Shuttle (Long Distance)"
+          },
+          "operator": "DB Fernverkehr",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "categories": [
+            "LONG_DISTANCE"
+          ],
+          "regions": [
+            "DE-SH",
+            "DE-BY"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-br-245",
+      "code": "BR 245",
+      "name": "Bombardier TRAXX P160 DE ME",
+      "categories": [
+        "REGIONAL",
+        "LONG_DISTANCE"
+      ],
+      "drives": [
+        "DIESEL"
+      ],
+      "maxSpeedKmh": 160,
+      "builtFrom": 2012,
+      "builtTo": 2016,
+      "regions": [
+        "DE-SH",
+        "DE-BY",
+        "DE-HE",
+        "DE-RP"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q900786",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Bombardier_Traxx",
+        "en": "https://en.wikipedia.org/wiki/Bombardier_TRAXX"
+      },
+      "liveries": [
+        {
+          "id": "de-br-245-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
+          "operator": "DB Regio / SOB",
+          "rarity": "UNCOMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-245-nah-sh",
+          "name": {
+            "de": "NAH.SH (Marschbahn)",
+            "en": "NAH.SH (Marschbahn)"
+          },
+          "operator": "DB Regio Schleswig-Holstein",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-SH",
+            "DE-HH"
+          ]
+        },
+        {
+          "id": "de-br-245-sylt-shuttle",
+          "name": {
+            "de": "Sylt Shuttle (DB Fernverkehr)",
+            "en": "Sylt Shuttle (DB Long Distance)"
+          },
+          "operator": "DB Fernverkehr",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "categories": [
+            "LONG_DISTANCE"
+          ],
+          "regions": [
+            "DE-SH"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-br-246",
+      "code": "BR 246",
+      "name": "Bombardier TRAXX P160 DE",
+      "categories": [
+        "REGIONAL"
+      ],
+      "drives": [
+        "DIESEL"
+      ],
+      "maxSpeedKmh": 160,
+      "builtFrom": 2006,
+      "builtTo": 2007,
+      "regions": [
+        "DE-NI",
+        "DE-HH"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q124566428",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Bombardier_Traxx",
+        "en": "https://en.wikipedia.org/wiki/Bombardier_TRAXX"
+      },
+      "liveries": [
+        {
+          "id": "de-br-246-start-unterelbe",
+          "name": {
+            "de": "start Unterelbe (RE5)",
+            "en": "start Unterelbe (RE5)"
+          },
+          "operator": "Regionalverkehre Start Deutschland",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "regions": [
+            "DE-NI",
+            "DE-HH"
+          ]
+        },
+        {
+          "id": "de-br-246-metronom",
+          "name": {
+            "de": "metronom (ehemalig)",
+            "en": "metronom (former)"
+          },
+          "operator": "metronom",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "regions": [
+            "DE-NI",
+            "DE-HH"
+          ],
+          "serviceStatus": "HISTORICAL"
+        }
+      ]
+    },
+    {
+      "id": "de-br-420",
+      "code": "BR 420",
+      "name": "Olympiatriebwagen",
+      "categories": [
+        "S_BAHN"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 120,
+      "builtFrom": 1969,
+      "builtTo": 1997,
+      "regions": [
+        "DE-BY",
+        "DE-NW",
+        "DE-BW",
+        "DE-HE"
+      ],
+      "serviceStatus": "RETIRING",
+      "wikidataId": "Q834170",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_420",
+        "en": "https://en.wikipedia.org/wiki/DB_Class_420"
+      },
+      "liveries": [
+        {
+          "id": "de-br-420-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
+          "operator": "DB Regio",
+          "rarity": "COMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-420-muenchen-olympia",
+          "name": {
+            "de": "Olympia (Kieselgrau/Blau)",
+            "en": "Olympic (Pebble Grey/Blue)"
+          },
+          "operator": "Deutsche Bundesbahn / DB Regio",
+          "rarity": "RARE",
+          "isSpecial": true,
+          "regions": [
+            "DE-BY"
+          ],
+          "serviceStatus": "HISTORICAL"
+        },
+        {
+          "id": "de-br-420-reinorange-kieselgrau",
+          "name": {
+            "de": "Reinorange/Kieselgrau (420 001)",
+            "en": "Pure Orange/Pebble Grey (420 001)"
+          },
+          "operator": "IG S-Bahn München / DB Museum",
+          "rarity": "LEGENDARY",
+          "isSpecial": true,
+          "regions": [
+            "DE-BY",
+            "DE-NW"
+          ],
+          "serviceStatus": "HISTORICAL"
+        }
+      ]
+    },
+    {
+      "id": "de-br-422",
+      "code": "BR 422",
+      "name": "BR 422",
+      "categories": [
+        "S_BAHN"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 140,
+      "builtFrom": 2007,
+      "builtTo": 2010,
+      "regions": [
+        "DE-NW"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q7388349",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_422",
+        "en": "https://en.wikipedia.org/wiki/DBAG_Class_422"
+      },
+      "liveries": [
+        {
+          "id": "de-br-422-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
+          "operator": "DB Regio NRW",
+          "rarity": "COMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-422-vrr",
+          "name": {
+            "de": "VRR (S-Bahn Rhein-Ruhr)",
+            "en": "VRR (Rhine-Ruhr S-Bahn)"
+          },
+          "operator": "DB Regio NRW",
+          "rarity": "COMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-NW"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-br-424",
+      "code": "BR 424",
+      "name": "BR 424",
+      "categories": [
+        "S_BAHN"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 140,
+      "builtFrom": 1999,
+      "builtTo": 2000,
+      "regions": [
+        "DE-NW",
+        "DE-BY"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q3721997",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_424",
+        "en": "https://en.wikipedia.org/wiki/DBAG_Class_424"
+      },
+      "liveries": [
+        {
+          "id": "de-br-424-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
+          "operator": "DB Regio",
+          "rarity": "UNCOMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-424-s-bahn-koeln",
+          "name": {
+            "de": "S-Bahn Köln (Redesign)",
+            "en": "Cologne S-Bahn (Redesign)"
+          },
+          "operator": "DB Regio NRW",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-NW"
+          ]
+        },
+        {
+          "id": "de-br-424-s-bahn-hannover-db",
+          "name": {
+            "de": "S-Bahn Hannover (DB Regio)",
+            "en": "Hanover S-Bahn (DB Regio)"
+          },
+          "operator": "DB Regio Nord",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "regions": [
+            "DE-NI"
+          ],
+          "serviceStatus": "HISTORICAL"
+        }
+      ]
+    },
+    {
+      "id": "de-br-430",
+      "code": "BR 430",
+      "name": "BR 430",
+      "categories": [
+        "S_BAHN"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 140,
+      "builtFrom": 2011,
+      "builtTo": 2024,
+      "regions": [
+        "DE-BW",
+        "DE-HE",
+        "DE-RP"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_430",
+        "en": "https://en.wikipedia.org/wiki/DBAG_Class_430"
+      },
+      "liveries": [
+        {
+          "id": "de-br-430-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
+          "operator": "DB Regio",
+          "rarity": "COMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-430-s-bahn-stuttgart",
+          "name": {
+            "de": "S-Bahn Stuttgart",
+            "en": "Stuttgart S-Bahn"
+          },
+          "operator": "DB Regio Baden-Württemberg",
+          "rarity": "COMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-BW"
+          ]
+        },
+        {
+          "id": "de-br-430-s-bahn-rhein-main-rmv",
+          "name": {
+            "de": "S-Bahn Rhein-Main (RMV Redesign)",
+            "en": "Rhine-Main S-Bahn (RMV Redesign)"
+          },
+          "operator": "DB Regio Mitte",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "regions": [
+            "DE-HE",
+            "DE-RP"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-br-472",
+      "code": "BR 472",
+      "name": "BR 472",
+      "categories": [
+        "S_BAHN"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 100,
+      "builtFrom": 1974,
+      "builtTo": 1984,
+      "regions": [
+        "DE-HH",
+        "DE-SH",
+        "DE-NI"
+      ],
+      "serviceStatus": "RETIRED",
+      "wikidataId": "Q318856",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_472",
+        "en": "https://en.wikipedia.org/wiki/DB_Class_472"
+      },
+      "liveries": [
+        {
+          "id": "de-br-472-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
+          "operator": "S-Bahn Hamburg",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "serviceStatus": "RETIRED"
+        },
+        {
+          "id": "de-br-472-kieselgrau-ozeanblau",
+          "name": {
+            "de": "Kieselgrau/Ozeanblau",
+            "en": "Pebble Grey/Ocean Blue"
+          },
+          "operator": "Deutsche Bundesbahn",
+          "rarity": "LEGENDARY",
+          "isSpecial": false,
+          "serviceStatus": "HISTORICAL"
+        }
+      ]
+    },
+    {
+      "id": "de-br-474",
+      "code": "BR 474",
+      "name": "BR 474",
+      "categories": [
+        "S_BAHN"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 100,
+      "builtFrom": 1996,
+      "builtTo": 2007,
+      "regions": [
+        "DE-HH",
+        "DE-SH",
+        "DE-NI"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q547773",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_474",
+        "en": "https://en.wikipedia.org/wiki/DBAG_Class_474"
+      },
+      "liveries": [
+        {
+          "id": "de-br-474-db-verkehrsrot",
+          "name": {
+            "de": "DB Verkehrsrot",
+            "en": "DB Traffic Red"
+          },
+          "operator": "S-Bahn Hamburg",
+          "rarity": "COMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-474-s-bahn-hamburg-redesign",
+          "name": {
+            "de": "S-Bahn Hamburg (Redesign)",
+            "en": "Hamburg S-Bahn (Redesign)"
+          },
+          "operator": "S-Bahn Hamburg",
+          "rarity": "UNCOMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-474-klimaschutz",
+          "name": {
+            "de": "Klimaschutz-Zug",
+            "en": "Climate Protection Train"
+          },
+          "operator": "S-Bahn Hamburg",
+          "rarity": "RARE",
+          "isSpecial": true
+        }
+      ]
+    },
+    {
+      "id": "de-br-480",
+      "code": "BR 480",
+      "name": "Toaster",
+      "categories": [
+        "S_BAHN"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 100,
+      "builtFrom": 1986,
+      "builtTo": 1994,
+      "regions": [
+        "DE-BE",
+        "DE-BB"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q180202",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_480",
+        "en": "https://en.wikipedia.org/wiki/BVG_Class_480"
+      },
+      "liveries": [
+        {
+          "id": "de-br-480-traditionsfarben",
+          "name": {
+            "de": "Traditionsfarben (Ocker/Bordeaux)",
+            "en": "Traditional Colors (Ochre/Bordeaux)"
+          },
+          "operator": "S-Bahn Berlin",
+          "rarity": "UNCOMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-480-bvg-prototyp",
+          "name": {
+            "de": "BVG Prototyp (Weiß/Grau)",
+            "en": "BVG Prototype (White/Grey)"
+          },
+          "operator": "BVG",
+          "rarity": "LEGENDARY",
+          "isSpecial": true,
+          "regions": [
+            "DE-BE"
+          ],
+          "serviceStatus": "HISTORICAL"
+        }
+      ]
+    },
+    {
+      "id": "de-br-481",
+      "code": "BR 481/482",
+      "name": "Taucherbrille",
+      "categories": [
+        "S_BAHN"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 100,
+      "builtFrom": 1995,
+      "builtTo": 2004,
+      "regions": [
+        "DE-BE",
+        "DE-BB"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q466646",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_481",
+        "en": "https://en.wikipedia.org/wiki/DBAG_Class_481"
+      },
+      "liveries": [
+        {
+          "id": "de-br-481-redesign",
+          "name": {
+            "de": "S-Bahn Berlin (Redesign)",
+            "en": "Berlin S-Bahn (Redesign)"
+          },
+          "operator": "S-Bahn Berlin",
+          "rarity": "COMMON",
+          "isSpecial": false
+        },
+        {
+          "id": "de-br-481-traditionsfarben",
+          "name": {
+            "de": "Traditionsfarben (Ocker/Bordeaux)",
+            "en": "Traditional Colors (Ochre/Bordeaux)"
+          },
+          "operator": "S-Bahn Berlin",
+          "rarity": "UNCOMMON",
+          "isSpecial": false,
+          "serviceStatus": "HISTORICAL"
+        },
+        {
+          "id": "de-br-481-taucherbrille",
+          "name": {
+            "de": "Ursprungslackierung (Taucherbrille)",
+            "en": "Original Livery (Diving Goggles)"
+          },
+          "operator": "S-Bahn Berlin",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "serviceStatus": "HISTORICAL"
+        },
+        {
+          "id": "de-br-481-100-jahre",
+          "name": {
+            "de": "100 Jahre elektrische S-Bahn Berlin",
+            "en": "100 Years Electric S-Bahn Berlin"
+          },
+          "operator": "S-Bahn Berlin",
+          "rarity": "LEGENDARY",
+          "isSpecial": true
+        }
+      ]
+    },
+    {
+      "id": "de-br-483",
+      "code": "BR 483/484",
+      "name": "BR 483/484",
+      "categories": [
+        "S_BAHN"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 100,
+      "builtFrom": 2020,
+      "builtTo": 2023,
+      "regions": [
+        "DE-BE",
+        "DE-BB"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q22344403",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_483/484",
+        "en": "https://en.wikipedia.org/wiki/DBAG_Class_483"
+      },
+      "liveries": [
+        {
+          "id": "de-br-483-s-bahn-berlin",
+          "name": {
+            "de": "S-Bahn Berlin",
+            "en": "Berlin S-Bahn"
+          },
+          "operator": "S-Bahn Berlin",
+          "rarity": "COMMON",
+          "isSpecial": false
+        }
+      ]
+    },
+    {
+      "id": "de-br-490",
+      "code": "BR 490",
+      "name": "BR 490",
+      "categories": [
+        "S_BAHN"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 140,
+      "builtFrom": 2013,
+      "builtTo": null,
+      "regions": [
+        "DE-HH",
+        "DE-SH",
+        "DE-NI"
+      ],
+      "serviceStatus": "ACTIVE",
+      "wikidataId": "Q46088756",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/DB-Baureihe_490",
+        "en": "https://en.wikipedia.org/wiki/DBAG_Class_490"
+      },
+      "liveries": [
+        {
+          "id": "de-br-490-s-bahn-hamburg",
+          "name": {
+            "de": "S-Bahn Hamburg",
+            "en": "Hamburg S-Bahn"
+          },
+          "operator": "S-Bahn Hamburg",
+          "rarity": "COMMON",
+          "isSpecial": false
+        }
+      ]
+    },
+    {
+      "id": "de-br-1420",
+      "code": "BR 1420",
+      "name": "Siemens Mireo City",
+      "categories": [
+        "S_BAHN"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 160,
+      "builtFrom": 2026,
+      "builtTo": null,
+      "regions": [
+        "DE-BY",
+        "DE-HE"
+      ],
+      "serviceStatus": "UPCOMING",
+      "wikipedia": {
+        "de": "https://de.wikipedia.org/wiki/Siemens_Mireo_City"
+      },
+      "liveries": [
+        {
+          "id": "de-br-1420-s-bahn-muenchen",
+          "name": {
+            "de": "S-Bahn München (Mireo City XXL)",
+            "en": "Munich S-Bahn (Mireo City XXL)"
+          },
+          "operator": "DB Regio Bayern",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "regions": [
+            "DE-BY"
+          ],
+          "serviceStatus": "UPCOMING"
+        },
+        {
+          "id": "de-br-1420-s-bahn-rhein-main",
+          "name": {
+            "de": "S-Bahn Rhein-Main (Mireo City)",
+            "en": "Rhine-Main S-Bahn (Mireo City)"
+          },
+          "operator": "DB Regio Mitte",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "regions": [
+            "DE-HE"
+          ],
+          "serviceStatus": "UPCOMING"
+        }
+      ]
+    },
+    {
+      "id": "alstom-adessia-stream",
+      "code": "Adessia Stream",
+      "name": "Alstom Adessia Stream",
+      "categories": [
+        "S_BAHN"
+      ],
+      "drives": [
+        "ELECTRIC"
+      ],
+      "maxSpeedKmh": 140,
+      "builtFrom": null,
+      "builtTo": null,
+      "regions": [
+        "DE-NW"
+      ],
+      "serviceStatus": "UPCOMING",
+      "wikipedia": {
+        "en": "https://en.wikipedia.org/wiki/X%27Trapolis"
+      },
+      "liveries": [
+        {
+          "id": "alstom-adessia-stream-s-bahn-koeln",
+          "name": {
+            "de": "S-Bahn Köln",
+            "en": "Cologne S-Bahn"
+          },
+          "operator": "go.Rheinland / VRR",
+          "rarity": "RARE",
+          "isSpecial": false,
+          "regions": [
+            "DE-NW"
+          ],
+          "serviceStatus": "UPCOMING"
         }
       ]
     }
@@ -341,29 +5926,284 @@
   "sets": [
     {
       "id": "set-ice-classics",
-      "title": { "de": "ICE-Klassiker", "en": "ICE Classics" },
+      "title": {
+        "de": "ICE-Klassiker",
+        "en": "ICE Classics"
+      },
       "description": {
-        "de": "Die vier großen ICE-Familien im deutschen Fernverkehr.",
-        "en": "The four iconic ICE families in German long-distance service."
+        "de": "Alle großen ICE-Generationen im deutschen Fernverkehr.",
+        "en": "All major ICE generations in German long-distance service."
       },
       "liveryIds": [
         "de-br-401-db-fernverkehr",
+        "de-br-402-db-fernverkehr",
         "de-br-403-db-fernverkehr",
+        "de-br-406-db-fernverkehr",
+        "de-br-407-db-fernverkehr",
+        "de-br-408-db-fernverkehr",
         "de-br-411-db-fernverkehr",
-        "de-br-412-db-fernverkehr"
+        "de-br-412-db-fernverkehr",
+        "de-br-415-db-fernverkehr",
+        "de-br-605-db-fernverkehr",
+        "de-br-105-db-fernverkehr"
       ]
     },
     {
       "id": "set-special-liveries",
-      "title": { "de": "Sonderlackierungen", "en": "Special Liveries" },
+      "title": {
+        "de": "Sonderlackierungen",
+        "en": "Special Liveries"
+      },
       "description": {
-        "de": "Besondere Einzelstücke und Retro-Designs.",
-        "en": "One-off wraps and retro designs."
+        "de": "Besondere Einzelstücke, Jubiläumszüge und Kult-Werbeloks.",
+        "en": "One-off wraps, anniversary trains, and iconic promotional liveries."
       },
       "liveryIds": [
         "de-br-412-deutschland-ice",
+        "de-br-412-klimaschuetzer",
         "de-br-403-regenbogen-ice",
-        "de-br-101-rheingold"
+        "de-br-401-30-jahre-ice",
+        "de-br-406-europa-ice",
+        "de-br-605-advanced-trainlab",
+        "de-br-101-rheingold",
+        "de-br-101-metropolitan",
+        "de-br-101-50-jahre-ic",
+        "de-br-101-bahncard",
+        "de-br-103-lufthansa-airport-express",
+        "de-br-103-touristikzug",
+        "de-br-481-100-jahre",
+        "de-br-423-50-jahre-s-bahn-muenchen",
+        "de-br-474-klimaschutz",
+        "de-br-654-alstom-proto",
+        "siemens-mireo-plus-h-brb"
+      ]
+    },
+    {
+      "id": "set-sbahn-berlin-hamburg",
+      "title": {
+        "de": "S-Bahn Berlin & Hamburg",
+        "en": "S-Bahn Berlin & Hamburg"
+      },
+      "description": {
+        "de": "Die Stromschienen-Flotten der beiden größten S-Bahn-Netze Deutschlands.",
+        "en": "The third-rail fleets of Germany's two largest S-Bahn networks."
+      },
+      "liveryIds": [
+        "de-br-480-traditionsfarben",
+        "de-br-481-redesign",
+        "de-br-483-s-bahn-berlin",
+        "de-br-472-db-verkehrsrot",
+        "de-br-474-db-verkehrsrot",
+        "de-br-490-s-bahn-hamburg"
+      ]
+    },
+    {
+      "id": "set-sbahn-sued-west",
+      "title": {
+        "de": "S-Bahn Süd & West",
+        "en": "S-Bahn South & West"
+      },
+      "description": {
+        "de": "Die Oberleitungs-S-Bahnen von München bis Rhein-Ruhr.",
+        "en": "The overhead-wire S-Bahn fleets from Munich to Rhine-Ruhr."
+      },
+      "liveryIds": [
+        "de-br-420-db-verkehrsrot",
+        "de-br-422-vrr",
+        "de-br-423-s-bahn-muenchen",
+        "de-br-423-s-bahn-stuttgart",
+        "de-br-423-s-bahn-rhein-main",
+        "de-br-423-s-bahn-koeln",
+        "de-br-424-s-bahn-koeln",
+        "de-br-430-s-bahn-stuttgart",
+        "de-br-430-s-bahn-rhein-main-rmv",
+        "de-br-425-s-bahn-rheinneckar",
+        "de-br-425-s-bahn-hannover-transdev",
+        "de-br-442-s-bahn-mitteldeutschland"
+      ]
+    },
+    {
+      "id": "set-sbahn-upcoming",
+      "title": {
+        "de": "S-Bahn der Zukunft",
+        "en": "Future S-Bahn"
+      },
+      "description": {
+        "de": "Bestellte S-Bahn-Generationen für München, Rhein-Main und Köln.",
+        "en": "Ordered next-generation S-Bahn trains for Munich, Rhine-Main, and Cologne."
+      },
+      "liveryIds": [
+        "de-br-1420-s-bahn-muenchen",
+        "de-br-1420-s-bahn-rhein-main",
+        "alstom-adessia-stream-s-bahn-koeln"
+      ]
+    },
+    {
+      "id": "set-battery-hydrogen",
+      "title": {
+        "de": "Akku & Wasserstoff",
+        "en": "Battery & Hydrogen"
+      },
+      "description": {
+        "de": "Alternative Antriebe auf nicht elektrifizierten Strecken.",
+        "en": "Alternative-drive trains replacing diesel on non-electrified lines."
+      },
+      "liveryIds": [
+        "de-br-526-nah-sh-erixx",
+        "de-br-526-nah-sh-nordbahn",
+        "de-br-526-pfalznetz",
+        "de-br-563-neb",
+        "de-br-563-bwegt",
+        "de-br-563-hlb",
+        "de-br-654-evb",
+        "de-br-654-rmv-start",
+        "siemens-mireo-plus-h-neb",
+        "stadler-wink-arriva-nl"
+      ]
+    },
+    {
+      "id": "set-diesel-classics",
+      "title": {
+        "de": "Diesel-Klassiker",
+        "en": "Diesel Classics"
+      },
+      "description": {
+        "de": "Zeitlose Dieselloks und -triebwagen der deutschen Bahngeschichte.",
+        "en": "Timeless diesel locomotives and multiple units of German rail history."
+      },
+      "liveryIds": [
+        "de-br-218-db-verkehrsrot",
+        "de-br-218-altrot",
+        "de-br-610-db-verkehrsrot",
+        "de-br-611-db-verkehrsrot",
+        "de-br-612-db-verkehrsrot",
+        "de-br-628-db-verkehrsrot",
+        "de-br-628-mintgruen",
+        "de-br-798-purpurrot"
+      ]
+    },
+    {
+      "id": "set-lint-family",
+      "title": {
+        "de": "Coradia LINT Familie",
+        "en": "Coradia LINT Family"
+      },
+      "description": {
+        "de": "Vom einteiligen LINT 27 bis zum Wasserstoffzug Coradia iLint.",
+        "en": "From the single-car LINT 27 to the hydrogen-powered Coradia iLint."
+      },
+      "liveryIds": [
+        "de-br-640-db-verkehrsrot",
+        "de-br-648-db-verkehrsrot",
+        "de-br-623-db-verkehrsrot",
+        "de-br-622-vlexx",
+        "de-br-620-db-verkehrsrot",
+        "de-br-654-evb"
+      ]
+    },
+    {
+      "id": "set-regional-powerhouses",
+      "title": {
+        "de": "Regional-Powerhouses",
+        "en": "Regional Powerhouses"
+      },
+      "description": {
+        "de": "Die meistverbreiteten Elektro-Plattformen im deutschen Regionalverkehr.",
+        "en": "The most widespread electric platforms in German regional rail."
+      },
+      "liveryIds": [
+        "de-br-146-db-verkehrsrot",
+        "de-br-440-db-verkehrsrot",
+        "de-br-442-db-verkehrsrot",
+        "de-br-445-db-verkehrsrot",
+        "de-br-462-rrx",
+        "de-br-463-bwegt",
+        "stadler-flirt-1-eurobahn",
+        "stadler-flirt-3-suwex",
+        "stadler-kiss-odeg",
+        "bombardier-talent-3-bwegt"
+      ]
+    },
+    {
+      "id": "set-cross-border",
+      "title": {
+        "de": "Grenzüberschreitend",
+        "en": "Cross-Border"
+      },
+      "description": {
+        "de": "Internationale Züge im regelmäßigen Deutschland-Verkehr.",
+        "en": "International trains regularly serving Germany."
+      },
+      "liveryIds": [
+        "tgv-2n2-sncf-inoui",
+        "eurostar-pbka-eurostar",
+        "oebb-railjet-standard",
+        "oebb-railjet-cd",
+        "sbb-rabe-501-sbb-standard",
+        "sbb-rabe-503-sbb-ece",
+        "cd-comfortjet-najbrt",
+        "siemens-vectron-oebb-nightjet",
+        "siemens-vectron-snalltaget",
+        "stadler-kiss-cfl",
+        "de-br-643-euregiobahn",
+        "stadler-wink-arriva-nl"
+      ]
+    },
+    {
+      "id": "set-retro-museum",
+      "title": {
+        "de": "Retro & Museum",
+        "en": "Retro & Museum"
+      },
+      "description": {
+        "de": "Historische Lackierungen von TEE über Ozeanblau-Beige bis Mintgrün.",
+        "en": "Historic liveries from TEE and Ocean Blue-Beige to Mint Green."
+      },
+      "liveryIds": [
+        "de-br-103-tee",
+        "de-br-120-tee",
+        "de-br-181-ozeanblau-beige",
+        "de-br-110-cobaltblau",
+        "de-br-111-ozeanblau-beige",
+        "de-br-111-s-bahn-kieselgrau-orange",
+        "de-br-141-chromoxidgruen",
+        "de-br-143-dr-bordeauxrot",
+        "de-br-218-ozeanblau-beige",
+        "de-br-218-orientrot",
+        "de-br-420-muenchen-olympia",
+        "de-br-420-reinorange-kieselgrau",
+        "de-br-472-kieselgrau-ozeanblau",
+        "de-br-480-bvg-prototyp"
+      ]
+    },
+    {
+      "id": "set-private-operators",
+      "title": {
+        "de": "Privatbahnen & Länderbahnen",
+        "en": "Private & Regional Operators"
+      },
+      "description": {
+        "de": "Wichtige Wettbewerbsbahnen abseits von DB Verkehrsrot.",
+        "en": "Major competing operators beyond DB Traffic Red."
+      },
+      "liveryIds": [
+        "siemens-vectron-flixtrain",
+        "de-br-182-flixtrain",
+        "de-br-462-rrx",
+        "de-br-462-fex-vbb",
+        "stadler-flirt-3-westfalenbahn",
+        "stadler-flirt-3-arverio-bw",
+        "stadler-flirt-3-arverio-by",
+        "de-br-146-metronom",
+        "de-br-648-erixx",
+        "de-br-648-vlexx",
+        "de-br-648-hlb",
+        "de-br-648-evb",
+        "de-br-650-agilis",
+        "de-br-650-neb",
+        "de-br-622-brb",
+        "de-br-643-nordwestbahn",
+        "de-br-643-eurobahn"
       ]
     }
   ]
